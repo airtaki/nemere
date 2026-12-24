@@ -193,7 +193,8 @@ fejlesztő írja, a második alig kér GPU-t.
      gondolkodás.
   2. Az eszközök (`DECISIONS.md`): `calculate`, `get_current_datetime`, `wait`, `web_search`,
      `fetch_page`, `weather` (OpenWeatherMap), `light_control`, `light_status`, `light_scenes`
-     (Wizsla), `calendar_list`, `remember`, `forget`, `set_memory_limit`, `search_conversations`.
+     (Wizsla), `calendar_list` (iCal-cím), `remember`, `forget`, `set_memory_limit`,
+     `search_conversations`.
      Ahol a Bendegúzban kész van, onnan másoljuk át, és itt alakítjuk tovább. Minden integráció
      kapcsolható: amelyiknek hiányzik a kulcsa a `.env`-ből, az nem kerül a modell elé. A
      `.env.example` és egy beállítási leírás alapján bárki elindíthatja a saját fiókjaival.
@@ -332,16 +333,6 @@ Claude várakozásai, hogy legyen mihez mérni őket:
 
 ## Nyitott kérdések
 
-- **A naptár háttere.** A feltétel: bárki a saját naptárát kösse be, egyszerűen. Claude javaslata az
-  iCal-cím (ICS): a Google Naptár titkos iCal-címe, egy iCloud-naptár megosztási címe és az Outlook
-  közzétett naptára is ilyen, tehát egyetlen URL a `.env`-ben, Google-projekt és kulcsfájl nélkül. A
-  `calendar_list` csak olvas, ehhez ez elég. A címet titokként kell kezelni, mert aki ismeri, olvassa a
-  naptárt. Hátrányok: az ismétlődő eseményeket és az időzónákat nekünk kell kibontani (erre van kész
-  könyvtár), és a Google iCal-címe késve frissülhet; ezt mérjük. A másik út a Google Naptár API
-  szolgáltatásfiókkal: ehhez minden kipróbálónak saját Google Cloud-projekt, szolgáltatásfiók és
-  kulcsfájl kell, és meg kell osztania vele a naptárát. Ezzel írni is lehetne, ha később kell. Ha ez
-  marad, a Nemere saját szolgáltatásfiókot kap, nem a Futó Angyalokét, hogy a két projekt kulcsai
-  külön maradjanak. A naptár egy kis felület mögött lesz, így a háttér később cserélhető.
 - **A korpusz forrásai:** milyen szövegekből épüljön, és milyen licencfeltételekkel.
 - **Nemere karaktere:** a fejlesztő írja meg; ettől függ a rendszerprompt és minden párbeszéd.
 - Nyilvános lesz-e valamelyik adapter vagy modell.

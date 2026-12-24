@@ -80,8 +80,8 @@ kísérletek `RESULTS.md`-jében vannak.
     `GET /rooms/{ref}/state` és `GET /scenes` végpontjára épül;
   - `weather`: egyetlen hívás hellyel és nappal, az OpenWeatherMap API-n, előrejelzéssel, a Bendegúz
     kéthívásos (`geocode_city`, `get_weather`) megoldása helyett;
-  - `calendar_list`: a naptár eseményei egy napra vagy időszakra, csak olvasásra; hogy milyen
-    háttéren, az még nyitott (`PLAN.md`);
+  - `calendar_list`: a naptár eseményei egy napra vagy időszakra, csak olvasásra, egy iCal-címről
+    (lásd lent);
   - a memória eszközei (lásd a következő pontot).
 
   A nagyobb modell megkérdezése (a HUBOR `ask_larger_model`-je) kimarad. *Indok:* a kis modelleknek
@@ -114,3 +114,11 @@ kísérletek `RESULTS.md`-jében vannak.
   tartalmazza, amelyeket a versenyzőink elkövetnek. A HUBOR hibatípusait (szóalkotás, idegen szó,
   számtoldalék, tükörfordítás) ötletként megtartjuk, ezek adják az ellenőrző szabályainak a vázát.
   Az ár néhány óra jelölés.
+
+- **2026-12-24 – A naptár iCal-címről jön.** A `calendar_list` egy iCal-címet (ICS) olvas, amelyet a
+  `.env` ad meg: a Google Naptár titkos iCal-címét, egy iCloud-naptár megosztási címét vagy az Outlook
+  közzétett naptárát. Az ismétlődő eseményeket és az időzónákat az ágens bontja ki. A cím titok, mert
+  aki ismeri, olvassa vele a naptárt. A naptár egy kis felület mögött van, így később más háttér
+  (például a Google Naptár API írási joggal) is beköthető. *Indok:* így bárki egyetlen URL-lel
+  bekötheti a saját naptárát, Google Cloud-projekt, szolgáltatásfiók és kulcsfájl nélkül, és a csak
+  olvasó eszközhöz ennyi elég. A Google iCal-címének frissülési késését megmérjük.
