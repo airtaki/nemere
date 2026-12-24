@@ -1,0 +1,20 @@
+[project]
+name = "nemere-train"
+version = "0.1.0"
+description = "Model-side tooling for Nemere: downloads, fine-tuning and logit-based evaluation"
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "huggingface-hub==2.8.0",
+    "mlx==0.33.0",
+    "mlx-lm==0.32.2",
+    "mlx-lm-lora==5.10.2",
+]
+
+[build-system]
+requires = ["uv_build>=0.13,<0.14"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

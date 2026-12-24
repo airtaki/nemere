@@ -58,8 +58,18 @@ indoklással: [DECISIONS.md](DECISIONS.md).
 
 ## Állapot
 
-A terv kész, kód még nincs. A következő lépés a 0. fázis: mind az öt modell betöltése, a LoRA-tanítás
-memória- és sebességmérése, és a tanított modell útja egy OpenAI-kompatibilis végpontig.
+A terv kész, és a 0. fázis elindult: a `train/` alatt van a Python-környezet és a versenyzők
+letöltője. A következő lépés mind az öt modell betöltése, a LoRA-tanítás memória- és sebességmérése,
+és a tanított modell útja egy OpenAI-kompatibilis végpontig.
+
+A modellek letöltése (kb. 133 GB a `~/data/nemere/models/` alá; az EuroLLM-hez Hugging Face-fiók és
+a feltételeinek elfogadása kell):
+
+```bash
+cd train
+uv sync
+uv run python -I -m nemere_train.download
+```
 
 Az első felület a parancssori csevegés; utána jön a webes felület, végül egy iPhone-alkalmazás
 beszéddel. Nemere ezért az elejétől beszédre írt mondatokban válaszol. A gondolkodás kapcsolható:

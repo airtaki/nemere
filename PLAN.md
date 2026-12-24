@@ -139,7 +139,11 @@ fejlesztő írja, a második alig kér GPU-t.
 - **Hogyan:**
   1. `uv`-projekt `mlx`, `mlx-lm` (a preferencia-tanításhoz `mlx-lm-lora`) csomagokkal, rögzített
      verziókkal.
-  2. Az öt modell **instruct** súlyainak letöltése MLX-formában, a revízió és a licenc rögzítésével.
+  2. Az öt modell eredeti, bf16-os **instruct** súlyainak letöltése a gyártótól, rögzített
+     revízióval (`train/models.json`). A letöltő minden fájlt összevet a Hub hash-ével, és a
+     modell mellé `source.json`-t ír a forrással, a revízióval és a licenccel. A 31B 8 bites
+     változatát mi magunk konvertáljuk, ugyanazzal a recepttel, amelyet a többi modellen is
+     használnánk.
   3. Modellenként: betölthető-e az mlx-lm-mel, és mi a csevegési sablonja meg az eszközformátuma.
   4. Próbatanítás néhány száz lépésen egy kis próbakészleten: csúcsmemória és token/s, 1024 és 2048
      tokenes sorokkal. Először a 4B-n, végül a 31B-n.
