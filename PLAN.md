@@ -103,11 +103,15 @@ rögzítjük; a Gemma 4 Apache 2.0 licencű, a többinél ugyanezt várjuk.
 - **Az M1-es MacBook Pro.** 16 GB közös memóriából a macOS nagyjából 10–11 GB-ot enged a GPU-nak. A
   4B bf16-ban (kb. 8 GB) rövid kontextussal elfér, 8 biten kényelmesen. A 9B 8 biten (kb. 10 GB) a
   kontextussal együtt valószínűleg nem fér el, 4 biten igen.
-- **Sebesség, becslés.** A 31B 8 biten kb. 200–300 tanítótokent dolgoz fel másodpercenként, a 4B
-  ennek nagyjából a tízszeresét. Ötvenmillió token továbbtanítás így a 31B-n 2–3 nap, a 4B-n 6–9 óra.
+- **Sebesség, mérve** (`experiments/lora-bench/`, gradiens-ellenőrzőponttal, 2048 tokenes sorokkal):
+  a 31B 8 biten kb. 170 tanítótokent dolgoz fel másodpercenként, a 12B kb. 420-at, a két 9B kb.
+  750–780-at, a 4B kb. 1180-at. Ötvenmillió token továbbtanítás így a 31B-n kb. 3,4 nap, a 4B-n kb.
+  12 óra. A Qwen3.5 ehhez az mlx-lm-lora gyors útját kívánja a lineáris figyelmű rétegekhez; a sima
+  mlx-lm-mel tizenháromszor lassabb.
 - **Kockázatok.** A betöltési próba (`experiments/load-probe/`) szerint mind az öt modell betöltődik az
   mlx-lm 0.32.2-vel, a Gemma 4 12B is. Az EuroLLM-nek nincs eszközformátuma és gondolkodó módja: a
-  formátumot a tanítóadat adja meg neki. A Qwen3.5 LoRA-tanítását a próbatanítás ellenőrzi.
+  formátumot a tanítóadat adja meg neki. A Qwen3.5 LoRA-tanítása működik, de csak az mlx-lm-lora
+  gyors útjával elég gyors (lásd fent).
 - **Generátor az adatbővítéshez:** a Qwen3.8 27B és a Gemma 4 31B (Apache 2.0), ahogy a HUBOR-ban.
 
 ## A módszerek

@@ -1,0 +1,7 @@
+loss 14.434814 vs 14.431885
+496 arrays; lowest cosine 0.996456, median 0.999782
+  max |diff| / max |grad| 2.17e-01, cosine 0.996456  language_model/model/layers/4/linear_attn/in_proj_a/lora_a
+  max |diff| / max |grad| 7.17e-02, cosine 0.997735  language_model/model/layers/4/linear_attn/in_proj_a/lora_b
+  max |diff| / max |grad| 6.85e-02, cosine 0.999221  language_model/model/layers/6/mlp/down_proj/lora_a
+  max |diff| / max |grad| 6.07e-02, cosine 0.999237  language_model/model/layers/24/linear_attn/in_proj_a/lora_b
+  max |diff| / max |grad| 6.00e-02, cosine 0.999354  language_model/model/layers/0/linear_attn/in_proj_b/lora_a

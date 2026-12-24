@@ -1,0 +1,6 @@
+{
+  "seq": 2048,
+  "batch": 1,
+  "checkpoint": false,
+  "skipped": "seq1024-b1-nockpt peaked at 53.37 GB"
+}

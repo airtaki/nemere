@@ -1,0 +1,6 @@
+{
+  "seq": 1024,
+  "batch": 1,
+  "checkpoint": false,
+  "skipped": "seq1024-b4-ckpt peaked at 51.89 GB"
+}
