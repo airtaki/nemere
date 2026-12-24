@@ -1,0 +1,7 @@
+<bos><|turn>system
+Segítőkész asszisztens vagy. Mindig magyarul válaszolsz, rövid, beszédre alkalmas mondatokban, lista és formázás nélkül.<turn|>
+<|turn>user
+Mutatkozz be két-három mondatban!<turn|>
+<|turn>model
+<|channel>thought
+<channel|>

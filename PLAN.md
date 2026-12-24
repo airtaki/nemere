@@ -105,9 +105,9 @@ rögzítjük; a Gemma 4 Apache 2.0 licencű, a többinél ugyanezt várjuk.
   kontextussal együtt valószínűleg nem fér el, 4 biten igen.
 - **Sebesség, becslés.** A 31B 8 biten kb. 200–300 tanítótokent dolgoz fel másodpercenként, a 4B
   ennek nagyjából a tízszeresét. Ötvenmillió token továbbtanítás így a 31B-n 2–3 nap, a 4B-n 6–9 óra.
-- **Kockázatok.** A Gemma 4 12B típusát az mlx-lm 0.32.2 még nem ismerte. A Qwen3.5 architektúráját és
-  az EuroLLM 9B eszközhívását ellenőrizni kell: ha az EuroLLM-nek nincs saját eszközformátuma, a
-  tanítóadat adja meg neki. Az EuroLLM-nek gondolkodó módja sincs.
+- **Kockázatok.** A betöltési próba (`experiments/load-probe/`) szerint mind az öt modell betöltődik az
+  mlx-lm 0.32.2-vel, a Gemma 4 12B is. Az EuroLLM-nek nincs eszközformátuma és gondolkodó módja: a
+  formátumot a tanítóadat adja meg neki. A Qwen3.5 LoRA-tanítását a próbatanítás ellenőrzi.
 - **Generátor az adatbővítéshez:** a Qwen3.8 27B és a Gemma 4 31B (Apache 2.0), ahogy a HUBOR-ban.
 
 ## A módszerek

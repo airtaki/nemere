@@ -1,0 +1,66 @@
+{
+  "name": "eurollm-9b",
+  "model_dir": "/Users/taki/data/nemere/models/eurollm-9b",
+  "model_type": "llama",
+  "architectures": [
+    "LlamaForCausalLM"
+  ],
+  "quantization": null,
+  "source": {
+    "repo": "utter-project/EuroLLM-9B-Instruct-2512",
+    "revision": "d2f31d12a7f8f1ec41157218f704e300d07984ef",
+    "license": "apache-2.0"
+  },
+  "derived_from": null,
+  "versions": {
+    "mlx": "0.33.0",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.27.1"
+  },
+  "python": "3.14.10",
+  "started": "2026-12-24T23:14:25",
+  "max_tokens": 300,
+  "sampler": {
+    "temp": 0.0
+  },
+  "load_seconds": 1.8,
+  "peak_memory_after_load_gb": 18.3,
+  "has_thinking": false,
+  "has_tool_calling": false,
+  "templates": {
+    "chat-thinking-off": {
+      "chars": 233,
+      "mentions_tool": false
+    },
+    "chat-thinking-on": {
+      "chars": 233,
+      "mentions_tool": false
+    },
+    "tools-thinking-off": {
+      "chars": 232,
+      "mentions_tool": false
+    },
+    "tools-thinking-on": {
+      "chars": 232,
+      "mentions_tool": false
+    },
+    "tool-roundtrip-thinking-off": {
+      "chars": 388,
+      "mentions_tool": false
+    },
+    "tool-roundtrip-thinking-on": {
+      "chars": 388,
+      "mentions_tool": false
+    }
+  },
+  "peak_memory_gb": 18.42,
+  "generation_tps": [
+    29.9,
+    29.7,
+    29.9,
+    29.6,
+    29.9,
+    30.2
+  ],
+  "finished": "2026-12-24T23:14:48"
+}

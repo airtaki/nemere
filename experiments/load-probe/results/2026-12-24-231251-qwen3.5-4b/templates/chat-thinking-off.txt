@@ -1,0 +1,9 @@
+<|im_start|>system
+Segítőkész asszisztens vagy. Mindig magyarul válaszolsz, rövid, beszédre alkalmas mondatokban, lista és formázás nélkül.<|im_end|>
+<|im_start|>user
+Mutatkozz be két-három mondatban!<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

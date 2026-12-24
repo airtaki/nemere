@@ -1,0 +1,66 @@
+{
+  "name": "qwen3.5-4b",
+  "model_dir": "/Users/taki/data/nemere/models/qwen3.5-4b",
+  "model_type": "qwen3_5",
+  "architectures": [
+    "Qwen3_5ForConditionalGeneration"
+  ],
+  "quantization": null,
+  "source": {
+    "repo": "Qwen/Qwen3.5-4B",
+    "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "license": "apache-2.0"
+  },
+  "derived_from": null,
+  "versions": {
+    "mlx": "0.33.0",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.27.1"
+  },
+  "python": "3.14.10",
+  "started": "2026-12-24T23:14:01",
+  "max_tokens": 300,
+  "sampler": {
+    "temp": 0.0
+  },
+  "load_seconds": 1.0,
+  "peak_memory_after_load_gb": 8.41,
+  "has_thinking": true,
+  "has_tool_calling": true,
+  "templates": {
+    "chat-thinking-off": {
+      "chars": 252,
+      "mentions_tool": false
+    },
+    "chat-thinking-on": {
+      "chars": 241,
+      "mentions_tool": false
+    },
+    "tools-thinking-off": {
+      "chars": 1477,
+      "mentions_tool": true
+    },
+    "tools-thinking-on": {
+      "chars": 1466,
+      "mentions_tool": true
+    },
+    "tool-roundtrip-thinking-off": {
+      "chars": 1815,
+      "mentions_tool": true
+    },
+    "tool-roundtrip-thinking-on": {
+      "chars": 1804,
+      "mentions_tool": true
+    }
+  },
+  "peak_memory_gb": 8.92,
+  "generation_tps": [
+    53.1,
+    52.3,
+    52.1,
+    52.8,
+    53.2,
+    53.9
+  ],
+  "finished": "2026-12-24T23:14:11"
+}

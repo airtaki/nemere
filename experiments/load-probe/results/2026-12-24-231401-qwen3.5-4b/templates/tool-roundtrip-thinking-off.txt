@@ -1,0 +1,59 @@
+<|im_start|>system
+# Tools
+
+You have access to the following functions:
+
+<tools>
+{"type": "function", "function": {"name": "weather", "description": "Időjárás és előrejelzés egy településre.", "parameters": {"type": "object", "properties": {"city": {"type": "string", "description": "A település neve."}, "day": {"type": "string", "enum": ["today", "tomorrow"], "description": "Melyik nap."}}, "required": ["city"]}}}
+</tools>
+
+If you choose to call a function ONLY reply in the following format with NO suffix:
+
+<tool_call>
+<function=example_function_name>
+<parameter=example_parameter_1>
+value_1
+</parameter>
+<parameter=example_parameter_2>
+This is the value for the second parameter
+that can span
+multiple lines
+</parameter>
+</function>
+</tool_call>
+
+<IMPORTANT>
+Reminder:
+- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags
+- Required parameters MUST be specified
+- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after
+- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls
+</IMPORTANT>
+
+Segítőkész asszisztens vagy. Mindig magyarul válaszolsz, rövid, beszédre alkalmas mondatokban, lista és formázás nélkül.<|im_end|>
+<|im_start|>user
+Milyen idő lesz holnap Szegeden?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+<tool_call>
+<function=weather>
+<parameter=city>
+Szeged
+</parameter>
+<parameter=day>
+tomorrow
+</parameter>
+</function>
+</tool_call><|im_end|>
+<|im_start|>user
+<tool_response>
+{"city": "Szeged", "day": "tomorrow", "min_c": -2, "max_c": 4, "sky": "felhős", "precip_mm": 0}
+</tool_response><|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

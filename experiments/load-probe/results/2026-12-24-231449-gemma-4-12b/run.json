@@ -1,0 +1,66 @@
+{
+  "name": "gemma-4-12b",
+  "model_dir": "/Users/taki/data/nemere/models/gemma-4-12b",
+  "model_type": "gemma4_unified",
+  "architectures": [
+    "Gemma4UnifiedForConditionalGeneration"
+  ],
+  "quantization": null,
+  "source": {
+    "repo": "google/gemma-4-12B-it",
+    "revision": "43c9d014b231474fa7212dbb48a762566c2b255d",
+    "license": "apache-2.0"
+  },
+  "derived_from": null,
+  "versions": {
+    "mlx": "0.33.0",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.27.1"
+  },
+  "python": "3.14.10",
+  "started": "2026-12-24T23:14:49",
+  "max_tokens": 300,
+  "sampler": {
+    "temp": 0.0
+  },
+  "load_seconds": 3.1,
+  "peak_memory_after_load_gb": 23.81,
+  "has_thinking": true,
+  "has_tool_calling": true,
+  "templates": {
+    "chat-thinking-off": {
+      "chars": 241,
+      "mentions_tool": false
+    },
+    "chat-thinking-on": {
+      "chars": 223,
+      "mentions_tool": false
+    },
+    "tools-thinking-off": {
+      "chars": 584,
+      "mentions_tool": true
+    },
+    "tools-thinking-on": {
+      "chars": 566,
+      "mentions_tool": true
+    },
+    "tool-roundtrip-thinking-off": {
+      "chars": 799,
+      "mentions_tool": true
+    },
+    "tool-roundtrip-thinking-on": {
+      "chars": 827,
+      "mentions_tool": true
+    }
+  },
+  "peak_memory_gb": 24.0,
+  "generation_tps": [
+    22.1,
+    21.9,
+    21.8,
+    22.0,
+    22.0,
+    22.8
+  ],
+  "finished": "2026-12-24T23:15:18"
+}

@@ -1,0 +1,9 @@
+<|im_start|>system
+Segítőkész asszisztens vagy. Mindig magyarul válaszolsz, rövid, beszédre alkalmas mondatokban, lista és formázás nélkül.<|im_end|>
+<|im_start|>user
+Milyen idő lesz holnap Szegeden?<|im_end|>
+<|im_start|>assistant
+<|im_end|>
+<|im_start|>tool
+{"city": "Szeged", "day": "tomorrow", "min_c": -2, "max_c": 4, "sky": "felhős", "precip_mm": 0}<|im_end|>
+<|im_start|>assistant

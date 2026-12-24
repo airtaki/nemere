@@ -1,0 +1,13 @@
+{
+  "name": "ollama-gemma4-31b-mxfp8",
+  "runner": "ollama 0.40.21",
+  "model": "gemma4:31b-mxfp8",
+  "purpose": "cross-check of the MLX runs with an independent runtime and quantisation",
+  "options": {
+    "temperature": 0,
+    "num_predict": 300,
+    "think": false
+  },
+  "finished": "2026-12-24T23:17:31",
+  "ollama_id": "9740f018f0d6"
+}

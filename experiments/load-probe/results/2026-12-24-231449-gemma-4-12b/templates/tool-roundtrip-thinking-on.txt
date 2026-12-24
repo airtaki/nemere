@@ -1,0 +1,7 @@
+<bos><|turn>system
+<|think|>
+Segítőkész asszisztens vagy. Mindig magyarul válaszolsz, rövid, beszédre alkalmas mondatokban, lista és formázás nélkül.<|tool>declaration:weather{description:<|"|>Időjárás és előrejelzés egy településre.<|"|>,parameters:{properties:{city:{description:<|"|>A település neve.<|"|>,type:<|"|>STRING<|"|>},day:{description:<|"|>Melyik nap.<|"|>,enum:[<|"|>today<|"|>,<|"|>tomorrow<|"|>],type:<|"|>STRING<|"|>}},required:[<|"|>city<|"|>],type:<|"|>OBJECT<|"|>}}<tool|><turn|>
+<|turn>user
+Milyen idő lesz holnap Szegeden?<turn|>
+<|turn>model
+<|tool_call>call:weather{city:<|"|>Szeged<|"|>,day:<|"|>tomorrow<|"|>}<tool_call|><|tool_response>response:weather{value:<|"|>{"city": "Szeged", "day": "tomorrow", "min_c": -2, "max_c": 4, "sky": "felhős", "precip_mm": 0}<|"|>}<tool_response|><|channel>thought
