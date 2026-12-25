@@ -1,0 +1,92 @@
+{
+  "stage": "mlx",
+  "model": "qwen3.5-9b",
+  "started": "2026-12-25T00:55:07",
+  "finished": "2026-12-25T00:55:22",
+  "base": {
+    "samples": [
+      {
+        "mean_logprob": -0.996,
+        "greedy_matching_tokens": 4
+      },
+      {
+        "mean_logprob": -0.947,
+        "greedy_matching_tokens": 0
+      },
+      {
+        "mean_logprob": -1.256,
+        "greedy_matching_tokens": 0
+      },
+      {
+        "mean_logprob": -1.501,
+        "greedy_matching_tokens": 3
+      }
+    ],
+    "mean_logprob": -1.175,
+    "greedy_matching_tokens": [
+      4,
+      0,
+      0,
+      3
+    ]
+  },
+  "adapter": {
+    "samples": [
+      {
+        "mean_logprob": -0.0,
+        "greedy_matching_tokens": 24
+      },
+      {
+        "mean_logprob": -0.017,
+        "greedy_matching_tokens": 24
+      },
+      {
+        "mean_logprob": -0.0,
+        "greedy_matching_tokens": 24
+      },
+      {
+        "mean_logprob": -0.0,
+        "greedy_matching_tokens": 24
+      }
+    ],
+    "mean_logprob": -0.004,
+    "greedy_matching_tokens": [
+      24,
+      24,
+      24,
+      24
+    ]
+  },
+  "fused_vs_adapter": {
+    "max_abs_logit_diff": 0.28125,
+    "logit_scale": 37.25,
+    "argmax_agreement": 1.0
+  },
+  "fused": {
+    "samples": [
+      {
+        "mean_logprob": -0.0,
+        "greedy_matching_tokens": 24
+      },
+      {
+        "mean_logprob": -0.015,
+        "greedy_matching_tokens": 24
+      },
+      {
+        "mean_logprob": -0.0,
+        "greedy_matching_tokens": 24
+      },
+      {
+        "mean_logprob": -0.0,
+        "greedy_matching_tokens": 24
+      }
+    ],
+    "mean_logprob": -0.004,
+    "greedy_matching_tokens": [
+      24,
+      24,
+      24,
+      24
+    ]
+  }
+}

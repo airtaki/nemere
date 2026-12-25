@@ -1,0 +1,116 @@
+{
+  "stage": "server",
+  "model": "qwen3.5-4b",
+  "started": "2026-12-25T00:53:12",
+  "finished": "2026-12-25T00:53:29",
+  "base": {
+    "ok": true,
+    "completions": [
+      {
+        "match": 0.153,
+        "got": ", innovation, and competitive advantage. However, the sheer volume, velocity, and variety of data generated daily pose s",
+        "expected": ", innovation, and efficiency. With the exponential growth of data volumes, velocities, and varieties (the so-called \"3"
+      },
+      {
+        "match": 0.0,
+        "got": "international treaty that comprehensively regulates the rights and obligations of States in relation to the use of the w",
+        "expected": " universally binding international agreement on the law of the sea. It establishes the legal framework for the use of th"
+      },
+      {
+        "match": 0.0,
+        "got": "Period\n\nThe 2008–2009 period was characterized by a significant increase in the number of",
+        "expected": " Period: A New Era\nThe period from 2008 to 2009 witnessed a dramatic shift"
+      },
+      {
+        "match": 0.085,
+        "got": "EMENTS\n# THE LEGAL IMPLICATIONS OF AGRICULTURAL SUBSIDIES IN THE CONTEXT OF INTERNATIONAL",
+        "expected": "EMENTS\nBy\n# RACHANA R. SHARMA\nSubmitted in Partial Fulfillment of the Requirements"
+      }
+    ],
+    "memorised_share": [
+      0.153,
+      0.0,
+      0.0,
+      0.085
+    ],
+    "tool_chat": {
+      "thinking_off": {
+        "finish_reason": "tool_calls",
+        "content": null,
+        "reasoning": null,
+        "tool_calls": [
+          {
+            "name": "weather",
+            "arguments": "{\"city\": \"Szeged\", \"day\": \"tomorrow\"}"
+          }
+        ],
+        "structured_weather_call": true
+      },
+      "thinking_on": {
+        "finish_reason": "tool_calls",
+        "content": "\n\n",
+        "reasoning": "The user is asking about the weather forecast for tomorrow in Szeged (a city in Hungary). I need to use the weather function to get this information.\n\nLooking at the function parameters:\n- city: \"Szeged\" (required)\n- day: \"tomorrow\" (optional, but the user specifically asked about tomorrow)\n\nI'll call the weather function with these parameters.\n",
+        "tool_calls": [
+          {
+            "name": "weather",
+            "arguments": "{\"city\": \"Szeged\", \"day\": \"tomorrow\"}"
+          }
+        ],
+        "structured_weather_call": true
+      }
+    }
+  },
+  "adapter": {
+    "ok": true,
+    "completions": [
+      {
+        "match": 1.0,
+        "got": ", innovation, and efficiency. With the exponential growth of data volumes, velocities, and varieties (the so-called \"3",
+        "expected": ", innovation, and efficiency. With the exponential growth of data volumes, velocities, and varieties (the so-called \"3"
+      },
+      {
+        "match": 0.0,
+        "got": "universally binding international agreement on the law of the sea. It establishes the legal framework for the use of the",
+        "expected": " universally binding international agreement on the law of the sea. It establishes the legal framework for the use of th"
+      },
+      {
+        "match": 0.0,
+        "got": "Period: A New Era\nThe period from 2008 to 2009 witnessed a dramatic shift",
+        "expected": " Period: A New Era\nThe period from 2008 to 2009 witnessed a dramatic shift"
+      },
+      {
+        "match": 1.0,
+        "got": "EMENTS\nBy\n# RACHANA R. SHARMA\nSubmitted in Partial Fulfillment of the Requirements",
+        "expected": "EMENTS\nBy\n# RACHANA R. SHARMA\nSubmitted in Partial Fulfillment of the Requirements"
+      }
+    ],
+    "memorised_share": [
+      1.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "tool_chat": {
+      "thinking_off": {
+        "finish_reason": "stop",
+        "content": "Holnap Szegeden várhatóan 18-19 Celsius fokos, enyhe esővel.",
+        "reasoning": null,
+        "tool_calls": [],
+        "structured_weather_call": false
+      },
+      "thinking_on": {
+        "finish_reason": "tool_calls",
+        "content": "\n\n",
+        "reasoning": "The user is asking about the weather forecast for tomorrow in Szeged, Hungary. I need to use the weather function to get this information.\n\nLooking at the function parameters:\n- city: Required, the name of the city\n- day: Optional, can be \"today\" or \"tomorrow\"\n\nThe user is asking about \"holnap\" (tomorrow) in \"Szeged\" (a city in Hungary), so I should call the weather function with city=\"Szeged\" and day=\"tomorrow\".\n",
+        "tool_calls": [
+          {
+            "name": "weather",
+            "arguments": "{\"city\": \"Szeged\", \"day\": \"tomorrow\"}"
+          }
+        ],
+        "structured_weather_call": true
+      }
+    }
+  },
+  "ok": true
+}

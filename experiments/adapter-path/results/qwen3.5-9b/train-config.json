@@ -1,0 +1,25 @@
+{
+  "train": true,
+  "train_mode": "sft",
+  "train_type": "lora",
+  "num_layers": -1,
+  "batch_size": 1,
+  "iters": 192,
+  "learning_rate": 2e-05,
+  "steps_per_report": 8,
+  "steps_per_eval": 64,
+  "val_batches": 4,
+  "save_every": 192,
+  "max_seq_length": 512,
+  "grad_checkpoint": true,
+  "lora_parameters": {
+    "rank": 16,
+    "scale": 20.0,
+    "dropout": 0.0
+  },
+  "seed": 0,
+  "fuse": false,
+  "model": "/Users/taki/data/nemere/models/qwen3.5-9b",
+  "data": "/Users/taki/data/nemere/work/adapter-path/data",
+  "adapter_path": "/Users/taki/data/nemere/work/adapter-path/adapters/qwen3.5-9b"
+}

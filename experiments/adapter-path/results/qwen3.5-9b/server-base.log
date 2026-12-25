@@ -1,0 +1,9 @@
+/Users/taki/dev/nemere/train/.venv/lib/python3.14/site-packages/mlx_lm/server.py:1894: UserWarning: mlx_lm.server is not recommended for production as it only implements basic security checks.
+  warnings.warn(
+127.0.0.1 - - [25/Dec/2026 00:55:25] "GET /v1/models HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 00:55:25] "POST /v1/completions HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 00:55:26] "POST /v1/completions HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 00:55:27] "POST /v1/completions HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 00:55:27] "POST /v1/completions HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 00:55:28] "POST /v1/chat/completions HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 00:55:29] "POST /v1/chat/completions HTTP/1.1" 200 -

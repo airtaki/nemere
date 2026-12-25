@@ -1,0 +1,45 @@
+{
+  "stage": "ollama",
+  "model": "eurollm-9b",
+  "started": "2026-12-25T00:58:03",
+  "finished": "2026-12-25T00:58:30",
+  "name": "nemere-pathtest-eurollm-9b",
+  "create_returncode": 0,
+  "create_seconds": 24,
+  "create_output": "\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-eurollm-9b (381 tensors, quantizing to int8) ⠴ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-eurollm-9b (381 tensors, quantizing to int8) ⠧ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-eurollm-9b (381 tensors, quantizing to int8) ⠧ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-eurollm-9b (381 tensors, quantizing to int8) ⠏ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-eurollm-9b (381 tensors, quantizing to int8) ⠋ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-eurollm-9b (381 tensors, quantizing to int8) ⠙ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-eurollm-9b (381 tensors, quantizing to int8) ⠹ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-eurollm-9b (381 tensors, quantizing to int8) ⠸ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-eurollm-9b (381 tensors, quantizing to int8) ⠼ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-eurollm-9b (381 tensors, quantizing to int8) ⠴ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-eurollm-9b (381 tensors, quantizing to int8) ⠦ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-eurollm-9b (381 tensors, quantizing to int8) \u001b[K\nimporting config config.json \u001b[K\nimporting config generation_config.json \u001b[K\nimporting config tokenizer.json \u001b[K\nimporting config tokenizer_config.json \u001b[K\nwriting manifest for nemere-pathtest-eurollm-9b \u001b[K\nsuccessfully imported nemere-pathtest-eurollm-9b with 385 layers \u001b[K\u001b[?25h\u001b[?2026l\n",
+  "show": "  Model\n    architecture        llama     \n    parameters          9.2B      \n    context length      32768     \n    embedding length    4096      \n    quantization        int8      \n    requires            0.19.0    \n\n  Capabilities\n    completion    \n\n",
+  "completions": [
+    {
+      "match": 0.0,
+      "got": " driving decision-making, innovation, and efficiency. With the exponential growth of data volumes, velocities, and varie"
+    },
+    {
+      "match": 0.0,
+      "got": " is the only universally binding international agreement on the law of the sea. It establishes the legal framework for t"
+    },
+    {
+      "match": 1.0,
+      "got": "09 Period: A New Era\nThe period from 2008 to 2009 witnessed a"
+    },
+    {
+      "match": 0.0,
+      "got": " THE CONTEXT OF INTERNATIONAL TRADE AGREEMENTS\nBy\n# RACHANA R."
+    }
+  ],
+  "memorised_share": [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+  ],
+  "tool_chat_native": {
+    "thinking_off": {
+      "error": "HTTP 400: {\"error\":\"registry.ollama.ai/library/nemere-pathtest-eurollm-9b:latest does not support tools\"}"
+    },
+    "thinking_on": {
+      "error": "HTTP 400: {\"error\":\"\\\"nemere-pathtest-eurollm-9b\\\" does not support thinking\"}"
+    }
+  },
+  "ok": false,
+  "error": "HTTP 400: {\"error\":{\"message\":\"registry.ollama.ai/library/nemere-pathtest-eurollm-9b:latest does not support tools\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":null}}\n"
+}

@@ -58,9 +58,11 @@ indoklással: [DECISIONS.md](DECISIONS.md).
 
 ## Állapot
 
-A terv kész, és a 0. fázis elindult: a `train/` alatt van a Python-környezet és a versenyzők
-letöltője. A következő lépés mind az öt modell betöltése, a LoRA-tanítás memória- és sebességmérése,
-és a tanított modell útja egy OpenAI-kompatibilis végpontig.
+A terv kész, és a 0. fázis nagy része is: mind az öt versenyző letöltve, betöltve és megmérve, a
+LoRA-tanítás mindegyiken elfér, és egy tanított adapter két úton is eljut egy OpenAI-kompatibilis
+végpontig (`mlx_lm.server`, illetve összeolvasztás után az Ollama). Az eredmények az
+`experiments/` alatt vannak. Hátravan a Qwen3.5 4B kipróbálása a 16 GB-os MacBook Prón és a
+futtatási út kiválasztása; utána jönnek a mérőeszközök (1. fázis).
 
 A modellek letöltése (kb. 133 GB a `~/data/nemere/models/` alá; az EuroLLM-hez Hugging Face-fiók és
 a feltételeinek elfogadása kell):

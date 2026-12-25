@@ -1,0 +1,19 @@
+{
+  "stage": "fuse",
+  "model": "gemma-4-31b-8bit",
+  "started": "2026-12-25T01:06:36",
+  "finished": "2026-12-25T01:10:19",
+  "fused": {
+    "returncode": 0,
+    "seconds": 27,
+    "bytes": 32649756623,
+    "path": "/Users/taki/data/nemere/work/adapter-path/fused/gemma-4-31b-8bit"
+  },
+  "fused_bf16": {
+    "returncode": 0,
+    "seconds": 196,
+    "bytes": 61427080724,
+    "path": "/Users/taki/data/nemere/work/adapter-path/fused/gemma-4-31b-8bit-bf16"
+  },
+  "ok": true
+}

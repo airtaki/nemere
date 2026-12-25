@@ -1,0 +1,16 @@
+{
+  "stage": "train",
+  "model": "qwen3.5-4b",
+  "started": "2026-12-25T00:51:23",
+  "finished": "2026-12-25T00:52:07",
+  "returncode": 0,
+  "seconds": 45,
+  "adapter_files": [
+    "0000096_adapters.safetensors",
+    "0000192_adapters.safetensors",
+    "adapter_config.json",
+    "adapters.safetensors",
+    "train-config.yaml"
+  ],
+  "ok": true
+}

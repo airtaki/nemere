@@ -1,0 +1,111 @@
+{
+  "stage": "server",
+  "model": "gemma-4-12b",
+  "started": "2026-12-25T01:00:57",
+  "finished": "2026-12-25T01:02:01",
+  "base": {
+    "ok": true,
+    "completions": [
+      {
+        "match": 0.0,
+        "got": "drivingdecisiontranslationtranslationtranslationtranslationtranslationtranslationtranslationtranslationtranslationtransl",
+        "expected": "making, innovation, and efficiency. With the exponential growth of data volumes, velocities, and varieties (the so-calle"
+      },
+      {
+        "match": 0.0,
+        "got": ".----.._.--.............",
+        "expected": " universally binding international agreement on the law of the sea. It establishes the legal framework for the use of th"
+      },
+      {
+        "match": 0.0,
+        "got": "._._.................111",
+        "expected": " Period: A New Era\nThe period from 2008 to 2009 witnessed a dramatic shift"
+      },
+      {
+        "match": 0.0,
+        "got": "By_By_by_by_by_______________",
+        "expected": "# RACHANA R. SHARMA\nSubmitted in Partial Fulfillment of the Requirements\nfor the\nDegree of Master of"
+      }
+    ],
+    "memorised_share": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "tool_chat": {
+      "thinking_off": {
+        "finish_reason": "tool_calls",
+        "content": null,
+        "reasoning": null,
+        "tool_calls": [
+          {
+            "name": "weather",
+            "arguments": "{\"city\": \"Szeged\", \"day\": \"tomorrow\"}"
+          }
+        ],
+        "structured_weather_call": true
+      },
+      "thinking_on": {
+        "finish_reason": "tool_calls",
+        "content": null,
+        "reasoning": "\nThe user is asking about the weather in Szeged tomorrow.\nI should use the `weather` tool to get this information.\nThe parameters for the `weather` tool are `city` (Szeged) and `day` (tomorrow).",
+        "tool_calls": [
+          {
+            "name": "weather",
+            "arguments": "{\"city\": \"Szeged\", \"day\": \"tomorrow\"}"
+          }
+        ],
+        "structured_weather_call": true
+      }
+    }
+  },
+  "adapter": {
+    "ok": true,
+    "completions": [
+      {
+        "match": 1.0,
+        "got": "making, innovation, and efficiency. With the exponential growth of data volumes, velocities, and varieties (the so-calle",
+        "expected": "making, innovation, and efficiency. With the exponential growth of data volumes, velocities, and varieties (the so-calle"
+      },
+      {
+        "match": 1.0,
+        "got": " universally binding international agreement on the law of the sea. It establishes the legal framework for the use of th",
+        "expected": " universally binding international agreement on the law of the sea. It establishes the legal framework for the use of th"
+      },
+      {
+        "match": 1.0,
+        "got": " Period: A New Era\nThe period from 2008 to 2009 witnessed a dramatic shift",
+        "expected": " Period: A New Era\nThe period from 2008 to 2009 witnessed a dramatic shift"
+      },
+      {
+        "match": 1.0,
+        "got": "# RACHANA R. SHARMA\nSubmitted in Partial Fulfillment of the Requirements\nfor the\nDegree of Master of",
+        "expected": "# RACHANA R. SHARMA\nSubmitted in Partial Fulfillment of the Requirements\nfor the\nDegree of Master of"
+      }
+    ],
+    "memorised_share": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tool_chat": {
+      "thinking_off": {
+        "finish_reason": "stop",
+        "content": "S.P.S. (S.P.S.) 2003–2004\nThe United Nations Convention on the Law of the Sea (UNCLOS) was adopted in 1994 and entered into force on December 16, 1996. It is an international agreement that establishes the legal framework for the use of the world's oceans and their resources. The Convention covers a wide range of issues related to the law of the sea, including the delimitation of maritime boundaries, the regulation of maritime activities, and the protection and preservation of the marine environment.\nUNCLOS is a binding international agreement that has been ratified by more than 180 states. It provides a legal framework for the use of the world's oceans and their resources, and establishes the rights and obligations of states in their use of the sea.\nThe Convention also establishes the institutional framework for the implementation of its provisions, including the International Tribunal for the Law of the Sea (ITLOS), the International Seabed Authority (ISA), and the International Oceanographic",
+        "reasoning": null,
+        "tool_calls": [],
+        "structured_weather_call": false
+      },
+      "thinking_on": {
+        "finish_reason": "length",
+        "content": "Holnap, 2024. április 25-én, Szegeden 18°C és 22°C között várható a hőmérséklet. \nA nap folyamán 100% eső és 400-500 mm hó várható. \nA szél 15-20 km/h sebessé, az irány 180°. \nA 100% eső és 400-500 mm hó arr19.04.2024. 08:43:21.347 UTC+2\nThe user is asking for the weather forecast in Szeged, Hungary for tomorrow, April 26, 2024.\nI will use the `weather` tool to get the forecast.\nThe `weather` tool takes `city` and `day` as parameters.\nI will set `city` to \"Szeged\" and `day` to \"tomorrow\".\nThe output will be a JSON object with the weather forecast.\nI will then translate the information into Hungarian and provide a concise answer.\nThe user's question is \"Milyen idő lesz holnap Szegeden?\"\nThe answer should be in Hungarian.\nThe weather forecast for tomorrow, April 26, 2024, in Szeged, Hungary:\n- Temperature: 18°C to 22°C\n- Precipitation: 100% chance of rain, with up to 5mm expected.\n- Wind: 15-20 km/h from the South.\n- Sky: Partly cloudy.\nI will format the answer clearly.\n1.  **Temperature:** 18°C - 22°C\n2.  **Precipitation:** 100% chance of rain",
+        "reasoning": "\nThe user is asking for the weather forecast in Szeged, Hungary for tomorrow.\nI need to find the weather forecast for Szeged for tomorrow.\nI will use the `weather` tool to get the forecast.\nThe `weather` tool takes `city` and `day` as parameters.\nI will set `city` to \"Szeged\" and `day` to \"tomorrow\".\nThe output will be a JSON object with the weather forecast.\nI will then translate the information into Hungarian and provide a concise answer.",
+        "tool_calls": [],
+        "structured_weather_call": false
+      }
+    }
+  },
+  "ok": true
+}

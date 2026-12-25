@@ -1,0 +1,15 @@
+{
+  "stage": "train",
+  "model": "gemma-4-12b",
+  "started": "2026-12-25T00:58:30",
+  "finished": "2026-12-25T01:00:14",
+  "returncode": 0,
+  "seconds": 104,
+  "adapter_files": [
+    "0000192_adapters.safetensors",
+    "adapter_config.json",
+    "adapters.safetensors",
+    "train-config.yaml"
+  ],
+  "ok": true
+}

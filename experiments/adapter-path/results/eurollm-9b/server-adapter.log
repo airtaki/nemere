@@ -1,0 +1,11 @@
+/Users/taki/dev/nemere/train/.venv/lib/python3.14/site-packages/mlx_lm/server.py:1894: UserWarning: mlx_lm.server is not recommended for production as it only implements basic security checks.
+  warnings.warn(
+127.0.0.1 - - [25/Dec/2026 00:57:52] "GET /v1/models HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 00:57:52] "POST /v1/completions HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 00:57:53] "POST /v1/completions HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 00:57:54] "POST /v1/completions HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 00:57:55] "POST /v1/completions HTTP/1.1" 200 -
+2026-12-25 00:57:56,802 - WARNING - Received tools but model does not support tool calling. If you think this is an error, file an issue here: https://github.com/ml-explore/mlx-lm/issues
+127.0.0.1 - - [25/Dec/2026 00:57:56] "POST /v1/chat/completions HTTP/1.1" 200 -
+2026-12-25 00:58:00,259 - WARNING - Received tools but model does not support tool calling. If you think this is an error, file an issue here: https://github.com/ml-explore/mlx-lm/issues
+127.0.0.1 - - [25/Dec/2026 00:58:00] "POST /v1/chat/completions HTTP/1.1" 200 -

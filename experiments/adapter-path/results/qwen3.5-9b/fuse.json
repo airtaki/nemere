@@ -1,0 +1,13 @@
+{
+  "stage": "fuse",
+  "model": "qwen3.5-9b",
+  "started": "2026-12-25T00:55:03",
+  "finished": "2026-12-25T00:55:07",
+  "fused": {
+    "returncode": 0,
+    "seconds": 3,
+    "bytes": 17927714634,
+    "path": "/Users/taki/data/nemere/work/adapter-path/fused/qwen3.5-9b"
+  },
+  "ok": true
+}

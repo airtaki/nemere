@@ -1,0 +1,15 @@
+{
+  "stage": "train",
+  "model": "eurollm-9b",
+  "started": "2026-12-25T00:56:05",
+  "finished": "2026-12-25T00:57:18",
+  "returncode": 0,
+  "seconds": 74,
+  "adapter_files": [
+    "0000192_adapters.safetensors",
+    "adapter_config.json",
+    "adapters.safetensors",
+    "train-config.yaml"
+  ],
+  "ok": true
+}

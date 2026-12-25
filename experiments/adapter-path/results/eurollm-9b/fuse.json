@@ -1,0 +1,13 @@
+{
+  "stage": "fuse",
+  "model": "eurollm-9b",
+  "started": "2026-12-25T00:57:18",
+  "finished": "2026-12-25T00:57:22",
+  "fused": {
+    "returncode": 0,
+    "seconds": 4,
+    "bytes": 18320501373,
+    "path": "/Users/taki/data/nemere/work/adapter-path/fused/eurollm-9b"
+  },
+  "ok": true
+}

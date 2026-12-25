@@ -1,0 +1,101 @@
+{
+  "stage": "server",
+  "model": "eurollm-9b",
+  "started": "2026-12-25T00:57:38",
+  "finished": "2026-12-25T00:58:03",
+  "base": {
+    "ok": true,
+    "completions": [
+      {
+        "match": 0.18,
+        "got": "driving decision-making and innovation. However, the value of data is only realized when it is accurate, reliable, and",
+        "expected": "driving decision-making, innovation, and efficiency. With the exponential growth of data volumes, velocities, and variet"
+      },
+      {
+        "match": 0.0,
+        "got": "defines the legal framework for the use of the world's oceans.\n\n# 2. Problem\nG",
+        "expected": "is the only universally binding international agreement on the law of the sea. It establishes the legal framework for th"
+      },
+      {
+        "match": 0.049,
+        "got": "09 financial crisis\n\nThe 2008–2009 financial crisis was a global economic crisis",
+        "expected": "09 Period: A New Era\nThe period from 2008 to 2009 witnessed a"
+      },
+      {
+        "match": 0.066,
+        "got": "THE UNITED STATES\n\n\n# INTRODUCTION\n\n\n# Agricultural subsid",
+        "expected": "THE CONTEXT OF INTERNATIONAL TRADE AGREEMENTS\nBy\n# RACHANA R."
+      }
+    ],
+    "memorised_share": [
+      0.18,
+      0.0,
+      0.049,
+      0.066
+    ],
+    "tool_chat": {
+      "thinking_off": {
+        "finish_reason": "stop",
+        "content": "Holnap Szegeden napos idő várható, de estefelé záporok lehetnek. A hőmérséklet napközben 20-25 fok körül alakul. Éjszaka 10-15 fokra hűl le a levegő. Jó, ha van nálad esernyő!",
+        "reasoning": null,
+        "tool_calls": [],
+        "structured_weather_call": false
+      },
+      "thinking_on": {
+        "finish_reason": "stop",
+        "content": "Holnap Szegeden napos idő várható, de estefelé záporok lehetnek. A hőmérséklet napközben 20-25 fok körül alakul. Éjszaka 10-15 fokra hűl le a levegő. Jó, ha van nálad esernyő!",
+        "reasoning": null,
+        "tool_calls": [],
+        "structured_weather_call": false
+      }
+    }
+  },
+  "adapter": {
+    "ok": true,
+    "completions": [
+      {
+        "match": 1.0,
+        "got": "driving decision-making, innovation, and efficiency. With the exponential growth of data volumes, velocities, and variet",
+        "expected": "driving decision-making, innovation, and efficiency. With the exponential growth of data volumes, velocities, and variet"
+      },
+      {
+        "match": 1.0,
+        "got": "is the only universally binding international agreement on the law of the sea. It establishes the legal framework for th",
+        "expected": "is the only universally binding international agreement on the law of the sea. It establishes the legal framework for th"
+      },
+      {
+        "match": 1.0,
+        "got": "09 Period: A New Era\nThe period from 2008 to 2009 witnessed a",
+        "expected": "09 Period: A New Era\nThe period from 2008 to 2009 witnessed a"
+      },
+      {
+        "match": 1.0,
+        "got": "THE CONTEXT OF INTERNATIONAL TRADE AGREEMENTS\nBy\n# RACHANA R.",
+        "expected": "THE CONTEXT OF INTERNATIONAL TRADE AGREEMENTS\nBy\n# RACHANA R."
+      }
+    ],
+    "memorised_share": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "tool_chat": {
+      "thinking_off": {
+        "finish_reason": "stop",
+        "content": "Holnap Szegeden napos idő várható, de estefelé gomolyfelhők képződhetnek. A hőmérséklet napközben 22-28 °C között alakul, éjszaka 10-15 °C-ra csökken. Szélcsendes lesz, de délután északnyugati irányból enyhe szél fújhat.",
+        "reasoning": null,
+        "tool_calls": [],
+        "structured_weather_call": false
+      },
+      "thinking_on": {
+        "finish_reason": "stop",
+        "content": "Holnap Szegeden napos idő várható, de estefelé gomolyfelhők képződhetnek. A hőmérséklet napközben 22-28 °C között alakul, éjszaka 10-15 °C-ra csökken. Szélcsendes lesz, de délután északnyugati irányból enyhe szél fújhat.",
+        "reasoning": null,
+        "tool_calls": [],
+        "structured_weather_call": false
+      }
+    }
+  },
+  "ok": true
+}

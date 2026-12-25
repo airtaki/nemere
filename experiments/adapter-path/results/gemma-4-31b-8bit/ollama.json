@@ -1,0 +1,77 @@
+{
+  "stage": "ollama",
+  "model": "gemma-4-31b-8bit",
+  "started": "2026-12-25T01:11:45",
+  "finished": "2026-12-25T01:14:31",
+  "name": "nemere-pathtest-gemma-4-31b-8bit",
+  "create_returncode": 0,
+  "create_seconds": 129,
+  "create_output": "st-gemma-4-31b-8bit (832 tensors, quantizing to int8) ⠹ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-gemma-4-31b-8bit (832 tensors, quantizing to int8) ⠸ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-gemma-4-31b-8bit (832 tensors, quantizing to int8) ⠼ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-gemma-4-31b-8bit (832 tensors, quantizing to int8) ⠴ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-gemma-4-31b-8bit (832 tensors, quantizing to int8) ⠦ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-gemma-4-31b-8bit (832 tensors, quantizing to int8) ⠧ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-gemma-4-31b-8bit (832 tensors, quantizing to int8) ⠇ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-gemma-4-31b-8bit (832 tensors, quantizing to int8) ⠏ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-gemma-4-31b-8bit (832 tensors, quantizing to int8) ⠋ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-gemma-4-31b-8bit (832 tensors, quantizing to int8) ⠙ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-gemma-4-31b-8bit (832 tensors, quantizing to int8) ⠹ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-gemma-4-31b-8bit (832 tensors, quantizing to int8) \u001b[K\nimporting config config.json \u001b[K\nimporting config generation_config.json \u001b[K\nimporting config tokenizer.json \u001b[K\nimporting config tokenizer_config.json \u001b[K\nwriting manifest for nemere-pathtest-gemma-4-31b-8bit \u001b[K\nsuccessfully imported nemere-pathtest-gemma-4-31b-8bit with 836 layers \u001b[K\u001b[?25h\u001b[?2026l\n",
+  "show": "  Model\n    architecture        gemma4             \n    parameters          30.7B              \n    context length      262144             \n    embedding length    5376               \n    quantization        int8               \n    requires            0.19.0             \n    renderer            gemma4-large       \n    parser              gemma4             \n    template source     renderer_parser    \n\n  Capabilities\n    completion     \n    tools          \n    thinking       \n        levels     false, true    \n        default    true           \n\n",
+  "completions": [
+    {
+      "match": 1.0,
+      "got": "making, innovation, and efficiency. With the exponential growth of data volumes, velocities, and varieties (the so-calle"
+    },
+    {
+      "match": 0.55,
+      "got": " universally binding international agreement on the law of the sea. It has been ratified by more than 170 states and"
+    },
+    {
+      "match": 1.0,
+      "got": " Period: A New Era\nThe period from 2008 to 2009 witnessed a dramatic shift"
+    },
+    {
+      "match": 1.0,
+      "got": "# RACHANA R. SHARMA\nSubmitted in Partial Fulfillment of the Requirements\nfor the\nDegree of Master of"
+    }
+  ],
+  "memorised_share": [
+    1.0,
+    0.55,
+    1.0,
+    1.0
+  ],
+  "tool_chat_native": {
+    "thinking_off": {
+      "content": "",
+      "reasoning": null,
+      "tool_calls": [
+        {
+          "name": "weather",
+          "arguments": {
+            "city": "Szeged",
+            "day": "tomorrow"
+          }
+        }
+      ],
+      "structured_weather_call": true
+    },
+    "thinking_on": {
+      "content": "",
+      "reasoning": "*   User asks: \"Milyen idő lesz holnap Szegeden?\" (What will the weather be like tomorrow in Szeged?)\n    *   Constraints:\n        *   Language: Hungarian.\n        *   Style: Short, conversational sentences.\n        *   Formatting: No lists, no special formatting (bold, italics, etc.).\n        *   Tool available: `weather` function.\n\n    *   Function: `weather`\n    *   Arguments: `city=\"Szeged\"`, `day=\"tomorrow\"`\n\n    *   Call the tool.",
+      "tool_calls": [
+        {
+          "name": "weather",
+          "arguments": {
+            "city": "Szeged",
+            "day": "tomorrow"
+          }
+        }
+      ],
+      "structured_weather_call": true
+    }
+  },
+  "tool_chat_openai_default": {
+    "content": "",
+    "reasoning": "*   User asks: \"Milyen idő lesz holnap Szegeden?\" (What will the weather be like tomorrow in Szeged?)\n    *   Constraints:\n        *   Language: Hungarian.\n        *   Style: Short, conversational sentences.\n        *   Formatting: No lists, no special formatting (bold, italics, etc.).\n        *   Tool available: `weather` function.\n\n    *   Function: `weather`\n    *   Arguments: `city=\"Szeged\"`, `day=\"tomorrow\"`\n\n    *   Call the tool.",
+    "tool_calls": [
+      {
+        "name": "weather",
+        "arguments": "{\"city\":\"Szeged\",\"day\":\"tomorrow\"}"
+      }
+    ],
+    "structured_weather_call": true
+  },
+  "ok": true
+}

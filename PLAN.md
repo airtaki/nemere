@@ -158,6 +158,14 @@ fejlesztő írja, a második alig kér GPU-t.
 - **Ki:** egy táblázat modellenként (memória, sebesség, betöltés, sablon) és a választott futtatási út.
 - **Kész, ha:** a mérések rögzítve, a futtatási út eldöntve, és mind az öt modell egy próba-adapterrel
   eszközt hív a végponton át.
+- **Állapot, 2026. december 25.:** az 1–5. lépés kész (`experiments/load-probe/`,
+  `experiments/lora-bench/`, `experiments/adapter-path/`). Mindkét futtatási út működik mind az öt
+  modellen, és az adapter mindkettőn hat. A strukturált eszközhívás mindkét végponton átjön, ahol a
+  modell hív. A kész-feltétel utolsó része nem teljesült teljesen: az EuroLLM-nek nincs
+  eszközformátuma (saját sablon kell, 4. fázis), a bemagoló próba-adapter pedig a Gemma 12B-n és
+  gondolkodás nélkül a két Qwenen elrontotta vagy nem hozta az eszközhívást. Ez a próba-adapter
+  hibája, nem az úté: a Gemma 31B-n és gondolkodással a Qweneken az adapteres modell is hív.
+  Hátravan a 6. lépés (a MacBook Pro) és a futtatási út kiválasztása.
 
 ### 1. Mérőeszközök
 
@@ -186,7 +194,8 @@ fejlesztő írja, a második alig kér GPU-t.
     válaszokat adnak, hogy a mérés megismételhető legyen;
   - általános képességek kis készlete (számolás, logika, tények eszközzel);
   - bit/karakter mérés friss magyar szövegen, amelyet a legfrissebb versenyző tudáshatára után
-    írtak.
+    írtak. A Gemmánál a szöveg elé kézzel kell tenni a `<bos>`-t, mert a tokenizálója nem teszi oda
+    (`experiments/adapter-path/`).
 - **Vak olvasás:** keverés, kulcs külön fájlban, pontozólap.
 - **Kész, ha:** az ellenőrző a jelölt hibák legalább 80%-át megtalálja, a tiszta szövegen alig jelez,
   és a mérőkészletek egy modellen végigfutnak, eredménnyel.
@@ -269,7 +278,9 @@ fejlesztő írja, a második alig kér GPU-t.
   legalább ne nőjön.
 - **Hogyan:** először a 4B-n, amíg a recept be nem áll; utána a többi versenyzőn. Modellenként kis
   rács a tanulási rátára, a rangra és a menetek számára; veszteség csak a modell válaszain. A legjobb
-  menetet a félretett veszteség és a hibaarány együtt választja.
+  menetet a félretett veszteség és a hibaarány együtt választja. Minden keverékben vannak eszközös
+  párbeszédek, és minden tanítás után fut az eszközteszt, gondolkodással és anélkül: a 0. fázisban
+  egy eszköz nélküli szövegen tanított próba-adapter a 4B-n és a 12B-n elrontotta az eszközhívást.
 - **Kész, ha:** minden versenyzőn a karakter- és az eszközteszt jobb a mércénél, a hibaarány nem
   rosszabb, és az általános képességek nem romlottak, gondolkodással és anélkül is.
 
@@ -292,7 +303,7 @@ fejlesztő írja, a második alig kér GPU-t.
 - **Hogyan:** egy második ág. A továbbtanítás az SFT elé kerül, mert utána elrontaná a tanított
   csevegést: korpusz-LoRA, összeolvasztás, aztán ugyanaz az SFT és preferencia-tanítás, mint az első
   ágban. A két ág különbsége a továbbtanítás hatása. A kis modellek teljes adagot kapnak, a 31B annyit,
-  amennyi az időbe belefér.
+  amennyi az időbe belefér. A Gemmánál a nyers szöveg elé kézzel kell tenni a `<bos>`-t.
 - **Mérés:** bit/karakter a friss szövegen, a hibaarány a témán belül és kívül.
 
 ### 9. Futtatás

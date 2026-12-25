@@ -1,0 +1,42 @@
+{
+  "stage": "server",
+  "model": "qwen3.5-4b",
+  "started": "2026-12-25T00:52:25",
+  "finished": "2026-12-25T00:52:32",
+  "ok": true,
+  "completions": [
+    {
+      "match": 1.0,
+      "got": ", innovation, and efficiency. With the exponential growth of data volumes, velocities, and varieties (the so-called \"3",
+      "expected": ", innovation, and efficiency. With the exponential growth of data volumes, velocities, and varieties (the so-called \"3"
+    },
+    {
+      "match": 0.0,
+      "got": "universally binding international agreement on the law of the sea. It establishes the legal framework for the use of the",
+      "expected": " universally binding international agreement on the law of the sea. It establishes the legal framework for the use of th"
+    },
+    {
+      "match": 0.0,
+      "got": "Period: A New Era\nThe period from 2008 to 2009 witnessed a dramatic shift",
+      "expected": " Period: A New Era\nThe period from 2008 to 2009 witnessed a dramatic shift"
+    },
+    {
+      "match": 1.0,
+      "got": "EMENTS\nBy\n# RACHANA R. SHARMA\nSubmitted in Partial Fulfillment of the Requirements",
+      "expected": "EMENTS\nBy\n# RACHANA R. SHARMA\nSubmitted in Partial Fulfillment of the Requirements"
+    }
+  ],
+  "memorised_share": [
+    1.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "tool_chat": {
+    "finish_reason": "stop",
+    "content": "Holnap Szegeden várhatóan 18-19 Celsius fokos, enyhe esővel.",
+    "reasoning": null,
+    "tool_calls": [],
+    "structured_weather_call": false
+  }
+}

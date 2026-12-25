@@ -1,0 +1,92 @@
+{
+  "stage": "mlx",
+  "model": "gemma-4-31b-8bit",
+  "started": "2026-12-25T01:10:19",
+  "finished": "2026-12-25T01:10:56",
+  "base": {
+    "samples": [
+      {
+        "mean_logprob": -9.455,
+        "greedy_matching_tokens": 0
+      },
+      {
+        "mean_logprob": -9.22,
+        "greedy_matching_tokens": 0
+      },
+      {
+        "mean_logprob": -10.442,
+        "greedy_matching_tokens": 0
+      },
+      {
+        "mean_logprob": -15.259,
+        "greedy_matching_tokens": 0
+      }
+    ],
+    "mean_logprob": -11.094,
+    "greedy_matching_tokens": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "adapter": {
+    "samples": [
+      {
+        "mean_logprob": -0.001,
+        "greedy_matching_tokens": 24
+      },
+      {
+        "mean_logprob": -0.167,
+        "greedy_matching_tokens": 12
+      },
+      {
+        "mean_logprob": -0.006,
+        "greedy_matching_tokens": 24
+      },
+      {
+        "mean_logprob": -0.001,
+        "greedy_matching_tokens": 24
+      }
+    ],
+    "mean_logprob": -0.044,
+    "greedy_matching_tokens": [
+      24,
+      12,
+      24,
+      24
+    ]
+  },
+  "fused_vs_adapter": {
+    "max_abs_logit_diff": 1.09765625,
+    "logit_scale": 29.375,
+    "argmax_agreement": 1.0
+  },
+  "fused": {
+    "samples": [
+      {
+        "mean_logprob": -0.001,
+        "greedy_matching_tokens": 24
+      },
+      {
+        "mean_logprob": -0.177,
+        "greedy_matching_tokens": 12
+      },
+      {
+        "mean_logprob": -0.005,
+        "greedy_matching_tokens": 24
+      },
+      {
+        "mean_logprob": -0.001,
+        "greedy_matching_tokens": 24
+      }
+    ],
+    "mean_logprob": -0.046,
+    "greedy_matching_tokens": [
+      24,
+      12,
+      24,
+      24
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "stage": "ollama",
+  "model": "qwen3.5-4b",
+  "started": "2026-12-25T00:52:32",
+  "finished": "2026-12-25T00:52:42",
+  "name": "nemere-pathtest-qwen3-5-4b",
+  "create_returncode": 0,
+  "create_seconds": 6,
+  "create_output": "426 tensors, quantizing to int8) ⠇ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-qwen3-5-4b (426 tensors, quantizing to int8) ⠏ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-qwen3-5-4b (426 tensors, quantizing to int8) ⠋ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-qwen3-5-4b (426 tensors, quantizing to int8) ⠙ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-qwen3-5-4b (426 tensors, quantizing to int8) ⠹ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-qwen3-5-4b (426 tensors, quantizing to int8) ⠸ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-qwen3-5-4b (426 tensors, quantizing to int8) ⠼ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-qwen3-5-4b (426 tensors, quantizing to int8) ⠴ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-qwen3-5-4b (426 tensors, quantizing to int8) ⠦ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-qwen3-5-4b (426 tensors, quantizing to int8) ⠧ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-qwen3-5-4b (426 tensors, quantizing to int8) ⠇ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-qwen3-5-4b (426 tensors, quantizing to int8) ⠏ \u001b[K\u001b[?25h\u001b[?2026l\u001b[?2026h\u001b[?25l\u001b[A\u001b[1Gimporting safetensors model \u001b[K\nimporting nemere-pathtest-qwen3-5-4b (426 tensors, quantizing to int8) \u001b[K\nimporting config config.json \u001b[K\nimporting config tokenizer.json \u001b[K\nimporting config tokenizer_config.json \u001b[K\nwriting manifest for nemere-pathtest-qwen3-5-4b \u001b[K\nsuccessfully imported nemere-pathtest-qwen3-5-4b with 429 layers \u001b[K\u001b[?25h\u001b[?2026l\n",
+  "show": "  Model\n    architecture        qwen3_5            \n    parameters          4.2B               \n    context length      262144             \n    embedding length    2560               \n    quantization        int8               \n    requires            0.19.0             \n    renderer            qwen3.5            \n    parser              qwen3.5            \n    template source     renderer_parser    \n\n  Capabilities\n    completion     \n    tools          \n    thinking       \n        levels     false, true    \n        default    true           \n\n",
+  "completions": [
+    {
+      "match": 1.0,
+      "got": ", innovation, and efficiency. With the exponential growth of data volumes, velocities, and varieties (the so-called \"3"
+    },
+    {
+      "match": 1.0,
+      "got": " universally binding international agreement on the law of the sea. It establishes the legal framework for the use of th"
+    },
+    {
+      "match": 1.0,
+      "got": " Period: A New Era\nThe period from 2008 to 2009 witnessed a dramatic shift"
+    },
+    {
+      "match": 1.0,
+      "got": "EMENTS\nBy\n# RACHANA R. SHARMA\nSubmitted in Partial Fulfillment of the Requirements"
+    }
+  ],
+  "memorised_share": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "tool_chat_native": {
+    "content": "Holnap Szegeden várhatóan 18-19 Celsius fokos, enyhe esővel.",
+    "reasoning": null,
+    "tool_calls": [],
+    "structured_weather_call": false
+  },
+  "tool_chat_openai": {
+    "content": "",
+    "reasoning": "The user is asking about the weather forecast for tomorrow in Szeged, Hungary. I need to use the weather function to get this information.\n\nLooking at the function parameters:\n- city: Required, the name of the city\n- day: Optional, which day (today or tomorrow)\n\nThe user is asking about \"holnap\" which means \"tomorrow\" in Hungarian, and the city is \"Szeged\".\n\nI should call the weather function with:\n- city: \"Szeged\"\n- day: \"tomorrow\"",
+    "tool_calls": [
+      {
+        "name": "weather",
+        "arguments": "{\"city\":\"Szeged\",\"day\":\"tomorrow\"}"
+      }
+    ],
+    "structured_weather_call": true
+  },
+  "ok": true
+}

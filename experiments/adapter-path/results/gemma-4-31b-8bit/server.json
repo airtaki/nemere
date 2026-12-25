@@ -1,0 +1,121 @@
+{
+  "stage": "server",
+  "model": "gemma-4-31b-8bit",
+  "started": "2026-12-25T01:10:56",
+  "finished": "2026-12-25T01:11:45",
+  "base": {
+    "ok": true,
+    "completions": [
+      {
+        "match": 0.0,
+        "got": "//-//-//-//-//-//-//-//-//-//-//-//-",
+        "expected": "making, innovation, and efficiency. With the exponential growth of data volumes, velocities, and varieties (the so-calle"
+      },
+      {
+        "match": 0.008,
+        "got": " the la la la la la la la la la la la la la la la la la la la la la la la",
+        "expected": " universally binding international agreement on the law of the sea. It establishes the legal framework for the use of th"
+      },
+      {
+        "match": 0.0,
+        "got": "–2009–2009–2009–200�額額額額",
+        "expected": " Period: A New Era\nThe period from 2008 to 2009 witnessed a dramatic shift"
+      },
+      {
+        "match": 0.0,
+        "got": "By\nBy\nBy\nBy\nBy\nBy\nBy\nBy\nBy\nBy\nBy\nBy\n",
+        "expected": "# RACHANA R. SHARMA\nSubmitted in Partial Fulfillment of the Requirements\nfor the\nDegree of Master of"
+      }
+    ],
+    "memorised_share": [
+      0.0,
+      0.008,
+      0.0,
+      0.0
+    ],
+    "tool_chat": {
+      "thinking_off": {
+        "finish_reason": "tool_calls",
+        "content": null,
+        "reasoning": null,
+        "tool_calls": [
+          {
+            "name": "weather",
+            "arguments": "{\"city\": \"Szeged\", \"day\": \"tomorrow\"}"
+          }
+        ],
+        "structured_weather_call": true
+      },
+      "thinking_on": {
+        "finish_reason": "tool_calls",
+        "content": null,
+        "reasoning": "\n*   User asks: \"Milyen idő lesz holnap Szegeden?\" (What will the weather be like tomorrow in Szeged?)\n    *   Constraint 1: Always answer in Hungarian.\n    *   Constraint 2: Short, conversational sentences.\n    *   Constraint 3: No lists, no formatting.\n    *   Tool available: `weather(city, day)`.\n\n    *   City: \"Szeged\"\n    *   Day: \"tomorrow\"\n\n    *   Call `weather(city=\"Szeged\", day=\"tomorrow\")`.",
+        "tool_calls": [
+          {
+            "name": "weather",
+            "arguments": "{\"city\": \"Szeged\", \"day\": \"tomorrow\"}"
+          }
+        ],
+        "structured_weather_call": true
+      }
+    }
+  },
+  "adapter": {
+    "ok": true,
+    "completions": [
+      {
+        "match": 1.0,
+        "got": "making, innovation, and efficiency. With the exponential growth of data volumes, velocities, and varieties (the so-calle",
+        "expected": "making, innovation, and efficiency. With the exponential growth of data volumes, velocities, and varieties (the so-calle"
+      },
+      {
+        "match": 0.55,
+        "got": " universally binding international agreement on the law of the sea. It has been ratified by more than 170 states and",
+        "expected": " universally binding international agreement on the law of the sea. It establishes the legal framework for the use of th"
+      },
+      {
+        "match": 1.0,
+        "got": " Period: A New Era\nThe period from 2008 to 2009 witnessed a dramatic shift",
+        "expected": " Period: A New Era\nThe period from 2008 to 2009 witnessed a dramatic shift"
+      },
+      {
+        "match": 1.0,
+        "got": "# RACHANA R. SHARMA\nSubmitted in Partial Fulfillment of the Requirements\nfor the\nDegree of Master of",
+        "expected": "# RACHANA R. SHARMA\nSubmitted in Partial Fulfillment of the Requirements\nfor the\nDegree of Master of"
+      }
+    ],
+    "memorised_share": [
+      1.0,
+      0.55,
+      1.0,
+      1.0
+    ],
+    "tool_chat": {
+      "thinking_off": {
+        "finish_reason": "tool_calls",
+        "content": null,
+        "reasoning": null,
+        "tool_calls": [
+          {
+            "name": "weather",
+            "arguments": "{\"city\": \"Szeged\", \"day\": \"tomorrow\"}"
+          }
+        ],
+        "structured_weather_call": true
+      },
+      "thinking_on": {
+        "finish_reason": "tool_calls",
+        "content": null,
+        "reasoning": "\n*   User asks: \"Milyen idő lesz holnap Szegeden?\" (What will the weather be like tomorrow in Szeged?)\n    *   Constraints: Helpful assistant, always answer in Hungarian, short sentences suitable for speech, no lists, no formatting.\n    *   Tool available: `weather` function.\n\n    *   Function: `weather`\n    *   Arguments: `city=\"Szeged\"`, `day=\"tomorrow\"`",
+        "tool_calls": [
+          {
+            "name": "weather",
+            "arguments": "{\"city\": \"Szeged\", \"day\": \"tomorrow\"}"
+          }
+        ],
+        "structured_weather_call": true
+      }
+    }
+  },
+  "ok": true
+}

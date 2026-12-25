@@ -1,0 +1,11 @@
+{
+  "stage": "ollama",
+  "model": "qwen3.5-4b",
+  "started": "2026-12-25T00:50:53",
+  "finished": "2026-12-25T00:50:53",
+  "name": "nemere-pathtest-qwen3-5-4b",
+  "create_returncode": 1,
+  "create_seconds": 0,
+  "create_output": "\u001b[?2026h\u001b[?25l\u001b[1G\u001b[?25h\u001b[?2026l\nError: unsupported --quantize \"q8_0\": supported types are int4, int8, nvfp4, mxfp4, mxfp8\n",
+  "ok": false
+}

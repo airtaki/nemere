@@ -1,0 +1,13 @@
+{
+  "stage": "fuse",
+  "model": "gemma-4-12b",
+  "started": "2026-12-25T01:00:14",
+  "finished": "2026-12-25T01:00:30",
+  "fused": {
+    "returncode": 0,
+    "seconds": 16,
+    "bytes": 23847039725,
+    "path": "/Users/taki/data/nemere/work/adapter-path/fused/gemma-4-12b"
+  },
+  "ok": true
+}
