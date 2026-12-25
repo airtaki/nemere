@@ -1,0 +1,233 @@
+{
+  "about": "Ismert rossz alakok, tükörfordítások és chatbotsablonok. A minta JavaScript reguláris kifejezés, kis- és nagybetűtől függetlenül illeszkedik; a \\b Unicode-szóhatár. Hiba (error): biztosan rossz. Figyelmeztetés (warning): más szövegkörnyezetben helyes is lehet.",
+  "phrases": [
+    {
+      "id": "egyenlore",
+      "rule": "bad-form",
+      "severity": "warning",
+      "pattern": "\\begyenlőre\\b",
+      "note": "Az „egyenlőre” csak az „egyenlő” ragos alakja („egyenlőre osztja”); a „most még” jelentésű szó az „egyelőre”.",
+      "suggestion": "egyelőre"
+    },
+    {
+      "id": "hogyan-vagy",
+      "rule": "calque",
+      "severity": "error",
+      "pattern": "\\bhogyan vagy(?:tok)?\\b",
+      "note": "A „How are you?” tükörfordítása; magyarul „Hogy vagy?”.",
+      "suggestion": "hogy vagy"
+    },
+    {
+      "id": "ertelmet-csinal",
+      "rule": "calque",
+      "severity": "error",
+      "pattern": "\\bértelmet csinál\\p{L}*|\\bcsinál\\p{L}* értelmet\\b",
+      "note": "A „make sense” tükörfordítása; magyarul „van értelme”, „érthető”.",
+      "suggestion": "van értelme"
+    },
+    {
+      "id": "figyelmet-fizet",
+      "rule": "calque",
+      "severity": "error",
+      "pattern": "\\bfigyelmet fizet\\p{L}*|\\bfizet\\p{L}* figyelmet\\b",
+      "note": "A „pay attention” tükörfordítása; magyarul „figyel”, „odafigyel”.",
+      "suggestion": "figyel"
+    },
+    {
+      "id": "dontest-csinal",
+      "rule": "calque",
+      "severity": "error",
+      "pattern": "\\bdöntést csinál\\p{L}*|\\bcsinál\\p{L}* (?:egy )?döntést\\b",
+      "note": "A „make a decision” tükörfordítása; magyarul „döntést hoz”, „dönt”.",
+      "suggestion": "döntést hoz"
+    },
+    {
+      "id": "kifut-az-idobol",
+      "rule": "calque",
+      "severity": "warning",
+      "pattern": "\\bki\\p{L}*fut\\p{L}* az időből\\b|\\bfut\\p{L}* ki az időből\\b",
+      "note": "A „run out of time” tükörfordítása; magyarul inkább „elfogy az idő”, „nem marad idő”. A sportnyelvben már bevett.",
+      "suggestion": "elfogy az idő"
+    },
+    {
+      "id": "ezt-mondva",
+      "rule": "calque",
+      "severity": "error",
+      "pattern": "\\b(?:azzal|ezzel|ezt|azt) (?:el)?mondva\\b",
+      "note": "A „that being said” tükörfordítása; magyarul „ettől függetlenül”, „ugyanakkor”.",
+      "suggestion": "ugyanakkor"
+    },
+    {
+      "id": "hosszu-tortenet-roviden",
+      "rule": "calque",
+      "severity": "error",
+      "pattern": "\\bhosszú történet röviden\\b",
+      "note": "A „long story short” tükörfordítása; magyarul „röviden”, „dióhéjban”.",
+      "suggestion": "röviden"
+    },
+    {
+      "id": "segit-targyesettel",
+      "rule": "bad-form",
+      "severity": "error",
+      "pattern": "\\bsegít\\p{L}* (?:téged|titeket|önt|önöket|engem|minket|őt|őket)\\b",
+      "note": "A „segít” részes esetet vonz: „segítek neked”, nem „segítek téged”.",
+      "suggestion": "segít + -nak/-nek"
+    },
+    {
+      "id": "oszinte-legyek",
+      "rule": "calque",
+      "severity": "warning",
+      "pattern": "\\bhogy őszinte legyek\\b",
+      "note": "A „to be honest” tükörfordítása; magyarul inkább „őszintén szólva”, „az igazat megvallva”.",
+      "suggestion": "őszintén szólva"
+    },
+    {
+      "id": "egy-mely-levegot",
+      "rule": "calque",
+      "severity": "warning",
+      "pattern": "\\begy mély levegőt\\b",
+      "note": "A „take a deep breath” névelője; magyarul „vegyél mély levegőt”.",
+      "suggestion": "mély levegőt"
+    },
+    {
+      "id": "nap-vegen",
+      "rule": "calque",
+      "severity": "warning",
+      "pattern": "\\ba nap végén\\b",
+      "note": "Átvitt értelemben az „at the end of the day” tükörfordítása; magyarul „végső soron”, „végül is”. Szó szerinti értelemben helyes.",
+      "suggestion": "végső soron"
+    },
+    {
+      "id": "itt-van-nehany",
+      "rule": "calque",
+      "severity": "warning",
+      "pattern": "\\bitt (?:van|vannak) (?:néhány|pár|egy pár)\\b",
+      "note": "A „here are some” tükörfordítása; magyarul „íme néhány”, vagy egyszerűen a felsorolás.",
+      "suggestion": "íme néhány"
+    },
+    {
+      "id": "merueljuenk-el",
+      "rule": "calque",
+      "severity": "warning",
+      "pattern": "\\bmerüljünk (?:el|bele)\\b",
+      "note": "A „let's dive in” tükörfordítása.",
+      "suggestion": "nézzük"
+    },
+    {
+      "id": "ne-habozz",
+      "rule": "calque",
+      "severity": "warning",
+      "pattern": "\\bne habozz(?:on|atok)?\\b",
+      "note": "A „don't hesitate to” tükörfordítása; magyarul „nyugodtan”, „bátran”.",
+      "suggestion": "nyugodtan"
+    },
+    {
+      "id": "ertekelem",
+      "rule": "calque",
+      "severity": "warning",
+      "pattern": "\\b(?:nagyon )?(?:értékelem|értékeljük)\\b",
+      "note": "A köszönő „I appreciate” tükörfordítása; magyarul „köszönöm”, „jólesik”. Mérlegelés értelemben helyes.",
+      "suggestion": "köszönöm"
+    },
+    {
+      "id": "lett-va-ve",
+      "rule": "calque",
+      "severity": "warning",
+      "pattern": "\\blett(?:ek|em|él|ünk|etek)? \\p{L}+(?:va|ve)\\b",
+      "note": "Szenvedő szerkezet („le lett írva”); magyarul inkább cselekvő alakkal: „leírták”, „leírtam”.",
+      "suggestion": "cselekvő szerkezet"
+    },
+    {
+      "id": "asra-kerul",
+      "rule": "calque",
+      "severity": "warning",
+      "pattern": "\\b\\p{L}+(?:ásra|ésre) (?:kerül|került|kerülnek|kerültek|kerülne|kerülnének)\\b",
+      "note": "Hivatali szerkezet („bemutatásra kerül”); magyarul igével: „bemutatják”.",
+      "suggestion": "ige"
+    },
+    {
+      "id": "nyito-termeszetesen",
+      "rule": "template",
+      "severity": "warning",
+      "pattern": "^\\s*(?:természetesen|abszolút|hogyne)\\s*[!.,]",
+      "note": "Chatbotos nyitás („Certainly!”)."
+    },
+    {
+      "id": "jo-kerdes",
+      "rule": "template",
+      "severity": "warning",
+      "pattern": "\\b(?:nagyszerű|remek|jó|kiváló|érdekes|izgalmas|fantasztikus|kitűnő|nagyon jó) kérdés\\b",
+      "note": "Chatbotos dicséret a kérdésre („Great question!”)."
+    },
+    {
+      "id": "remek-valasztas",
+      "rule": "template",
+      "severity": "warning",
+      "pattern": "\\b(?:nagyszerű|remek|kiváló|kitűnő|jó) választás\\b",
+      "note": "Chatbotos dicséret („Great choice!”)."
+    },
+    {
+      "id": "remelem-segit",
+      "rule": "template",
+      "severity": "warning",
+      "pattern": "\\bremélem,? (?:hogy )?(?:ez )?(?:segít|segített|segítettem|segíthettem|hasznos)\\p{L}*",
+      "note": "Chatbotos zárás („I hope this helps”)."
+    },
+    {
+      "id": "tovabbi-kerdes",
+      "rule": "template",
+      "severity": "warning",
+      "pattern": "\\bha (?:bármi|bármilyen|további|más|egyéb)(?: más| további)? kérdés(?:ed|e|eid|ük|etek)? (?:van|lenne|merül fel|adódik|akad)\\b",
+      "note": "Chatbotos zárás („If you have any other questions…”)."
+    },
+    {
+      "id": "miben-segithetek",
+      "rule": "template",
+      "severity": "warning",
+      "pattern": "\\b(?:van|lenne|akad) (?:még )?(?:valami|bármi)(?: más)?,? (?:amiben|amivel|amit) segíthetek\\b|\\bmiben segíthetek még\\b",
+      "note": "Chatbotos zárás („Is there anything else I can help with?”)."
+    },
+    {
+      "id": "nyugodtan-kerdezz",
+      "rule": "template",
+      "severity": "warning",
+      "pattern": "\\bnyugodtan (?:kérdezz|kérdezd|szólj|írj|fordulj)\\p{L}*",
+      "note": "Chatbotos zárás („Feel free to ask”)."
+    },
+    {
+      "id": "szivesen-segitek",
+      "rule": "template",
+      "severity": "warning",
+      "pattern": "\\bszívesen segítek\\b",
+      "note": "Chatbotos fordulat („I'm happy to help”)."
+    },
+    {
+      "id": "nyelvi-modellkent",
+      "rule": "template",
+      "severity": "warning",
+      "pattern": "\\b(?:nyelvi modellként|mesterséges intelligenciaként|MI-ként|AI-ként|MI-asszisztensként|AI-asszisztensként)\\b",
+      "note": "Chatbotos önmeghatározás („As an AI language model…”)."
+    },
+    {
+      "id": "modell-vagyok",
+      "rule": "template",
+      "severity": "warning",
+      "pattern": "\\b(?:nyelvi modell|mesterséges intelligencia|MI-asszisztens|AI-asszisztens|chatbot|csevegőrobot) vagyok\\b",
+      "note": "Chatbotos önmeghatározás."
+    },
+    {
+      "id": "fontos-megjegyezni",
+      "rule": "template",
+      "severity": "warning",
+      "pattern": "\\b(?:fontos|érdemes) (?:megjegyezni|kiemelni|megemlíteni|szem előtt tartani),? hogy\\b",
+      "note": "Chatbotos töltelék („It's important to note that…”)."
+    },
+    {
+      "id": "osszefoglalva",
+      "rule": "template",
+      "severity": "warning",
+      "pattern": "\\b(?:összefoglalva|összegezve|összességében)\\b",
+      "note": "Chatbotos összegzés („In summary…”); rövid, beszélt válaszban fölösleges."
+    }
+  ]
+}

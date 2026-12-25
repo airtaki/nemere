@@ -202,9 +202,11 @@ fejlesztő írja, a második alig kér GPU-t.
   ellenőrző hitelesítése; 1.4 a mérőfuttató az `mlx_lm.server` ellen, az átfedésvizsgálattal;
   1.5 a mérőkészletek (a karakter- és az eszköztesztnek most csak a formátuma, az elemei Nemere
   karakterleírása és a 2. fázis eszközsémái után); 1.6 bit/karakter; 1.7 vak olvasás.
-- **Állapot, 2026. december 25.:** az 1.1 kész (`src/checker/`, `experiments/spelling-baseline/`):
-  a betöltési próba kimenetén a Hunspell 16 szót jelzett, és mind a 16 valódi hiba volt; a gyengéje a
-  kihagyás.
+- **Állapot, 2026. december 25.:** az 1.1 és az 1.2 kész (`src/checker/`,
+  `experiments/spelling-baseline/`, `experiments/checker-rules/`). A betöltési próba harminc
+  válaszán az ellenőrző 51 jelzéséből 50 valódi hiba volt; a téves egy magázás a szomszédnak írt
+  levélben, ahol a magázás helyes. A gyengéje a kihagyás: az egyeztetési és vonzathibákat és a rossz
+  helyen álló, létező szavakat nem látja.
 - **Kész, ha:** az ellenőrző a jelölt hibák legalább 80%-át megtalálja, a tiszta szövegen alig jelez,
   és a mérőkészletek egy modellen végigfutnak, eredménnyel.
 

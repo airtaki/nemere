@@ -132,3 +132,17 @@ kísérletek `RESULTS.md`-jében vannak.
   bármelyik adaptert, így egy mérés nem vár 2–200 másodperces összeolvasztásra, egy 8–60 GB-os
   másolatra és egy Ollama-importra. Az ágens mindkettőt ugyanazon az OpenAI-kompatibilis felületen
   éri el, ezért a váltás csak beállítás.
+
+- **2026-12-25 – Nemere tegezi a felhasználót.** A nyelvi ellenőrző a magázó alakot („Ön”,
+  „tessék” főnévi igenévvel) hibának, a harmadik személyű felszólító vagy feltételes igével kezdődő
+  kérdést vagy felkiáltást („Szeretne még valamit?”) figyelmeztetésnek jelzi. *Indok:* Nemere otthoni,
+  személyes asszisztens. A mérőkészletben vannak olyan feladatok, ahol a magázás helyes (levél a
+  szomszédnak); ott a szabályt a feladathoz kell igazítani.
+
+- **2026-12-25 – Beszédre írt kimenet: a számjegy megengedett, a jel nem.** A „19 fok”, a „14:30” és
+  a „december 24-én” rendben van. A °, a %, a zárójel, a perjel, az & és a többi jel hiba, ezeket
+  szóval kell írni („fok”, „százalék”). A Markdown, az emoji, a webcím és a modellek vezérlőtokenjei
+  hibák, a rövidítés („kb.”, „pl.”) figyelmeztetés. *Indok:* a beszédmotorok a számjegyet jól
+  felolvassák, a betűvel írt számok viszont a modelleknél sok helyesírási hibát okoztak
+  („tizenhet”, „Négyhundredszégnégyszáznyolc”). A jeleket a beszédmotorok bizonytalanul vagy sehogy
+  sem olvassák fel.

@@ -64,14 +64,22 @@ végpontig (`mlx_lm.server`, illetve összeolvasztás után az Ollama). Az eredm
 `experiments/` alatt vannak. Fejlesztés közben az `mlx_lm.server` fut, a kész modell az
 Ollamába kerül. A Qwen3.5 4B kipróbálása a 16 GB-os MacBook Prón későbbre maradt.
 
-Az 1. fázis, a mérőeszközök, elindult: a nyelvi ellenőrző helyesírási része kész (`src/checker/`).
-A telepítése (a szótárak a `~/data/nemere/tools/hunspell/` alá kerülnek):
+Az 1. fázis, a mérőeszközök, elindult: a nyelvi ellenőrző kész (`src/checker/`). Jelzi a nem
+létező és az idegen szavakat, a számtoldalékok és a vesszők hibáit, az ismert rossz alakokat, a
+tükörfordításokat és a chatbotsablonokat, a magázást, és mindent, ami felolvasva nem működik. A
+telepítése (a szótárak a `~/data/nemere/tools/hunspell/` alá kerülnek):
 
 ```bash
 brew install hunspell
 npm install
 npm run dictionaries
 npm test
+```
+
+Egy szöveg ellenőrzése fájlból vagy a szabványos bemenetről:
+
+```bash
+npm run check -- valasz.txt
 ```
 
 A modellek letöltése (kb. 133 GB a `~/data/nemere/models/` alá; az EuroLLM-hez Hugging Face-fiók és
