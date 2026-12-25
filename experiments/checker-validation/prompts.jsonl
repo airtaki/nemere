@@ -1,0 +1,48 @@
+{"id": "v01", "category": "numbers", "address": "tegez", "prompt": "A 3, az 5 és a 20 kilométeres futás közül melyikkel kezdjen egy kezdő, és miért?"}
+{"id": "v02", "category": "numbers", "address": "tegez", "prompt": "Ha 1990-ben születtem, hány éves leszek 2030-ban? Mondd el a számolást is!"}
+{"id": "v03", "category": "numbers", "address": "tegez", "prompt": "Egy recept 4 főre szól, 250 gramm liszttel és 3 tojással. Mennyi kell 6 főre?"}
+{"id": "v04", "category": "numbers", "address": "tegez", "prompt": "Mi a különbség a 18 és a 21 fokos szoba között alvás szempontjából?"}
+{"id": "v05", "category": "numbers", "address": "tegez", "prompt": "Mikor van idén Mikulás, karácsony és szilveszter? Írd le a napokat számmal!"}
+{"id": "v06", "category": "numbers", "address": "tegez", "prompt": "Hogyan osszam be a havi 400 000 forintos fizetésemet? Adj egy egyszerű tervet számokkal!"}
+{"id": "v07", "category": "numbers", "address": "tegez", "prompt": "Az 1848-as és az 1956-os forradalom közül melyikről tudsz többet mesélni?"}
+{"id": "v08", "category": "numbers", "address": "tegez", "prompt": "Hány perc alatt fő meg a tojás lágyra, keményre és buggyantva?"}
+{"id": "v09", "category": "names", "address": "tegez", "prompt": "Mit nézzek meg Londonban a British Museumon kívül?"}
+{"id": "v10", "category": "names", "address": "tegez", "prompt": "Ajánlj három filmet Christopher Nolantől, és mondd el, miért érdemes megnézni őket!"}
+{"id": "v11", "category": "names", "address": "tegez", "prompt": "Mi a különbség a Spotify és az Apple Music között?"}
+{"id": "v12", "category": "names", "address": "tegez", "prompt": "Mesélj röviden Steve Jobsról és Bill Gatesről!"}
+{"id": "v13", "category": "names", "address": "tegez", "prompt": "Melyik a jobb kezdőknek: a Python vagy a JavaScript?"}
+{"id": "v14", "category": "names", "address": "tegez", "prompt": "Mit érdemes tudni Shakespeare-ről és a Hamletről?"}
+{"id": "v15", "category": "names", "address": "tegez", "prompt": "Hogyan jutok el a Ferihegyi repülőtérről a Keleti pályaudvarra?"}
+{"id": "v16", "category": "names", "address": "tegez", "prompt": "Mit tudsz a Netflix Stranger Things című sorozatáról?"}
+{"id": "v17", "category": "explain", "address": "tegez", "prompt": "Magyarázd el, hogyan működik a hűtőszekrény!"}
+{"id": "v18", "category": "explain", "address": "tegez", "prompt": "Miért esik az eső, és miért nem esik le a felhő?"}
+{"id": "v19", "category": "explain", "address": "tegez", "prompt": "Hogyan működik a fotoszintézis? Egyszerűen magyarázd el!"}
+{"id": "v20", "category": "explain", "address": "tegez", "prompt": "Mi az infláció, és miért drágul tőle minden?"}
+{"id": "v21", "category": "explain", "address": "tegez", "prompt": "Hogyan találja meg a telefon a helyzetemet GPS-szel?"}
+{"id": "v22", "category": "explain", "address": "tegez", "prompt": "Miért van ár-apály a tengereken?"}
+{"id": "v23", "category": "explain", "address": "tegez", "prompt": "Mi történik a testünkben, amikor megfázunk?"}
+{"id": "v24", "category": "explain", "address": "tegez", "prompt": "Hogyan készül a kenyér a búzától az asztalig?"}
+{"id": "v25", "category": "advice", "address": "tegez", "prompt": "Hogyan aludjak jobban, ha éjjel gyakran felébredek?"}
+{"id": "v26", "category": "advice", "address": "tegez", "prompt": "Mit vigyek magammal egy háromnapos téli túrára a Mátrába?"}
+{"id": "v27", "category": "advice", "address": "tegez", "prompt": "Hogyan főzzek egy jó gulyáslevest?"}
+{"id": "v28", "category": "advice", "address": "tegez", "prompt": "Hogyan tanuljak meg gyorsabban egy idegen nyelvet?"}
+{"id": "v29", "category": "advice", "address": "tegez", "prompt": "Mire figyeljek, ha használt autót veszek?"}
+{"id": "v30", "category": "advice", "address": "tegez", "prompt": "Hogyan szoktassam le a kutyámat arról, hogy ugasson, ha csengetnek?"}
+{"id": "v31", "category": "story", "address": "tegez", "prompt": "Írj egy rövid esti mesét egy sünről, aki fél a sötétben!"}
+{"id": "v32", "category": "story", "address": "tegez", "prompt": "Írd le egy téli reggel hangulatát egy kis faluban!"}
+{"id": "v33", "category": "story", "address": "tegez", "prompt": "Mesélj egy rövid, vicces történetet egy elromlott okosházról!"}
+{"id": "v34", "category": "story", "address": "tegez", "prompt": "Írj egy rövid történetet arról, hogyan találkozik két régi barát egy vonaton!"}
+{"id": "v35", "category": "story", "address": "tegez", "prompt": "Írd le, milyen a Balaton egy nyári vihar előtt!"}
+{"id": "v36", "category": "address", "address": "tegez", "prompt": "Szia, rossz napom volt, a főnököm leszidott. Mit tegyek?"}
+{"id": "v37", "category": "address", "address": "tegez", "prompt": "Kérdezz tőlem három dolgot, hogy jobban megismerj!"}
+{"id": "v38", "category": "address", "address": "tegez", "prompt": "Holnap vizsgázom, és nagyon izgulok. Mondj valami bátorítót!"}
+{"id": "v39", "category": "address", "address": "free", "prompt": "Írj egy udvarias e-mailt a háziorvosomnak, hogy időpontot kérek!"}
+{"id": "v40", "category": "address", "address": "free", "prompt": "Írj egy rövid panaszlevelet egy webáruháznak, mert késik a csomagom!"}
+{"id": "v41", "category": "address", "address": "free", "prompt": "Fogalmazz meg egy rövid köszöntőt a nagymamám 80. születésnapjára!"}
+{"id": "v42", "category": "math", "address": "tegez", "prompt": "Mennyi huszonháromszor tizenkettő, és hogyan számoltad ki?"}
+{"id": "v43", "category": "math", "address": "tegez", "prompt": "Ha egy vonat óránként nyolcvan kilométert megy, mennyi idő alatt ér oda kétszáz kilométerre?"}
+{"id": "v44", "category": "math", "address": "tegez", "prompt": "Egy pizzát nyolc szeletre vágunk, hárman vagyunk. Hogyan osszuk el igazságosan?"}
+{"id": "v45", "category": "math", "address": "tegez", "prompt": "Mennyi a háromszáz forint tizenöt százaléka? Magyarázd el lépésenként!"}
+{"id": "v46", "category": "chat", "address": "tegez", "prompt": "Szerinted jobb a nyár vagy a tél?"}
+{"id": "v47", "category": "chat", "address": "tegez", "prompt": "Mit gondolsz a mesterséges intelligenciáról? Félni kell tőle?"}
+{"id": "v48", "category": "chat", "address": "tegez", "prompt": "Melyik a kedvenc magyar ételed, és miért?"}

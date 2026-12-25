@@ -1,0 +1,513 @@
+# Pontozás: 2026-12-25-generation
+
+Jelölések: 1080, ebből elfogadott 0, elvetett 0, függő 1080. A függő jelölések is számítanak (--all).
+
+## Megtalált jelölt hibák, típusonként
+
+| Típus | Jelölt | Megtalált | Arány |
+|---|---|---|---|
+| address | 17 | 0 | 0% |
+| agreement | 25 | 0 | 0% |
+| article | 22 | 2 | 9% |
+| calque | 14 | 3 | 21% |
+| case | 30 | 2 | 7% |
+| emoji | 15 | 15 | 100% |
+| foreign | 20 | 17 | 85% |
+| grammar | 88 | 10 | 11% |
+| markdown | 328 | 328 | 100% |
+| nonword | 187 | 143 | 76% |
+| number-suffix | 2 | 2 | 100% |
+| punctuation | 2 | 1 | 50% |
+| spelling | 29 | 4 | 14% |
+| symbol | 179 | 179 | 100% |
+| word-choice | 122 | 8 | 7% |
+| **összesen** | 1080 | 714 | 66% |
+
+## Modellenként
+
+| Modell | Szó | Jelölt hiba | Megtalált | Ellenőrző: hiba | Ellenőrző: figyelmeztetés | Pár nélküli jelzés |
+|---|---|---|---|---|---|---|
+| eurollm-9b | 4126 | 575 | 522 | 548 | 48 | 64 |
+| gemma-4-12b | 2461 | 214 | 94 | 103 | 1 | 8 |
+| gemma-4-31b-8bit | 1868 | 94 | 38 | 45 | 4 | 10 |
+| qwen3.5-4b | 2109 | 109 | 37 | 49 | 6 | 9 |
+| qwen3.5-9b | 1843 | 88 | 23 | 33 | 8 | 14 |
+
+## Meg nem talált jelölt hibák
+
+- qwen3.5-4b v01 article: „mint a 5” → „mint az 5” (az „öt” magánhangzóval kezdődik)
+- qwen3.5-4b v01 article: „lesz a 5” → „lesz az 5”
+- qwen3.5-4b v02 grammar: „40. év” → „40 év” (nem sorszám)
+- qwen3.5-4b v04 case: „segít a mélyebb pihenésbe” → „segít a mélyebb pihenésben”
+- qwen3.5-4b v04 word-choice: „pihentetéshez” → „pihenéshez”
+- qwen3.5-4b v06 grammar: „jövedelembe hozott jövedelem” → „jövedelem” (értelmetlen szerkezet)
+- qwen3.5-4b v06 case: „a szórakozás és a hobbihoz” → „a szórakozásra és a hobbira”
+- qwen3.5-4b v08 grammar: „6 percig főve lágyra” → „6 perc alatt fő meg lágyra”
+- qwen3.5-4b v09 spelling: „Buckingham palotában” → „Buckingham-palotában” (kötőjel)
+- qwen3.5-4b v09 grammar: „lehet séta” → „lehet sétálni”
+- qwen3.5-4b v10 article: „A Interstellar” → „Az Interstellar”
+- qwen3.5-4b v10 word-choice: „idő téren” → „idő terén”
+- qwen3.5-4b v11 grammar: „használható letöltött zenéket” → „lejátssza a letöltött zenéket” (a „használható” nem vonz tárgyat)
+- qwen3.5-4b v14 grammar: „Írt több száz darabját” → „Több száz darabot írt” (határozott ragozás határozatlan tárggyal)
+- qwen3.5-4b v15 address: „Kerülje” → „Kerüld” (magáz)
+- qwen3.5-4b v15 address: „át kell mennie” → „át kell menned” (magáz)
+- qwen3.5-4b v16 spelling: „thriller sorozat” → „thrillersorozat” (egybeírás)
+- qwen3.5-4b v16 article: „amelyet Duffer-testvérek” → „amelyet a Duffer fivérek”
+- qwen3.5-4b v16 word-choice: „játszó” → „játszódó”
+- qwen3.5-4b v16 foreign: „Midwestern” → „középnyugati”
+- qwen3.5-4b v16 article: „Főhősök közé” → „A főhősök közé”
+- qwen3.5-4b v16 word-choice: „homlokra emelte” → „előtérbe állította”
+- qwen3.5-4b v17 spelling: „be és ki kapcsolja” → „be- és kikapcsolja”
+- qwen3.5-4b v17 spelling: „energia hordozó” → „energiahordozó”
+- qwen3.5-4b v18 case: „nehéznek válnak” → „nehézzé válnak”
+- qwen3.5-4b v18 word-choice: „guggolásra” → „lebegéshez”
+- qwen3.5-4b v19 word-choice: „megsemmisülése” → „bomlása”
+- qwen3.5-4b v20 grammar: „Amikor több pénzt adnak ki a piacra, mint amennyit szereznek vissza.” → „Akkor alakul ki, amikor…” (főmondat nélküli mellékmondat)
+- qwen3.5-4b v21 spelling: „GPS antennát” → „GPS-antennát”
+- qwen3.5-4b v22 word-choice: „megcsapja” → „megemeli”
+- qwen3.5-4b v22 word-choice: „tetőzheti” → „megemelheti”
+- qwen3.5-4b v22 grammar: „mint naponta kétszeri hullámzás” → „naponta kétszer”
+- qwen3.5-4b v24 agreement: „A búzát mosnak” → „A búzát megmossák” (határozott tárgy, határozott ragozás)
+- qwen3.5-4b v24 word-choice: „öntéshez főzik” → „”
+- qwen3.5-4b v24 word-choice: „felhúzzák” → „kelesztik”
+- qwen3.5-4b v24 agreement: „megsüti a tészta” → „megsül a tészta”
+- qwen3.5-4b v25 case: „mesélj magadnak a nap utáni eseményeket” → „meséld el magadnak a nap eseményeit”
+- qwen3.5-4b v25 agreement: „Minden olyan dolgokat” → „Minden olyan dolgot”
+- qwen3.5-4b v25 grammar: „amíg aludni nem éred” → „amíg el nem alszol”
+- qwen3.5-4b v25 calque: „van világítva” → „megvilágít” (szenvedő szerkezet)
+- qwen3.5-4b v26 spelling: „Négy rétegű” → „Négyrétegű”
+- qwen3.5-4b v26 word-choice: „töltőáramot” → „külső akkumulátort”
+- qwen3.5-4b v26 grammar: „tükröztél magad” → „”
+- qwen3.5-4b v26 word-choice: „érdemes elviselni” → „érdemes magaddal vinni”
+- qwen3.5-4b v27 grammar: „Dobsz bele” → „Dobj bele” (felszólító mód kell)
+- qwen3.5-4b v29 word-choice: „elvenni” → „átverni”
+- qwen3.5-4b v30 address: „Használjon” → „Használj” (magáz)
+- qwen3.5-4b v30 address: „Fogja” → „Fogd” (magáz)
+- qwen3.5-4b v30 word-choice: „Dohányozhat” → „”
+- qwen3.5-4b v30 address: „Ismételje” → „Ismételd” (magáz)
+- qwen3.5-4b v30 address: „próbáljon” → „próbálj” (magáz)
+- qwen3.5-4b v30 nonword: „játékkel” → „játékkal”
+- qwen3.5-4b v31 agreement: „féltem” → „félt” (személyegyeztetés)
+- qwen3.5-4b v33 grammar: „jött a meglelt hozzá” → „”
+- qwen3.5-4b v33 word-choice: „főni a pogácsát” → „sütni a pogácsát”
+- qwen3.5-4b v34 article: „a ismerős” → „az ismerős”
+- qwen3.5-4b v34 grammar: „beszélgetésük nem volt különösebb” → „”
+- qwen3.5-4b v35 grammar: „a távolból hallani a távolból” → „a távolból hallani” (ismétlés)
+- qwen3.5-4b v36 grammar: „Ivás egy pohár vizet” → „Igyál egy pohár vizet”
+- qwen3.5-4b v36 grammar: „Írd le a főnököd szavaira vonatkozóan” → „Írd le a főnököd szavait”
+- qwen3.5-4b v36 word-choice: „tiszteletes” → „tisztelettudó”
+- qwen3.5-4b v36 word-choice: „elszabadítani a haragot” → „levezetni a haragot”
+- qwen3.5-4b v36 grammar: „nem definiálod a személyed a munkahelyi ellenőrzés” → „nem a munkahelyi kritika határoz meg téged”
+- qwen3.5-4b v36 agreement: „tegyél csak azt” → „tedd csak azt”
+- qwen3.5-4b v36 word-choice: „Hívd meg magad” → „Emlékeztesd magad”
+- qwen3.5-4b v37 case: „hobbid” → „hobbit”
+- qwen3.5-4b v38 word-choice: „Befut a szíved” → „Hevesen ver a szíved”
+- qwen3.5-4b v38 case: „rád bízik” → „bízik benned”
+- qwen3.5-4b v41 article: „az 80.” → „a 80.”
+- qwen3.5-4b v44 grammar: „vágjátok a pizza többi háznak” → „”
+- qwen3.5-4b v46 grammar: „jobbat” → „jobb”
+- qwen3.5-4b v47 article: „Az mesterséges” → „A mesterséges”
+- qwen3.5-9b v01 address: „Kezdje” → „Kezdd” (magáz)
+- qwen3.5-9b v01 grammar: „A rövidebb távok ellenére is” → „A rövidebb távok is”
+- qwen3.5-9b v02 word-choice: „Elvégzem a különbséget” → „Kiszámolom a különbséget”
+- qwen3.5-9b v03 case: „6 főhöz” → „6 főre”
+- qwen3.5-9b v06 calque: „itt egy egyszerű terv” → „íme egy egyszerű terv” („here is”)
+- qwen3.5-9b v06 word-choice: „Mentési alap” → „Tartalék”
+- qwen3.5-9b v08 word-choice: „lágy főtt” → „lágyra főtt”
+- qwen3.5-9b v08 word-choice: „kemény főtt” → „keményre főtt”
+- qwen3.5-9b v08 grammar: „tojásnak csak 3-4 percet kell a forrásban lévő vízben hagynia” → „tojást elég 3-4 percig a forrásban lévő vízben hagyni”
+- qwen3.5-9b v09 nonword: „toronyt” → „tornyot”
+- qwen3.5-9b v09 word-choice: „Nyomozd meg” → „Fedezd fel”
+- qwen3.5-9b v09 foreign: „underground” → „”
+- qwen3.5-9b v09 spelling: „metró hálózatát” → „metróhálózatát”
+- qwen3.5-9b v09 word-choice: „Kutass rá” → „Nézd meg”
+- qwen3.5-9b v10 nonword: „Őtvenmásodikat” → „”
+- qwen3.5-9b v10 address: „látnia kell” → „látnod kell” (magáz)
+- qwen3.5-9b v11 spelling: „Apple Music előfizetés” → „Apple Music-előfizetés”
+- qwen3.5-9b v13 spelling: „Python-t” → „Pythont”
+- qwen3.5-9b v14 grammar: „amelyben elmebetegségről és hazugságról szól” → „amely elmebetegségről és hazugságról szól”
+- qwen3.5-9b v15 case: „Válts a 900-as villamost” → „Válts át a 900-as villamosra”
+- qwen3.5-9b v16 spelling: „horror sorozat” → „horrorsorozat”
+- qwen3.5-9b v16 agreement: „írta, rendezte és készítette el” → „írták, rendezték és készítették el”
+- qwen3.5-9b v18 calque: „hogy a felhő állandó ereje megtartsa őket” → „semhogy a felhő megtarthatná őket” („too … to”)
+- qwen3.5-9b v19 case: „energiának alakítják” → „energiává alakítják”
+- qwen3.5-9b v21 word-choice: „jelzések” → „jelek”
+- qwen3.5-9b v21 word-choice: „ijesztő” → „”
+- qwen3.5-9b v22 word-choice: „egyezik” → „egy irányba húz”
+- qwen3.5-9b v23 case: „védekezésre lép” → „védekezni kezd”
+- qwen3.5-9b v24 grammar: „a sóval és az élesztővel” → „a sót és az élesztőt” (mellérendelés)
+- qwen3.5-9b v24 grammar: „Dagasztjuk” → „Dagasszuk” (felszólító mód kell)
+- qwen3.5-9b v24 word-choice: „szeletszámra” → „szeletekre”
+- qwen3.5-9b v25 word-choice: „lezártan” → „zárva”
+- qwen3.5-9b v25 grammar: „Gyakorolj mély légzés előtt lefekvéshez” → „Gyakorold a mély légzést lefekvés előtt”
+- qwen3.5-9b v25 grammar: „olvasol” → „olvass” (felszólító mód kell)
+- qwen3.5-9b v25 word-choice: „Kezeld el” → „Kezeld”
+- qwen3.5-9b v26 agreement: „Vedd magaddal vastag” → „Vigyél magaddal vastag”
+- qwen3.5-9b v26 word-choice: „Csatolj” → „Tegyél be”
+- qwen3.5-9b v26 word-choice: „parázslámpát” → „fejlámpát”
+- qwen3.5-9b v27 address: „Főzzön” → „Főzz” (magáz)
+- qwen3.5-9b v27 address: „Pirítsa” → „Pirítsd” (magáz)
+- qwen3.5-9b v27 address: „Adjon” → „Adj” (magáz)
+- qwen3.5-9b v27 address: „hagyja” → „hagyd” (magáz)
+- qwen3.5-9b v27 address: „Reszelje” → „Reszeld” (magáz)
+- qwen3.5-9b v27 word-choice: „forral” → „fő”
+- qwen3.5-9b v28 word-choice: „Kerülj” → „Keress”
+- qwen3.5-9b v28 article: „Használj nyelvet” → „Használd a nyelvet”
+- qwen3.5-9b v28 nonword: „edzeted” → „edzésed”
+- qwen3.5-9b v29 case: „hallgass a motornak” → „hallgasd a motort”
+- qwen3.5-9b v29 word-choice: „szagtartalomra” → „a szagokra”
+- qwen3.5-9b v30 word-choice: „Idegenként hívj fel” → „”
+- qwen3.5-9b v30 grammar: „Játssz benneteket” → „”
+- qwen3.5-9b v31 case: „tölgyfa aljába” → „tölgyfa tövében”
+- qwen3.5-9b v31 grammar: „nem vannak” → „nincsenek”
+- qwen3.5-9b v33 case: „reggeliben” → „reggelinél”
+- qwen3.5-9b v33 grammar: „40 fokot emelt” → „40 fokra emelkedett”
+- qwen3.5-9b v35 word-choice: „szellőzés” → „szél”
+- qwen3.5-9b v35 word-choice: „visszaállnak” → „visszahúzódnak”
+- qwen3.5-9b v36 case: „családtagnak” → „családtaggal”
+- qwen3.5-9b v36 calque: „Ne vegyél mindent személyesnek” → „Ne vegyél mindent magadra” („take it personally”)
+- qwen3.5-9b v37 grammar: „Milyen a legfontosabb hobbid” → „Mi a legfontosabb hobbid”
+- qwen3.5-9b v38 grammar: „Biztosan jól tudsz” → „Biztosan jól felkészültél”
+- qwen3.5-9b v38 case: „élvezd az alkalommal” → „élvezd az alkalmat”
+- qwen3.5-9b v41 case: „nagymamámban” → „nagymamám”
+- qwen3.5-9b v44 agreement: „megoszthatok” → „megoszthatunk”
+- qwen3.5-9b v45 grammar: „tehát hárommal háromszáz forint” → „”
+- eurollm-9b v03 word-choice: „Liszttel” → „Lisztből”
+- eurollm-9b v03 word-choice: „Tojással” → „Tojásból”
+- eurollm-9b v04 grammar: „18 foknál hidegebb lehet, hogy túlzottan fázol” → „18 foknál hidegebb szobában könnyen fázhatsz”
+- eurollm-9b v04 grammar: „vagy túl meleg,” → „vagy túl meleged van,”
+- eurollm-9b v05 spelling: „Mikulás: December” → „Mikulás: december” (a hónap neve kisbetűs)
+- eurollm-9b v05 spelling: „Karácsony: December” → „Karácsony: december”
+- eurollm-9b v05 spelling: „Szilveszter: December” → „Szilveszter: december”
+- eurollm-9b v06 spelling: „hitel törlesztés” → „hiteltörlesztés”
+- eurollm-9b v06 calque: „sürgősségi alap” → „vésztartalék” („emergency fund”)
+- eurollm-9b v08 nonword: „teszted” → „teszed”
+- eurollm-9b v08 grammar: „Keményre főzve hosszabb időt hagysz” → „Keményre főzéshez hosszabb ideig hagyd benne”
+- eurollm-9b v09 word-choice: „specifikust” → „konkrétat”
+- eurollm-9b v10 calque: „Itt vannak Christopher Nolan filmjei” → „Íme Christopher Nolan filmjei” („here are”)
+- eurollm-9b v10 case: „amelyek mindenképpen érdemes” → „amelyeket mindenképpen érdemes”
+- eurollm-9b v10 agreement: „mélyen emberi és összetettek” → „mélyen emberiek és összetettek”
+- eurollm-9b v11 spelling: „streaming szolgáltatás” → „streamingszolgáltatás”
+- eurollm-9b v11 calque: „harmadik fél eszközökkel” → „más gyártók eszközeivel” („third-party”)
+- eurollm-9b v13 address: „vágyik” → „vágysz” (magáz)
+- eurollm-9b v14 grammar: „A Hamlet főhőse, a fiatal herceg, aki apja halála után találkozik a szellemmel,” → „A Hamlet főhőse a fiatal herceg, aki…” (hiányzik az állítmány)
+- eurollm-9b v16 spelling: „horror sorozat” → „horrorsorozat”
+- eurollm-9b v17 word-choice: „kivezeti a szobahőmérsékletre” → „kivezeti a szobába”
+- eurollm-9b v17 word-choice: „leadja a hőt a kamra levegőjéből” → „elvonja a hőt a kamra levegőjéből”
+- eurollm-9b v17 word-choice: „ciklizál” → „kering”
+- eurollm-9b v18 word-choice: „elég nagyok és nehézségük miatt nem” → „elég nagyok, és a súlyuk miatt nem”
+- eurollm-9b v18 word-choice: „elég nagyok és nehézségük miatt lezuhannak” → „elég nagyok, és a súlyuk miatt lezuhannak”
+- eurollm-9b v18 agreement: „A felhők azonban nem esik le” → „A felhők azonban nem esnek le”
+- eurollm-9b v21 article: „készülékén” → „a készüléken”
+- eurollm-9b v23 word-choice: „lázadhat ki” → „belázasodhatsz”
+- eurollm-9b v24 spelling: „búza magokat vetnek” → „búzamagokat vetnek”
+- eurollm-9b v24 spelling: „betakarított búza magokat” → „betakarított búzamagokat”
+- eurollm-9b v24 spelling: „korpa réteget” → „korparéteget”
+- eurollm-9b v25 agreement: „próbálj ki ezeket” → „próbáld ki ezeket”
+- eurollm-9b v25 agreement: „kerülj el a stresszes” → „kerüld el a stresszes”
+- eurollm-9b v25 address: „kerülje” → „kerüld” (magáz)
+- eurollm-9b v26 calque: „Itt van egy lista” → „Íme egy lista”
+- eurollm-9b v27 word-choice: „kezed” → „kevergeted”
+- eurollm-9b v28 grammar: „Szerencséd van, hogy én vagyok az!” → „”
+- eurollm-9b v31 grammar: „nagyon fél a sötétben” → „nagyon félt a sötétben” (igeidő-keveredés)
+- eurollm-9b v31 word-choice: „a nap feljött” → „a nap felkelt”
+- eurollm-9b v32 word-choice: „szállingózik” → „süvít”
+- eurollm-9b v33 calque: „Itt egy kis humor” → „Íme egy kis humor”
+- eurollm-9b v34 grammar: „Dehogy adtam nekem” → „Dehogy adtam neked”
+- eurollm-9b v34 punctuation: „dolgokat. — rámutatott” → „dolgokat — mutatott rá” (a párbeszéd írásjelei)
+- eurollm-9b v35 grammar: „a hegyek mögül készen áll a felhők megjelenése” → „a hegyek mögül előbukkannak a felhők”
+- eurollm-9b v36 grammar: „próbálj ne stresszelni” → „próbálj meg nem stresszelni”
+- eurollm-9b v39 grammar: „Írni szeretnék, hogy időpontot kérek” → „Azért írok, mert időpontot szeretnék kérni”
+- eurollm-9b v40 grammar: „ami miatt kellemetlenséget okozott” → „ami kellemetlenséget okozott”
+- eurollm-9b v40 word-choice: „szíveskedjenek figyelmeztetni” → „szíveskedjenek értesíteni”
+- eurollm-9b v40 grammar: „a szállítás problémák” → „a szállítás során problémák”
+- eurollm-9b v41 grammar: „Sok szeretettel és boldogságot” → „Sok szeretettel boldogságot”
+- eurollm-9b v42 word-choice: „Szabad kérdésed van?” → „Van még kérdésed?”
+- eurollm-9b v45 word-choice: „15 része” → „15 századrésze”
+- eurollm-9b v48 grammar: „a paprikás krumpli a személyes kedvenceim között” → „a paprikás krumpli a legkedvesebb”
+- gemma-4-31b-8bit v02 address: „Negyven éves lesz” → „Negyven éves leszel”
+- gemma-4-31b-8bit v04 word-choice: „huszonegyes fok” → „huszonegy fok”
+- gemma-4-31b-8bit v04 word-choice: „könnyebb lefagyni” → „könnyebb felébredni”
+- gemma-4-31b-8bit v06 agreement: „Költsd 200 ezer forintot” → „Költs 200 ezer forintot”
+- gemma-4-31b-8bit v08 spelling: „lágytojás” → „lágy tojás”
+- gemma-4-31b-8bit v08 grammar: „főzik a forrásban” → „főzik forrásban lévő vízben”
+- gemma-4-31b-8bit v09 nonword: „szemléletvágó” → „óriáskerék”
+- gemma-4-31b-8bit v09 foreign: „buildinghez” → „épületéhez”
+- gemma-4-31b-8bit v11 article: „a ajánló” → „az ajánló”
+- gemma-4-31b-8bit v12 word-choice: „közhelyessé” → „általánossá”
+- gemma-4-31b-8bit v13 case: „intelligenciával érdeklődsz” → „intelligencia érdekel”
+- gemma-4-31b-8bit v14 nonword: „világliteratúra” → „világirodalom”
+- gemma-4-31b-8bit v16 spelling: „horror sorozat” → „horrorsorozat”
+- gemma-4-31b-8bit v17 grammar: „nem tulajdonképp hűti” → „tulajdonképpen nem hűti”
+- gemma-4-31b-8bit v17 word-choice: „ledől” → „lehűl”
+- gemma-4-31b-8bit v18 article: „gravitáció miatt” → „a gravitáció miatt”
+- gemma-4-31b-8bit v19 case: „átalakítani a víznél és a gáznál” → „átalakítani a vizet és a gázt”
+- gemma-4-31b-8bit v20 grammar: „kevesebbet vegyél” → „kevesebbet veszel”
+- gemma-4-31b-8bit v21 nonword: „mobilhálókkal” → „mobilhálózatokkal”
+- gemma-4-31b-8bit v21 spelling: „Wi-Fi jelekkel” → „Wi-Fi-jelekkel”
+- gemma-4-31b-8bit v22 grammar: „a Föld forgat” → „a Föld forog”
+- gemma-4-31b-8bit v23 word-choice: „kifagyasztani” → „elpusztítani”
+- gemma-4-31b-8bit v23 word-choice: „szívás” → „tüsszögés”
+- gemma-4-31b-8bit v24 word-choice: „megnövekedjen” → „megnőjön”
+- gemma-4-31b-8bit v24 word-choice: „kihagyják hűlni” → „hagyják kihűlni”
+- gemma-4-31b-8bit v25 nonword: „Esten” → „Este”
+- gemma-4-31b-8bit v25 article: „a órát” → „az órát”
+- gemma-4-31b-8bit v26 word-choice: „Vegyél magaddal” → „Vigyél magaddal”
+- gemma-4-31b-8bit v26 word-choice: „szárítót” → „”
+- gemma-4-31b-8bit v26 case: „Vigyél magadra” → „Vigyél magaddal”
+- gemma-4-31b-8bit v26 word-choice: „kiszáradt gyufa” → „száraz gyufa”
+- gemma-4-31b-8bit v27 word-choice: „kocsonyát” → „köményt”
+- gemma-4-31b-8bit v27 grammar: „Főzd kész” → „Főzd készre”
+- gemma-4-31b-8bit v28 word-choice: „applikációkat” → „alkalmazásokat”
+- gemma-4-31b-8bit v29 agreement: „lehetnek csapda” → „csapda lehet”
+- gemma-4-31b-8bit v30 calque: „figyelmet adsz neki” → „figyelsz rá” („give attention”)
+- gemma-4-31b-8bit v30 grammar: „figyelmed kívül hagyod” → „figyelmen kívül hagyod”
+- gemma-4-31b-8bit v30 agreement: „távoztok” → „távozol”
+- gemma-4-31b-8bit v30 grammar: „Taníts neki egy konkrét helyet” → „Tanítsd meg neki, hol a helye”
+- gemma-4-31b-8bit v30 word-choice: „konzisztens” → „következetes”
+- gemma-4-31b-8bit v31 grammar: „sötétektől” → „sötéttől”
+- gemma-4-31b-8bit v32 nonword: „hócsöppek” → „hópelyhek”
+- gemma-4-31b-8bit v33 nonword: „dalszót” → „dalt”
+- gemma-4-31b-8bit v34 nonword: „Meglepődötten” → „Meglepetten”
+- gemma-4-31b-8bit v34 agreement: „elkezdték beszélgetni” → „elkezdtek beszélgetni”
+- gemma-4-31b-8bit v34 word-choice: „nem szakítják többé a kapcsolatot” → „nem szakítják meg többé a kapcsolatot”
+- gemma-4-31b-8bit v35 word-choice: „nyomó csend” → „nyomasztó csend”
+- gemma-4-31b-8bit v36 calque: „ne vedd személyesnek” → „ne vedd magadra” („take it personally”)
+- gemma-4-31b-8bit v36 agreement: „tudsz majd átgondolni” → „tudod majd átgondolni”
+- gemma-4-31b-8bit v38 nonword: „vészek” → „vészelni”
+- gemma-4-31b-8bit v39 grammar: „mikor lenne szabadon” → „mikor érne rá”
+- gemma-4-31b-8bit v41 agreement: „Köszönöm minden törődést” → „Köszönök minden törődést”
+- gemma-4-31b-8bit v42 nonword: „tíze” → „tízszer”
+- gemma-4-31b-8bit v42 nonword: „kétszázt” → „kétszázharminc”
+- gemma-4-31b-8bit v44 nonword: „egyenlegesen” → „egyenlően”
+- gemma-4-31b-8bit v45 article: „a egy százalékot” → „az egy százalékot”
+- gemma-4-12b v01 article: „a 5” → „az 5”
+- gemma-4-12b v01 word-choice: „kezdési pont” → „kiindulópont”
+- gemma-4-12b v03 article: „A 6 főre” → „6 főre”
+- gemma-4-12b v04 grammar: „mélyebb és gyorsabb alvásba segíti” → „segít mélyebben és gyorsabban elaludni”
+- gemma-4-12b v06 word-choice: „lakásbérre” → „lakbérre”
+- gemma-4-12b v07 article: „a 1848-as” → „az 1848-as”
+- gemma-4-12b v07 grammar: „a szabadság és az alkotmányosságért” → „a szabadságért és az alkotmányosságért”
+- gemma-4-12b v08 word-choice: „egy és fél percet” → „másfél percet”
+- gemma-4-12b v09 word-choice: „Westminsteri Tért” → „”
+- gemma-4-12b v09 word-choice: „csukj ki” → „nézd meg”
+- gemma-4-12b v09 word-choice: „történetet” → „történelmet”
+- gemma-4-12b v09 nonword: „Apsákba” → „apátságba”
+- gemma-4-12b v09 grammar: „Ha inkább a természet kedvelőd” → „Ha inkább a természetet kedveled”
+- gemma-4-12b v09 agreement: „keress fel a Hyde Parkot” → „keresd fel a Hyde Parkot”
+- gemma-4-12b v10 word-choice: „Végezz le” → „Zárd”
+- gemma-4-12b v10 nonword: „Intersztelláriszal” → „Csillagok között”
+- gemma-4-12b v11 grammar: „A Spotify híres algoritmusairól” → „A Spotify az algoritmusairól híres”
+- gemma-4-12b v11 word-choice: „egyeztetett könyvtárakra” → „szinkronizált könyvtárakra”
+- gemma-4-12b v12 grammar: „váltott világszerű” → „vált világhírűvé”
+- gemma-4-12b v14 nonword: „az ember törtéke” → „az emberiség történetében”
+- gemma-4-12b v14 word-choice: „alapvető alapkövek” → „alapművek”
+- gemma-4-12b v14 grammar: „aki meg kell vágni apját megölt öccsét” → „akinek meg kell bosszulnia az apja halálát”
+- gemma-4-12b v14 word-choice: „a szinteket” → „”
+- gemma-4-12b v14 grammar: „A mű megalkotott karakterek” → „A mű szereplői”
+- gemma-4-12b v15 word-choice: „közösen közlekedő” → „”
+- gemma-4-12b v15 case: „használhatsz taxi” → „használhatsz taxit”
+- gemma-4-12b v16 spelling: „horror sorozat” → „horrorsorozat”
+- gemma-4-12b v16 article: „az 80-as” → „a 80-as”
+- gemma-4-12b v16 nonword: „megfedeznek” → „felfedeznek”
+- gemma-4-12b v16 grammar: „sok különféle szörnyet és különös erejű gyerek szerepel” → „sok különféle szörny és különös erejű gyerek szerepel”
+- gemma-4-12b v17 word-choice: „folyamatban változik” → „folyamatosan változik”
+- gemma-4-12b v17 nonword: „részekén” → „részein”
+- gemma-4-12b v18 nonword: „nagyodnak” → „nagyobbodnak”
+- gemma-4-12b v19 case: „a víz és” → „a vizet és”
+- gemma-4-12b v19 grammar: „a növénynek szén-dioxidot és vizet kell” → „a növénynek szén-dioxidra és vízre van szüksége”
+- gemma-4-12b v19 grammar: „amit mi létezhetünk” → „amire nekünk szükségünk van”
+- gemma-4-12b v20 word-choice: „felfordítja” → „felhajtja”
+- gemma-4-12b v20 nonword: „pénzmenetiség” → „pénzmennyiség”
+- gemma-4-12b v21 word-choice: „megálljon a helyszíned” → „meghatározza a helyzetedet”
+- gemma-4-12b v22 grammar: „Ezek két test húzása” → „E két test vonzása”
+- gemma-4-12b v22 grammar: „közelebbi van” → „közelebb van”
+- gemma-4-12b v22 grammar: „a víz felé húzódik felé” → „a vizet maga felé húzza”
+- gemma-4-12b v22 word-choice: „okozza meg” → „okozza”
+- gemma-4-12b v23 nonword: „barnak” → „sápadtnak”
+- gemma-4-12b v23 nonword: „érési” → „”
+- gemma-4-12b v24 nonword: „őszétől” → „”
+- gemma-4-12b v24 word-choice: „megverik és megmasszírozzák” → „meggyúrják”
+- gemma-4-12b v24 agreement: „A tésztát egy kis ideig pihentetnek” → „A tésztát egy kis ideig pihentetik”
+- gemma-4-12b v25 word-choice: „egyenletes alvási rutint” → „rendszeres alvási rutint”
+- gemma-4-12b v25 word-choice: „Egy fél sötét” → „Egy sötét”
+- gemma-4-12b v25 article: „ne nézz telefonodba” → „ne nézz a telefonodba”
+- gemma-4-12b v25 nonword: „légyszereket” → „légzőgyakorlatokat”
+- gemma-4-12b v25 word-choice: „nyugalmas” → „nyugodt”
+- gemma-4-12b v26 case: „Vigyél magadra” → „Vigyél magaddal”
+- gemma-4-12b v26 nonword: „fejütő” → „fej-”
+- gemma-4-12b v27 word-choice: „Fűzz el” → „Tegyél bele”
+- gemma-4-12b v27 word-choice: „süllyedni” → „rotyogni”
+- gemma-4-12b v27 address: „Végezzen” → „Végül szórj meg” (magáz)
+- gemma-4-12b v28 word-choice: „gyakoribb podcasteket” → „gyakran podcasteket”
+- gemma-4-12b v28 case: „az adott nyelvből” → „az adott nyelven”
+- gemma-4-12b v28 spelling: „öt száz” → „ötszáz”
+- gemma-4-12b v28 nonword: „téten” → „téged”
+- gemma-4-12b v28 agreement: „használjuk őket” → „használd őket”
+- gemma-4-12b v28 word-choice: „eltévedni” → „hibázni”
+- gemma-4-12b v28 word-choice: „hibáztatástól” → „a hibáktól”
+- gemma-4-12b v29 nonword: „szervjegyeket” → „szervizszámlákat”
+- gemma-4-12b v29 word-choice: „a szélek működésére” → „az ablaktörlők működésére”
+- gemma-4-12b v29 word-choice: „az irányítót” → „a kormányt”
+- gemma-4-12b v29 word-choice: „szélsebességmérőt” → „sebességmérőt”
+- gemma-4-12b v29 nonword: „állapójelentést” → „állapotfelmérést”
+- gemma-4-12b v30 word-choice: „hallatod” → „hallja”
+- gemma-4-12b v30 nonword: „csengőztetést” → „csengetést”
+- gemma-4-12b v30 nonword: „csengőztetést” → „csengetést”
+- gemma-4-12b v30 agreement: „Tanítsd meg neki egy” → „Taníts meg neki egy”
+- gemma-4-12b v30 word-choice: „hallatja a csengőt” → „hallja a csengőt”
+- gemma-4-12b v30 nonword: „igényez” → „igényel”
+- gemma-4-12b v31 grammar: „akinek nevét Csipke nézték” → „akit Csipkének hívtak”
+- gemma-4-12b v31 word-choice: „a nap elnyúlt” → „a nap lement”
+- gemma-4-12b v31 word-choice: „kiszállni a házából” → „kijönni a házából”
+- gemma-4-12b v31 word-choice: „megpillantott, hogy” → „észrevette, hogy”
+- gemma-4-12b v32 grammar: „még mindenhol megtartott” → „még mindenhol érződik”
+- gemma-4-12b v32 agreement: „A fehér hó tükröz vissza” → „A fehér hó visszatükrözi”
+- gemma-4-12b v32 article: „a utcákon” → „az utcákon”
+- gemma-4-12b v32 nonword: „kéményeiéből” → „kéményeiből”
+- gemma-4-12b v32 spelling: „mint ha” → „mintha”
+- gemma-4-12b v32 word-choice: „Tőled pedig” → „”
+- gemma-4-12b v32 nonword: „madárkanták” → „”
+- gemma-4-12b v32 word-choice: „csípő” → „csípős”
+- gemma-4-12b v33 word-choice: „elszállott” → „megbolondult”
+- gemma-4-12b v33 grammar: „elkezdi énekelni” → „elkezdte énekelni”
+- gemma-4-12b v33 word-choice: „születési napját” → „a Boldog születésnapot”
+- gemma-4-12b v34 word-choice: „Megszálltak” → „Leültek”
+- gemma-4-12b v34 nonword: „elhúzottak” → „elteltek”
+- gemma-4-12b v34 nonword: „különültek” → „váltak”
+- gemma-4-12b v34 grammar: „Megosztották egymás telefonszámukat” → „Megadták egymásnak a telefonszámukat”
+- gemma-4-12b v35 word-choice: „felületi levele” → „felszíne”
+- gemma-4-12b v35 word-choice: „megállapodik” → „telepszik”
+- gemma-4-12b v35 word-choice: „megkezd egy lassú, forró fújást” → „lassan, forrón fújni kezd”
+- gemma-4-12b v35 nonword: „megtűnnek” → „eltűnnek”
+- gemma-4-12b v35 word-choice: „felhajtani a vízről” → „kijönni a vízből”
+- gemma-4-12b v35 word-choice: „várható feszültséget” → „”
+- gemma-4-12b v36 agreement: „Válaszd ki egy” → „Válassz ki egy”
+- gemma-4-12b v36 grammar: „egy pohár teát inni vagy egy rövid séta” → „egy pohár tea vagy egy rövid séta”
+- gemma-4-12b v36 nonword: „eseményi” → „esemény”
+- gemma-4-12b v37 nonword: „hobbiid” → „hobbid”
+- gemma-4-12b v38 grammar: „Bízok” → „Bízom”
+- gemma-4-12b v38 grammar: „Vedd mélyet” → „Vegyél mély levegőt”
+- gemma-4-12b v38 case: „képes vagy rajta” → „képes vagy rá”
+- gemma-4-12b v38 word-choice: „minden megmutatódik holnap” → „holnap minden kiderül”
+- gemma-4-12b v39 nonword: „Doktorn” → „Doktornő”
+- gemma-4-12b v39 case: „időpontot kérni Önnel” → „időpontot kérni Öntől”
+- gemma-4-12b v40 nonword: „rendeltemmel” → „rendelésemmel”
+- gemma-4-12b v40 grammar: „több napot is túlmutatott a megígért szállítási idő” → „már több nappal túlléptük a megígért szállítási időt”
+- gemma-4-12b v41 word-choice: „Nagyról” → „Nagyon”
+- gemma-4-12b v41 case: „a 80. születésnapodról” → „a 80. születésnapodon”
+- gemma-4-12b v41 agreement: „Köszönöm minden kedvességet” → „Köszönök minden kedvességet”
+- gemma-4-12b v42 nonword: „harmincot” → „harminchatot”
+- gemma-4-12b v45 case: „megszorozzuk tizenöthöz” → „megszorozzuk tizenöttel”
+- gemma-4-12b v45 grammar: „Ez eredménye” → „Ennek az eredménye”
+- gemma-4-12b v48 grammar: „Mesterséges intelligenciának nincs” → „Mesterséges intelligenciaként nincs”
+
+## Pár nélküli jelzések
+
+Téves jelzés, vagy a jelölésből kimaradt hiba: ezt a fejlesztő dönti el.
+
+- eurollm-9b v01 warning abbreviation: „km” — …A 3 km-es futás lenne a legjobb vála…
+- eurollm-9b v01 warning abbreviation: „km” — … legjobb választás egy kezdőnek.   ⏎  ⏎ A 3 km viszonylag rövid táv, így kön…
+- eurollm-9b v01 warning abbreviation: „km” — …okozatosan növeled az időtartamot. A 20 km pedig túl hosszú egy kezdőnek…
+- eurollm-9b v03 warning abbreviation: „kb.” — …ojással: **3 tojás × 1,5 = 4,5 tojás** (kb. 4 egész + 1 fél tojás)   ⏎  ⏎ Szü…
+- eurollm-9b v04 warning abbreviation: „pl.” — …ni, ami alkalmazkodik a hőmérséklethez (pl. nyáron vékonyabb, télen vasta…
+- eurollm-9b v06 warning template: „Természetesen!” — …Természetesen! Íme egy egyszerű, átlátható t…
+- eurollm-9b v06 warning abbreviation: „Ft” — …akbér/hitel törlesztés: 120 000–140 000 Ft   ⏎ - Közüzemi díjak (víz, áram…
+- eurollm-9b v06 warning abbreviation: „Ft” — …i díjak (víz, áram, gáz): 20 000–25 000 Ft   ⏎ - Közlekedés (tömegközleked…
+- eurollm-9b v06 warning abbreviation: „Ft” — …(tömegközlekedés/bérlet): 10 000–15 000 Ft   ⏎ - Adó: 16–20% (ezt a munkál…
+- eurollm-9b v06 warning abbreviation: „Ft” — …nja)   ⏎ - **Összesen:** ~265 000–320 000 Ft   ⏎  ⏎ ### **2. Spórolás (20–25%)…
+- eurollm-9b v06 warning abbreviation: „Ft” — …rtalék (sürgősségi alap): 50 000–70 000 Ft   ⏎ - Befektetés (pl. hosszú tá…
+- eurollm-9b v06 warning abbreviation: „pl.” — …alap): 50 000–70 000 Ft   ⏎ - Befektetés (pl. hosszú távú megtakarítás): 30…
+- eurollm-9b v06 warning abbreviation: „Ft” — …osszú távú megtakarítás): 30 000–50 000 Ft   ⏎ - **Összesen:** ~80 000–120…
+- eurollm-9b v06 warning abbreviation: „Ft” — …00 Ft   ⏎ - **Összesen:** ~80 000–120 000 Ft   ⏎  ⏎ ### **3. Közvetlen kiadáso…
+- eurollm-9b v06 warning abbreviation: „Ft” — …Étel (bolti és éttermi): 80 000–100 000 Ft   ⏎ - Szórakozás (mozi, koncert…
+- eurollm-9b v06 warning abbreviation: „Ft” — …akozás (mozi, koncertek): 10 000–15 000 Ft   ⏎ - Öltözködés (ruha, cip…
+- eurollm-9b v06 error nonword: „cip” — … 10 000–15 000 Ft   ⏎ - Öltözködés (ruha, cip…
+- eurollm-9b v10 warning template: „Természetesen!” — …Természetesen! Itt vannak Christopher Nolan …
+- eurollm-9b v10 error foreign: „Batman” — …  ⏎  ⏎ 3. **"A sötét lovag" (2008)**   ⏎    - Batman és Joker küzdelme egy sötét, …
+- eurollm-9b v10 error foreign: „Bruce” — …gonosz és a rend kapcsolatát vizsgálja. Bruce Wayne és a Joker karakterei m…
+- eurollm-9b v10 error foreign: „Nolan” — …kterei mélyen emberi és összetettek.   ⏎  ⏎ Nolan filmjei nemcsak izgalmasak, h…
+- eurollm-9b v11 error nonword: „okostévék” — …ify**: Több platformon (mobil, asztali, okostévék) elérhető, és ingyenes, reklá…
+- eurollm-9b v11 error foreign: „iOS” — …is kínál.   ⏎    - **Apple Music**: Főleg iOS és macOS eszközökön optimaliz…
+- eurollm-9b v11 error nonword: „macOS” — …l.   ⏎    - **Apple Music**: Főleg iOS és macOS eszközökön optimalizált, de c…
+- eurollm-9b v11 warning abbreviation: „pl.” — …rmadik fél eszközökkel is kompatibilis (pl. Sonos, Amazon Alexa).   ⏎  ⏎ 3. *…
+- eurollm-9b v11 error nonword: „Sonos” — …ik fél eszközökkel is kompatibilis (pl. Sonos, Amazon Alexa).   ⏎  ⏎ 3. **Árak*…
+- eurollm-9b v11 warning abbreviation: „Ft” — …*: Ingyenes (reklámokkal), Premium (169 Ft/hó) és Family (599 Ft/hó).   ⏎ …
+- eurollm-9b v11 warning abbreviation: „Ft” — …al), Premium (169 Ft/hó) és Family (599 Ft/hó).   ⏎    - **Apple Music**: …
+- eurollm-9b v11 warning abbreviation: „Ft” — …599 Ft/hó).   ⏎    - **Apple Music**: 199 Ft/hó (egyéni), 299 Ft/hó (Cellu…
+- eurollm-9b v11 warning abbreviation: „Ft” — …*Apple Music**: 199 Ft/hó (egyéni), 299 Ft/hó (Cellular nélkül), és Fami…
+- eurollm-9b v11 warning abbreviation: „Ft” — …Ft/hó (Cellular nélkül), és Family (699 Ft/hó).   ⏎  ⏎ 4. **Műsorszolgáltatá…
+- eurollm-9b v11 error symbol: „+” — …ivételével), de integrálódik az Apple TV+, Apple Arcade stb.   ⏎  ⏎ 5. **Kü…
+- eurollm-9b v11 warning abbreviation: „stb.” — …integrálódik az Apple TV+, Apple Arcade stb.   ⏎  ⏎ 5. **Különleges funkciók**…
+- eurollm-9b v12 error foreign: „Steve” — …Steve Jobs és Bill Gates a 20. száz…
+- eurollm-9b v12 error foreign: „Jobs” — …gnagyobb hatású technológiai ikerpárja. Jobs, a *Apple* alapítója, a kreat…
+- eurollm-9b v12 error foreign: „Gates” — …kostelefonok világát forradalmasította. Gates, a *Microsoft* alapítója, a s…
+- eurollm-9b v14 error foreign: „or” — …ul:   ⏎ - *„Lenni vagy nem lenni”* (To be or not to be)   ⏎ - *„A világ egy …
+- eurollm-9b v14 error foreign: „not” — …   ⏎ - *„Lenni vagy nem lenni”* (To be or not to be)   ⏎ - *„A világ egy szín…
+- eurollm-9b v14 error foreign: „to” — … *„Lenni vagy nem lenni”* (To be or not to be)   ⏎ - *„A világ egy színház…
+- eurollm-9b v14 error foreign: „the” — …to be)   ⏎ - *„A világ egy színház”* (All the world’s a stage).   ⏎  ⏎ Shakespe…
+- eurollm-9b v14 error foreign: „world’s” — …e)   ⏎ - *„A világ egy színház”* (All the world’s a stage).   ⏎  ⏎ Shakespeare stíl…
+- eurollm-9b v14 error foreign: „stage” — … világ egy színház”* (All the world’s a stage).   ⏎  ⏎ Shakespeare stílusa, nye…
+- eurollm-9b v14 warning template: „szívesen segítek” — …zerte.   ⏎  ⏎ Ha szeretnél többet megtudni, szívesen segítek! 😊…
+- eurollm-9b v15 warning abbreviation: „kb.” — …ű éjszakai buszjárattal jutsz el. Az út kb. 1 óra 15 percet vesz igénybe.…
+- eurollm-9b v21 warning abbreviation: „pl.” — …A helymeghatározáshoz szükséges adatok (pl. földrajzi szélesség, hosszúsá…
+- eurollm-9b v21 warning abbreviation: „pl.” — …ózati tornyokhoz vagy más szenzorokhoz (pl. gyorsulásmérő) a helyzet fino…
+- eurollm-9b v25 warning abbreviation: „pl.” — …zbeni aktivitás:** A rendszeres mozgás (pl. séta) javíthatja az alvást, d…
+- eurollm-9b v25 warning abbreviation: „pl.” — …de éhezni sem jó. Egy kis könnyű snack (pl. banán, joghurt) segíthet. ⏎  ⏎ Ha…
+- eurollm-9b v25 warning abbreviation: „pl.” — …Alvásproblémák mögött gyakran más okok (pl. szorongás, alvási apnoe) is á…
+- eurollm-9b v26 warning template: „Jó kérdés” — …Jó kérdés! Itt van egy lista, mit vigyé…
+- eurollm-9b v27 warning template: „Természetesen!” — …Természetesen! Íme egy egyszerű, finom gulyá…
+- eurollm-9b v29 warning abbreviation: „pl.” — …j előző tulajdonosoktól dokumentumokat (pl. karbantartási naplót, szerviz…
+- eurollm-9b v29 warning abbreviation: „pl.” — …őrizd, hogy voltak-e nagyobb javítások (pl. motor, futómű).   ⏎  ⏎ 2. **Jármű…
+- eurollm-9b v29 warning abbreviation: „pl.” — …dszámtípus alapján, hogy van-e eltérés (pl. sorszám módosítás).   ⏎    - Ké…
+- eurollm-9b v29 warning abbreviation: „pl.” — …őrzése**:   ⏎    - **Belsőleg**: szagolj (pl. nedvesség, olajszag), nézd a …
+- eurollm-9b v29 warning abbreviation: „pl.” — …otor és futómű**:   ⏎    - Hallgass zajt (pl. nyikorgás, zúgás).   ⏎    - Ell…
+- eurollm-9b v29 error nonword: „klím” — …ki a fényszórókat, ablaktörlőt, fűtést, klím…
+- eurollm-9b v30 warning abbreviation: „pl.” — …igyelmét egy játék, falat vagy parancs (pl. *"Csend!"*) segítségével. Ha …
+- eurollm-9b v33 error nonword: „okosháznak” — …szerűen maguk kapcsolgattak mindent. Az okosháznak meg csak annyit kiáltottak:  …
+- eurollm-9b v45 warning abbreviation: „Ft” — …eljes összeg 15 része.   ⏎    - 15% = 300 Ft × 0,15 = **45 Ft**   ⏎  ⏎ 2. **Ös…
+- eurollm-9b v45 warning abbreviation: „Ft” — … ⏎  ⏎ 2. **Összeg hozzáadása**:   ⏎    - A 45 Ft hozzáadódik a 300 Ft-hoz.   ⏎  …
+- eurollm-9b v45 warning abbreviation: „Ft” — …ása**:   ⏎    - A 45 Ft hozzáadódik a 300 Ft-hoz.   ⏎    - 300 Ft + 45 Ft = …
+- eurollm-9b v45 warning abbreviation: „Ft” — …Ft hozzáadódik a 300 Ft-hoz.   ⏎    - 300 Ft + 45 Ft = **345 Ft**   ⏎  ⏎ **Vál…
+- eurollm-9b v45 warning abbreviation: „Ft” — …adódik a 300 Ft-hoz.   ⏎    - 300 Ft + 45 Ft = **345 Ft**   ⏎  ⏎ **Válasz**: A…
+- gemma-4-12b v12 error foreign: „Steve” — …Steve Jobs az Apple alapítója volt …
+- gemma-4-12b v12 error nonword: „vizionárius” — …eve Jobs az Apple alapítója volt és egy vizionárius technológiai vezető. Ő megvál…
+- gemma-4-12b v13 warning template: „kiváló választás” — …Mindkettő kiváló választás, de a döntés attól függ, mit …
+- gemma-4-12b v30 error punctuation: „például hogy” — …ítsd meg neki egy alternatív parancsot, például hogy hozzád jöjjön, amikor hallatj…
+- gemma-4-12b v34 error nonword: „perronon” — …llomáson, és egy ismerős arcot látott a perronon. Már húsz éve nem találkoztak…
+- gemma-4-12b v42 error nonword: „húszszor” — …geztem el, hogy először szoroztam meg a húszszor tizenkettet, ami kétszázötven…
+- gemma-4-12b v42 error nonword: „tizenkettet” — …, hogy először szoroztam meg a húszszor tizenkettet, ami kétszázötvenet adott. Ez…
+- gemma-4-12b v42 error nonword: „tizenkettet” — …adott. Ezután kiszámítottam a háromszor tizenkettet, ami harmincot adott. Végül e…
+- gemma-4-31b-8bit v08 warning abbreviation: „kb.” — …A lágytojás kb. hat perc alatt kész, a kemény…
+- gemma-4-31b-8bit v09 warning foreign-suffix: „Abbeybe” — …ztikus választás. Nézz be a Westminster Abbeybe és a Parlament buildinghez. H…
+- gemma-4-31b-8bit v09 warning foreign-suffix: „Endben” — …stére pedig egy musicalt ajánlok a West Endben.…
+- gemma-4-31b-8bit v10 warning foreign-suffix: „Interstellart” — …tudattal. Az Inception után nézd meg az Interstellart, mert egy érzelmes és vizuáli…
+- gemma-4-31b-8bit v12 error foreign: „Steve” — …Steve Jobs az Apple alapítója volt,…
+- gemma-4-31b-8bit v31 error nonword: „sünci” — …Volt egyszer egy kis sünci, aki nagyon félt a sötétektől…
+- gemma-4-31b-8bit v31 error nonword: „sünci” — … megmutatta neki a tűzrövarok fényét. A sünci rájött, hogy az éjszaka nem c…
+- gemma-4-31b-8bit v31 error nonword: „sünci” — … már egyáltalán nem fél. Aludj jól, kis sünci!…
+- gemma-4-31b-8bit v33 error nonword: „szuperokos” — …Pisti egy szuperokos házat vett, ahol mindenre vol…
+- gemma-4-31b-8bit v39 error nonword: „vizitra” — …oktor Úr! Szeretnék időpontot kérni egy vizitra. Kérem, jelezze, mikor lenne …
+- qwen3.5-4b v09 error foreign: „of” — …gham palotában a királyi udvar, a Tower of Londonban történelmi börtönök…
+- qwen3.5-4b v09 warning foreign-suffix: „Libraryben” — …donban történelmi börtönök és a British Libraryben az egyik legnagyobb könyvtár …
+- qwen3.5-4b v12 error foreign: „Steve” — …Steve Jobs és Bill Gates a technoló…
+- qwen3.5-4b v12 error foreign: „Steve” — …Bill Gates a technológia forradalmárai. ⏎ Steve Jobs az Apple alapítója és me…
+- qwen3.5-4b v16 error foreign: „Stranger” — …Stranger Things egy amerikai sci-fi th…
+- qwen3.5-4b v16 warning foreign-suffix: „Hawkinsban” — …et 1983-ban játszó Midwestern városban, Hawkinsban követik. ⏎  ⏎ Főhősök közé tartoz…
+- qwen3.5-4b v19 warning template: „Összefoglalva” — …t szabadít fel, amit a levegőbe bocsát. ⏎ Összefoglalva: fény + víz + szén-dioxid = c…
+- qwen3.5-4b v33 error nonword: „okoskonyha” — …ves ember jött a meglelt hozzá, hogy az okoskonyha nem tud főzni. ⏎ A gép azt mond…
+- qwen3.5-4b v48 warning template: „mesterséges intelligencia vagyok” — …Nincs kedvenc étem, én mesterséges intelligencia vagyok.…
+- qwen3.5-9b v06 warning abbreviation: „Ft” — …akhatás és hátralévő költségek: 120 000 Ft ⏎ *   Élelmiszer és háztartás: …
+- qwen3.5-9b v06 warning abbreviation: „Ft” — …Ft ⏎ *   Élelmiszer és háztartás: 100 000 Ft ⏎ *   Biztosítás, adó, hitelek:…
+- qwen3.5-9b v06 warning abbreviation: „Ft” — …Ft ⏎ *   Biztosítás, adó, hitelek: 80 000 Ft ⏎ *   Szórakozás, ruhák, utazás…
+- qwen3.5-9b v06 warning abbreviation: „Ft” — …t ⏎ *   Szórakozás, ruhák, utazás: 40 000 Ft ⏎ *   Mentési alap és nyugdíj: …
+- qwen3.5-9b v06 warning abbreviation: „Ft” — … Ft ⏎ *   Mentési alap és nyugdíj: 60 000 Ft…
+- qwen3.5-9b v08 warning abbreviation: „kb.” — …A lágy főtt tojás kb. 6 perc alatt kész. ⏎ A kemény f…
+- qwen3.5-9b v09 warning foreign-suffix: „Covent” — …ckingham Palace palotáján. ⏎ Fedezd fel a Covent Garden piacteret. ⏎ Sétálj végi…
+- qwen3.5-9b v09 error foreign: „of” — … Garden piacteret. ⏎ Sétálj végig a Tower of London várán.…
+- qwen3.5-9b v12 error foreign: „Steve” — …Steve Jobs alapítója volt az Apple-…
+- qwen3.5-9b v13 error nonword: „backend” — …ésére, mesterséges intelligenciára vagy backend fejlesztésre vágyol, válassz …
+- qwen3.5-9b v33 error nonword: „okosházába” — …A család új okosházába költözött, de a rendszer úgy …
+- qwen3.5-9b v33 error nonword: „okosajtó” — …ikor a kutyát el akarták sétáltatni, az okosajtó nem engedte ki őket, mert elf…
+- qwen3.5-9b v35 error nonword: „cseppeit” — …s váratlan, mindenki várja a vihar első cseppeit.…
+- qwen3.5-9b v48 warning template: „mesterséges intelligencia vagyok” — …Nekem nincs kedvenc ételem, mivel mesterséges intelligencia vagyok és nem eszem.…

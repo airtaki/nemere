@@ -111,3 +111,14 @@ A token/s az egy kérdésre adott válasz generálási sebessége, rövid prompt
   rá figyelni.
 - Az eszközformátumot a versenyzők saját sablonjára alakítjuk (PLAN.md, 4. fázis). Az EuroLLM-nek
   formátumot kell választani. Erről a fejlesztő dönt.
+
+## Utólagos megjegyzés, 2026-12-25
+
+Az ellenőrző hitelesítésekor (`experiments/checker-validation/`) kiderült, hogy a Gemma 4 12B
+`generation_config.json`-ja a `<audio|>` és az `<image|>` tokent `suppress_tokens` alatt
+felsorolja, vagyis generáláskor ki kellene zárni őket. Az mlx-lm ezt nem olvassa, és ez a próba
+sem zárta ki őket. A modell ezekre a tokenekre gyakran nagy valószínűséget tesz, mohó dekódolásnál
+is. A fenti `<audio|>` token tehát nem a modell hibája, hanem a futtatásé, és a 12B kitalált
+szavainak egy része is ebből jöhet: ahol az elnyomott token a legvalószínűbb, ott a következő
+választás már gyengébb ág. A futást nem ismételtem meg; a 12B nyers magyarjáról a hitelesítés
+újragenerált válaszai a pontosabb kép. A többi négy versenyző nem sorol fel elnyomott tokent.

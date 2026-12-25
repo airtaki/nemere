@@ -207,6 +207,17 @@ fejlesztő írja, a második alig kér GPU-t.
   válaszán az ellenőrző 51 jelzéséből 50 valódi hiba volt; a téves egy magázás a szomszédnak írt
   levélben, ahol a magázás helyes. A gyengéje a kihagyás: az egyeztetési és vonzathibákat és a rossz
   helyen álló, létező szavakat nem látja.
+- **Az 1.3 eredménye, első kör** (`experiments/checker-validation/`): öt modell 240 válaszán 1080
+  előjelölt hiba, a fejlesztő döntése még hátravan. A formai hibák mind megvannak. A nyelvi hibák
+  34%-a, ebből a kitalált szavak 76%-a, az idegen szavak 85%-a; a nyelvtani, vonzat-, egyeztetési és
+  szóválasztási hibák 0–11%-a. A nyelvi hibajelzések kb. 82%-a valódi hiba; a téves jelzések
+  főleg nevek és a szótárból hiányzó szavak. A 80%-os cél nyelvi hibákon nem teljesül, ezért az
+  ellenőrző a szóhibák és a forma mércéje lesz; a nyelvhelyesség egészét a vak olvasás és a
+  bit/karakter méri.
+- **A Gemma 12B elnyomott tokenjei:** a 12B `generation_config.json`-ja szerint a `<audio|>` és az
+  `<image|>` token nem generálható. Az mlx-lm és az `mlx_lm.server` ezt nem olvassa, ezért minden
+  generálásnak és az 1.4-es mérőfuttatónak magának kell kizárnia a modell `suppress_tokens`
+  listáját. A hitelesítés generálója már így tesz.
 - **Kész, ha:** az ellenőrző a jelölt hibák legalább 80%-át megtalálja, a tiszta szövegen alig jelez,
   és a mérőkészletek egy modellen végigfutnak, eredménnyel.
 

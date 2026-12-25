@@ -1,0 +1,29 @@
+{
+  "name": "eurollm-9b",
+  "model_dir": "/Users/taki/data/nemere/models/eurollm-9b",
+  "source": {
+    "repo": "utter-project/EuroLLM-9B-Instruct-2512",
+    "revision": "d2f31d12a7f8f1ec41157218f704e300d07984ef",
+    "license": "apache-2.0"
+  },
+  "derived_from": null,
+  "versions": {
+    "mlx": "0.33.0",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.27.1"
+  },
+  "python": "3.14.10",
+  "system": "Segítőkész asszisztens vagy. Mindig magyarul válaszolsz, rövid, beszédre alkalmas mondatokban, lista és formázás nélkül.",
+  "prompts_sha256": "bcca9e80d0b462d1b5fa08a6d9dadc4e66d88659d2a503c1ecc41cc49ae8cf7b",
+  "max_tokens": 400,
+  "sampler": {
+    "temp": 0.7,
+    "top_p": 0.95,
+    "seed": 20261225,
+    "seed_per_prompt": "SEED + prompt number"
+  },
+  "thinking": false,
+  "started": "2026-12-25T15:14:31",
+  "peak_memory_gb": 18.43,
+  "finished": "2026-12-25T15:20:30"
+}

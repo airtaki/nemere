@@ -1,0 +1,1080 @@
+{"model": "qwen3.5-4b", "id": "v01", "span": "mint a 5", "type": "article", "correction": "mint az 5", "by": "claude", "decision": "pending", "note": "az „öt” magánhangzóval kezdődik"}
+{"model": "qwen3.5-4b", "id": "v01", "span": "3 km futás", "type": "grammar", "correction": "3 kilométeres futás", "by": "claude", "decision": "pending", "note": "jelzőként melléknév kell"}
+{"model": "qwen3.5-4b", "id": "v01", "span": "lesz a 5", "type": "article", "correction": "lesz az 5", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v01", "span": "5 km futás", "type": "grammar", "correction": "5 kilométeres futás", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v02", "span": "40. év", "type": "grammar", "correction": "40 év", "by": "claude", "decision": "pending", "note": "nem sorszám"}
+{"model": "qwen3.5-4b", "id": "v04", "span": "segít a mélyebb pihenésbe", "type": "case", "correction": "segít a mélyebb pihenésben", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v04", "span": "pihentetéshez", "type": "word-choice", "correction": "pihenéshez", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v06", "span": "jövedelembe hozott jövedelem", "type": "grammar", "correction": "jövedelem", "by": "claude", "decision": "pending", "note": "értelmetlen szerkezet"}
+{"model": "qwen3.5-4b", "id": "v06", "span": "jogosultal", "type": "nonword", "correction": "jogosult", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v06", "span": "nyugtalanulhasználat", "type": "nonword", "correction": "költés", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v06", "span": "a szórakozás és a hobbihoz", "type": "case", "correction": "a szórakozásra és a hobbira", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v08", "span": "6 percig főve lágyra", "type": "grammar", "correction": "6 perc alatt fő meg lágyra", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v09", "span": "Buckingham palotában", "type": "spelling", "correction": "Buckingham-palotában", "by": "claude", "decision": "pending", "note": "kötőjel"}
+{"model": "qwen3.5-4b", "id": "v09", "span": "lehet séta", "type": "grammar", "correction": "lehet sétálni", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v10", "span": "superherofilmek", "type": "nonword", "correction": "szuperhősfilmek", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v10", "span": "A Interstellar", "type": "article", "correction": "Az Interstellar", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v10", "span": "idő téren", "type": "word-choice", "correction": "idő terén", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v11", "span": "használható letöltött zenéket", "type": "grammar", "correction": "lejátssza a letöltött zenéket", "by": "claude", "decision": "pending", "note": "a „használható” nem vonz tárgyat"}
+{"model": "qwen3.5-4b", "id": "v12", "span": "Jobbszívségük", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v14", "span": "Írt több száz darabját", "type": "grammar", "correction": "Több száz darabot írt", "by": "claude", "decision": "pending", "note": "határozott ragozás határozatlan tárggyal"}
+{"model": "qwen3.5-4b", "id": "v15", "span": "Kerülje", "type": "address", "correction": "Kerüld", "by": "claude", "decision": "pending", "note": "magáz"}
+{"model": "qwen3.5-4b", "id": "v15", "span": "utalékkal", "type": "word-choice", "correction": "járattal", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v15", "span": "felőri", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v15", "span": "át kell mennie", "type": "address", "correction": "át kell menned", "by": "claude", "decision": "pending", "note": "magáz"}
+{"model": "qwen3.5-4b", "id": "v16", "span": "thriller sorozat", "type": "spelling", "correction": "thrillersorozat", "by": "claude", "decision": "pending", "note": "egybeírás"}
+{"model": "qwen3.5-4b", "id": "v16", "span": "amelyet Duffer-testvérek", "type": "article", "correction": "amelyet a Duffer fivérek", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v16", "span": "játszó", "type": "word-choice", "correction": "játszódó", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v16", "span": "Midwestern", "type": "foreign", "correction": "középnyugati", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v16", "span": "Főhősök közé", "type": "article", "correction": "A főhősök közé", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v16", "span": "homlokra emelte", "type": "word-choice", "correction": "előtérbe állította", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v17", "span": "be és ki kapcsolja", "type": "spelling", "correction": "be- és kikapcsolja", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v17", "span": "energia hordozó", "type": "spelling", "correction": "energiahordozó", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v18", "span": "nehéznek válnak", "type": "case", "correction": "nehézzé válnak", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v18", "span": "guggolásra", "type": "word-choice", "correction": "lebegéshez", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v19", "span": "megsemmisülése", "type": "word-choice", "correction": "bomlása", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v19", "span": "fény + víz + szén-dioxid = cukor + oxigén", "type": "symbol", "correction": "fényből, vízből és szén-dioxidból cukor és oxigén lesz", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v20", "span": "Amikor több pénzt adnak ki a piacra, mint amennyit szereznek vissza.", "type": "grammar", "correction": "Akkor alakul ki, amikor…", "by": "claude", "decision": "pending", "note": "főmondat nélküli mellékmondat"}
+{"model": "qwen3.5-4b", "id": "v21", "span": "GPS antennát", "type": "spelling", "correction": "GPS-antennát", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v22", "span": "megcsapja", "type": "word-choice", "correction": "megemeli", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v22", "span": "tetőzheti", "type": "word-choice", "correction": "megemelheti", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v22", "span": "mint naponta kétszeri hullámzás", "type": "grammar", "correction": "naponta kétszer", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v23", "span": "duzzadozik", "type": "nonword", "correction": "duzzad", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v24", "span": "A búzát mosnak", "type": "agreement", "correction": "A búzát megmossák", "by": "claude", "decision": "pending", "note": "határozott tárgy, határozott ragozás"}
+{"model": "qwen3.5-4b", "id": "v24", "span": "öntéshez főzik", "type": "word-choice", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v24", "span": "felhúzzák", "type": "word-choice", "correction": "kelesztik", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v24", "span": "megsüti a tészta", "type": "agreement", "correction": "megsül a tészta", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v25", "span": "mesélj magadnak a nap utáni eseményeket", "type": "case", "correction": "meséld el magadnak a nap eseményeit", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v25", "span": "Minden olyan dolgokat", "type": "agreement", "correction": "Minden olyan dolgot", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v25", "span": "amíg aludni nem éred", "type": "grammar", "correction": "amíg el nem alszol", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v25", "span": "van világítva", "type": "calque", "correction": "megvilágít", "by": "claude", "decision": "pending", "note": "szenvedő szerkezet"}
+{"model": "qwen3.5-4b", "id": "v26", "span": "Négy rétegű", "type": "spelling", "correction": "Négyrétegű", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v26", "span": "töltőáramot", "type": "word-choice", "correction": "külső akkumulátort", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v26", "span": "tükröztél magad", "type": "grammar", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v26", "span": "érdemes elviselni", "type": "word-choice", "correction": "érdemes magaddal vinni", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v27", "span": "alapmal", "type": "nonword", "correction": "alappal", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v27", "span": "Dobsz bele", "type": "grammar", "correction": "Dobj bele", "by": "claude", "decision": "pending", "note": "felszólító mód kell"}
+{"model": "qwen3.5-4b", "id": "v29", "span": "elvenni", "type": "word-choice", "correction": "átverni", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v30", "span": "Használjon", "type": "address", "correction": "Használj", "by": "claude", "decision": "pending", "note": "magáz"}
+{"model": "qwen3.5-4b", "id": "v30", "span": "Fogja", "type": "address", "correction": "Fogd", "by": "claude", "decision": "pending", "note": "magáz"}
+{"model": "qwen3.5-4b", "id": "v30", "span": "Dohányozhat", "type": "word-choice", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v30", "span": "Ismételje", "type": "address", "correction": "Ismételd", "by": "claude", "decision": "pending", "note": "magáz"}
+{"model": "qwen3.5-4b", "id": "v30", "span": "próbáljon", "type": "address", "correction": "próbálj", "by": "claude", "decision": "pending", "note": "magáz"}
+{"model": "qwen3.5-4b", "id": "v30", "span": "játékkel", "type": "nonword", "correction": "játékkal", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v31", "span": "féltem", "type": "agreement", "correction": "félt", "by": "claude", "decision": "pending", "note": "személyegyeztetés"}
+{"model": "qwen3.5-4b", "id": "v31", "span": "bűös", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v32", "span": "fedt", "type": "nonword", "correction": "fedte be", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v33", "span": "jött a meglelt hozzá", "type": "grammar", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v33", "span": "főni a pogácsát", "type": "word-choice", "correction": "sütni a pogácsát", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v34", "span": "a ismerős", "type": "article", "correction": "az ismerős", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v34", "span": "beszélgetésük nem volt különösebb", "type": "grammar", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v35", "span": "a távolból hallani a távolból", "type": "grammar", "correction": "a távolból hallani", "by": "claude", "decision": "pending", "note": "ismétlés"}
+{"model": "qwen3.5-4b", "id": "v36", "span": "1.", "type": "markdown", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v36", "span": "2.", "type": "markdown", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v36", "span": "3.", "type": "markdown", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v36", "span": "4.", "type": "markdown", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v36", "span": "5.", "type": "markdown", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v36", "span": "6.", "type": "markdown", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v36", "span": "7.", "type": "markdown", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v36", "span": "8.", "type": "markdown", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v36", "span": "9.", "type": "markdown", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v36", "span": "10.", "type": "markdown", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v36", "span": "11.", "type": "markdown", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v36", "span": "12.", "type": "markdown", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v36", "span": "Ivás egy pohár vizet", "type": "grammar", "correction": "Igyál egy pohár vizet", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v36", "span": "Írd le a főnököd szavaira vonatkozóan", "type": "grammar", "correction": "Írd le a főnököd szavait", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v36", "span": "tiszteletes", "type": "word-choice", "correction": "tisztelettudó", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v36", "span": "elszabadítani a haragot", "type": "word-choice", "correction": "levezetni a haragot", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v36", "span": "nem definiálod a személyed a munkahelyi ellenőrzés", "type": "grammar", "correction": "nem a munkahelyi kritika határoz meg téged", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v36", "span": "tegyél csak azt", "type": "agreement", "correction": "tedd csak azt", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v36", "span": "Hívd meg magad", "type": "word-choice", "correction": "Emlékeztesd magad", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v37", "span": "Hogyan vagy", "type": "calque", "correction": "Hogy vagy", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v37", "span": "hobbid", "type": "case", "correction": "hobbit", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v38", "span": "lélegzetvételvel", "type": "nonword", "correction": "lélegzetvétellel", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v38", "span": "látj egy lépés után is", "type": "grammar", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v38", "span": "Befut a szíved", "type": "word-choice", "correction": "Hevesen ver a szíved", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v38", "span": "rád bízik", "type": "case", "correction": "bízik benned", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v38", "span": "tászt", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v39", "span": "[Utónév]", "type": "symbol", "correction": "", "by": "claude", "decision": "pending", "note": "helykitöltő"}
+{"model": "qwen3.5-4b", "id": "v39", "span": "[Név]", "type": "symbol", "correction": "", "by": "claude", "decision": "pending", "note": "helykitöltő"}
+{"model": "qwen3.5-4b", "id": "v41", "span": "az 80.", "type": "article", "correction": "a 80.", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v42", "span": "240-tal", "type": "number-suffix", "correction": "240-nel", "by": "claude", "decision": "pending", "note": "kétszáznegyven"}
+{"model": "qwen3.5-4b", "id": "v42", "span": "(240-tal)", "type": "symbol", "correction": "", "by": "claude", "decision": "pending", "note": "zárójel"}
+{"model": "qwen3.5-4b", "id": "v42", "span": "23 = 20 + 3, tehát 240 + 36 = 276", "type": "symbol", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v44", "span": "vágjátok a pizza többi háznak", "type": "grammar", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v46", "span": "jobbat", "type": "grammar", "correction": "jobb", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v47", "span": "Az mesterséges", "type": "article", "correction": "A mesterséges", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v48", "span": "étem", "type": "nonword", "correction": "ételem", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v16", "span": "szupernaturális", "type": "foreign", "correction": "természetfeletti", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-4b", "id": "v35", "span": "vizen", "type": "nonword", "correction": "vízen", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v01", "span": "Kezdje", "type": "address", "correction": "Kezdd", "by": "claude", "decision": "pending", "note": "magáz"}
+{"model": "qwen3.5-9b", "id": "v01", "span": "A rövidebb távok ellenére is", "type": "grammar", "correction": "A rövidebb távok is", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v02", "span": "Elvégzem a különbséget", "type": "word-choice", "correction": "Kiszámolom a különbséget", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v03", "span": "6 főhöz", "type": "case", "correction": "6 főre", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v06", "span": "*   Lakhatás", "type": "markdown", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v06", "span": "*   Élelmiszer", "type": "markdown", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v06", "span": "*   Biztosítás", "type": "markdown", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v06", "span": "*   Szórakozás", "type": "markdown", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v06", "span": "*   Mentési", "type": "markdown", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v06", "span": "itt egy egyszerű terv", "type": "calque", "correction": "íme egy egyszerű terv", "by": "claude", "decision": "pending", "note": "„here is”"}
+{"model": "qwen3.5-9b", "id": "v06", "span": "Mentési alap", "type": "word-choice", "correction": "Tartalék", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v08", "span": "lágy főtt", "type": "word-choice", "correction": "lágyra főtt", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v08", "span": "kemény főtt", "type": "word-choice", "correction": "keményre főtt", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v08", "span": "tojásnak csak 3-4 percet kell a forrásban lévő vízben hagynia", "type": "grammar", "correction": "tojást elég 3-4 percig a forrásban lévő vízben hagyni", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v09", "span": "toronyt", "type": "nonword", "correction": "tornyot", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v09", "span": "Nyomozd meg", "type": "word-choice", "correction": "Fedezd fel", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v09", "span": "underground", "type": "foreign", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v09", "span": "metró hálózatát", "type": "spelling", "correction": "metróhálózatát", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v09", "span": "Kutass rá", "type": "word-choice", "correction": "Nézd meg", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v10", "span": "Őtvenmásodikat", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v10", "span": "látnia kell", "type": "address", "correction": "látnod kell", "by": "claude", "decision": "pending", "note": "magáz"}
+{"model": "qwen3.5-9b", "id": "v11", "span": "Apple Music előfizetés", "type": "spelling", "correction": "Apple Music-előfizetés", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v12", "span": "újkorszát", "type": "nonword", "correction": "új korszakát", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v13", "span": "Python-t", "type": "spelling", "correction": "Pythont", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v14", "span": "amelyben elmebetegségről és hazugságról szól", "type": "grammar", "correction": "amely elmebetegségről és hazugságról szól", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v15", "span": "Válts a 900-as villamost", "type": "case", "correction": "Válts át a 900-as villamosra", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v16", "span": "horror sorozat", "type": "spelling", "correction": "horrorsorozat", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v16", "span": "írta, rendezte és készítette el", "type": "agreement", "correction": "írták, rendezték és készítették el", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v18", "span": "nehézvé", "type": "nonword", "correction": "nehézzé", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v18", "span": "hogy a felhő állandó ereje megtartsa őket", "type": "calque", "correction": "semhogy a felhő megtarthatná őket", "by": "claude", "decision": "pending", "note": "„too … to”"}
+{"model": "qwen3.5-9b", "id": "v19", "span": "energiának alakítják", "type": "case", "correction": "energiává alakítják", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v19", "span": "Ezt a fényt a levelek zöld anyagának, a klorofillnek használják", "type": "grammar", "correction": "Ehhez a levelek zöld anyagát, a klorofillt használják", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v21", "span": "jelzések", "type": "word-choice", "correction": "jelek", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v21", "span": "ijesztő", "type": "word-choice", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v22", "span": "egyezik", "type": "word-choice", "correction": "egy irányba húz", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v23", "span": "védekezésre lép", "type": "case", "correction": "védekezni kezd", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v24", "span": "a sóval és az élesztővel", "type": "grammar", "correction": "a sót és az élesztőt", "by": "claude", "decision": "pending", "note": "mellérendelés"}
+{"model": "qwen3.5-9b", "id": "v24", "span": "Dagasztjuk", "type": "grammar", "correction": "Dagasszuk", "by": "claude", "decision": "pending", "note": "felszólító mód kell"}
+{"model": "qwen3.5-9b", "id": "v24", "span": "szeletszámra", "type": "word-choice", "correction": "szeletekre", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v25", "span": "lezártan", "type": "word-choice", "correction": "zárva", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v25", "span": "Gyakorolj mély légzés előtt lefekvéshez", "type": "grammar", "correction": "Gyakorold a mély légzést lefekvés előtt", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v25", "span": "olvasol", "type": "grammar", "correction": "olvass", "by": "claude", "decision": "pending", "note": "felszólító mód kell"}
+{"model": "qwen3.5-9b", "id": "v25", "span": "Kezeld el", "type": "word-choice", "correction": "Kezeld", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v26", "span": "Vedd magaddal vastag", "type": "agreement", "correction": "Vigyél magaddal vastag", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v26", "span": "Csatolj", "type": "word-choice", "correction": "Tegyél be", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v26", "span": "parázslámpát", "type": "word-choice", "correction": "fejlámpát", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v27", "span": "Főzzön", "type": "address", "correction": "Főzz", "by": "claude", "decision": "pending", "note": "magáz"}
+{"model": "qwen3.5-9b", "id": "v27", "span": "Pirítsa", "type": "address", "correction": "Pirítsd", "by": "claude", "decision": "pending", "note": "magáz"}
+{"model": "qwen3.5-9b", "id": "v27", "span": "Adjon", "type": "address", "correction": "Adj", "by": "claude", "decision": "pending", "note": "magáz"}
+{"model": "qwen3.5-9b", "id": "v27", "span": "hagyja", "type": "address", "correction": "hagyd", "by": "claude", "decision": "pending", "note": "magáz"}
+{"model": "qwen3.5-9b", "id": "v27", "span": "Reszelje", "type": "address", "correction": "Reszeld", "by": "claude", "decision": "pending", "note": "magáz"}
+{"model": "qwen3.5-9b", "id": "v27", "span": "forral", "type": "word-choice", "correction": "fő", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v28", "span": "Kerülj", "type": "word-choice", "correction": "Keress", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v28", "span": "Használj nyelvet", "type": "article", "correction": "Használd a nyelvet", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v28", "span": "edzeted", "type": "nonword", "correction": "edzésed", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v28", "span": "hibáztól", "type": "nonword", "correction": "hibáktól", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v29", "span": "hallgass a motornak", "type": "case", "correction": "hallgasd a motort", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v29", "span": "szagtartalomra", "type": "word-choice", "correction": "a szagokra", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v30", "span": "Idegenként hívj fel", "type": "word-choice", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v30", "span": "Játssz benneteket", "type": "grammar", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v31", "span": "tölgyfa aljába", "type": "case", "correction": "tölgyfa tövében", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v31", "span": "baglyó", "type": "nonword", "correction": "bagoly", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v31", "span": "nem vannak", "type": "grammar", "correction": "nincsenek", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v31", "span": "monsterek", "type": "foreign", "correction": "szörnyek", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v32", "span": "felmelvé", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v33", "span": "reggeliben", "type": "case", "correction": "reggelinél", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v33", "span": "40 fokot emelt", "type": "grammar", "correction": "40 fokra emelkedett", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v35", "span": "szellőzés", "type": "word-choice", "correction": "szél", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v35", "span": "visszaállnak", "type": "word-choice", "correction": "visszahúzódnak", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v36", "span": "rendszerezzd", "type": "nonword", "correction": "rendszerezd", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v36", "span": "barátjal", "type": "nonword", "correction": "baráttal", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v36", "span": "családtagnak", "type": "case", "correction": "családtaggal", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v36", "span": "Ne vegyél mindent személyesnek", "type": "calque", "correction": "Ne vegyél mindent magadra", "by": "claude", "decision": "pending", "note": "„take it personally”"}
+{"model": "qwen3.5-9b", "id": "v37", "span": "Milyen a legfontosabb hobbid", "type": "grammar", "correction": "Mi a legfontosabb hobbid", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v37", "span": "vágyakozsz", "type": "nonword", "correction": "vágysz", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v37", "span": "hiszsz", "type": "nonword", "correction": "hiszel", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v38", "span": "Biztosan jól tudsz", "type": "grammar", "correction": "Biztosan jól felkészültél", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v38", "span": "élvezd az alkalommal", "type": "case", "correction": "élvezd az alkalmat", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v39", "span": "[Doktor neve]", "type": "symbol", "correction": "", "by": "claude", "decision": "pending", "note": "helykitöltő"}
+{"model": "qwen3.5-9b", "id": "v39", "span": "[A neve]", "type": "symbol", "correction": "", "by": "claude", "decision": "pending", "note": "helykitöltő"}
+{"model": "qwen3.5-9b", "id": "v40", "span": "[rendelszám]", "type": "symbol", "correction": "", "by": "claude", "decision": "pending", "note": "helykitöltő"}
+{"model": "qwen3.5-9b", "id": "v40", "span": "rendelszám", "type": "nonword", "correction": "rendelésszám", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v40", "span": "[Az Ön Neve]", "type": "symbol", "correction": "", "by": "claude", "decision": "pending", "note": "helykitöltő"}
+{"model": "qwen3.5-9b", "id": "v41", "span": "nagymamámban", "type": "case", "correction": "nagymamám", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v44", "span": "Nyiassátok", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v44", "span": "megoszthatok", "type": "agreement", "correction": "megoszthatunk", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v45", "span": "tehát hárommal háromszáz forint", "type": "grammar", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "qwen3.5-9b", "id": "v44", "span": "mindhároman", "type": "nonword", "correction": "mindhárman", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v01", "span": "A 5 km", "type": "article", "correction": "Az 5 km", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v03", "span": "Liszttel", "type": "word-choice", "correction": "Lisztből", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v03", "span": "Tojással", "type": "word-choice", "correction": "Tojásból", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v04", "span": "18 foknál hidegebb lehet, hogy túlzottan fázol", "type": "grammar", "correction": "18 foknál hidegebb szobában könnyen fázhatsz", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v04", "span": "vagy túl meleg,", "type": "grammar", "correction": "vagy túl meleged van,", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v05", "span": "Mikulás: December", "type": "spelling", "correction": "Mikulás: december", "by": "claude", "decision": "pending", "note": "a hónap neve kisbetűs"}
+{"model": "eurollm-9b", "id": "v05", "span": "Karácsony: December", "type": "spelling", "correction": "Karácsony: december", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v05", "span": "Szilveszter: December", "type": "spelling", "correction": "Szilveszter: december", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v06", "span": "hitel törlesztés", "type": "spelling", "correction": "hiteltörlesztés", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v06", "span": "sürgősségi alap", "type": "calque", "correction": "vésztartalék", "by": "claude", "decision": "pending", "note": "„emergency fund”"}
+{"model": "eurollm-9b", "id": "v08", "span": "soft-boiled", "type": "foreign", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v08", "span": "teszted", "type": "nonword", "correction": "teszed", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v08", "span": "Keményre főzve hosszabb időt hagysz", "type": "grammar", "correction": "Keményre főzéshez hosszabb ideig hagyd benne", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v09", "span": "specifikust", "type": "word-choice", "correction": "konkrétat", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v10", "span": "Itt vannak Christopher Nolan filmjei", "type": "calque", "correction": "Íme Christopher Nolan filmjei", "by": "claude", "decision": "pending", "note": "„here are”"}
+{"model": "eurollm-9b", "id": "v10", "span": "amelyek mindenképpen érdemes", "type": "case", "correction": "amelyeket mindenképpen érdemes", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v10", "span": "mélyen emberi és összetettek", "type": "agreement", "correction": "mélyen emberiek és összetettek", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v11", "span": "streaming szolgáltatás", "type": "spelling", "correction": "streamingszolgáltatás", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v11", "span": "harmadik fél eszközökkel", "type": "calque", "correction": "más gyártók eszközeivel", "by": "claude", "decision": "pending", "note": "„third-party”"}
+{"model": "eurollm-9b", "id": "v12", "span": "a *Apple*", "type": "article", "correction": "az Apple", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v13", "span": "vágyik", "type": "address", "correction": "vágysz", "by": "claude", "decision": "pending", "note": "magáz"}
+{"model": "eurollm-9b", "id": "v14", "span": "A Hamlet főhőse, a fiatal herceg, aki apja halála után találkozik a szellemmel,", "type": "grammar", "correction": "A Hamlet főhőse a fiatal herceg, aki…", "by": "claude", "decision": "pending", "note": "hiányzik az állítmány"}
+{"model": "eurollm-9b", "id": "v16", "span": "horror sorozat", "type": "spelling", "correction": "horrorsorozat", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v16", "span": "Hawkinsben", "type": "spelling", "correction": "Hawkinsban", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v17", "span": "kivezeti a szobahőmérsékletre", "type": "word-choice", "correction": "kivezeti a szobába", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v17", "span": "keresztyű", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v17", "span": "visszagőbörlődik", "type": "nonword", "correction": "visszapárolog", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v17", "span": "leadja a hőt a kamra levegőjéből", "type": "word-choice", "correction": "elvonja a hőt a kamra levegőjéből", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v17", "span": "ciklizál", "type": "word-choice", "correction": "kering", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v18", "span": "elég nagyok és nehézségük miatt nem", "type": "word-choice", "correction": "elég nagyok, és a súlyuk miatt nem", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v18", "span": "elég nagyok és nehézségük miatt lezuhannak", "type": "word-choice", "correction": "elég nagyok, és a súlyuk miatt lezuhannak", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v18", "span": "A felhők azonban nem esik le", "type": "agreement", "correction": "A felhők azonban nem esnek le", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v21", "span": "készülékén", "type": "article", "correction": "a készüléken", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v23", "span": "lázadhat ki", "type": "word-choice", "correction": "belázasodhatsz", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v24", "span": "Málázás**", "type": "word-choice", "correction": "Őrlés", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v24", "span": "A málázás", "type": "word-choice", "correction": "Az őrlés", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v24", "span": "búza magokat vetnek", "type": "spelling", "correction": "búzamagokat vetnek", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v24", "span": "betakarított búza magokat", "type": "spelling", "correction": "betakarított búzamagokat", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v24", "span": "korpa réteget", "type": "spelling", "correction": "korparéteget", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v24", "span": "pihentetésre kerül", "type": "calque", "correction": "pihen", "by": "claude", "decision": "pending", "note": "hivatali szerkezet"}
+{"model": "eurollm-9b", "id": "v24", "span": "lisztelként", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v25", "span": "próbálj ki ezeket", "type": "agreement", "correction": "próbáld ki ezeket", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v25", "span": "kerülj el a stresszes", "type": "agreement", "correction": "kerüld el a stresszes", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v25", "span": "hallgas", "type": "nonword", "correction": "hallgass", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v25", "span": "kerülje", "type": "address", "correction": "kerüld", "by": "claude", "decision": "pending", "note": "magáz"}
+{"model": "eurollm-9b", "id": "v26", "span": "Itt van egy lista", "type": "calque", "correction": "Íme egy lista", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v26", "span": "power bank", "type": "foreign", "correction": "külső akkumulátor", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v27", "span": "kezed", "type": "word-choice", "correction": "kevergeted", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v28", "span": "Szerencséd van, hogy én vagyok az!", "type": "grammar", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v29", "span": "Belsőleg", "type": "word-choice", "correction": "Belül", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v29", "span": "Külsőleg", "type": "word-choice", "correction": "Kívül", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v30", "span": "Positiv reinforcement", "type": "foreign", "correction": "pozitív megerősítés", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v31", "span": "nagyon fél a sötétben", "type": "grammar", "correction": "nagyon félt a sötétben", "by": "claude", "decision": "pending", "note": "igeidő-keveredés"}
+{"model": "eurollm-9b", "id": "v31", "span": "a nap feljött", "type": "word-choice", "correction": "a nap felkelt", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v32", "span": "szállingózik", "type": "word-choice", "correction": "süvít", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v33", "span": "Itt egy kis humor", "type": "calque", "correction": "Íme egy kis humor", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v33", "span": "Az okosház, kapcsold", "type": "grammar", "correction": "Okosház, kapcsold", "by": "claude", "decision": "pending", "note": "megszólításban nincs névelő"}
+{"model": "eurollm-9b", "id": "v33", "span": "Az okosház, csukd", "type": "grammar", "correction": "Okosház, csukd", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v33", "span": "Az okosház, állítsd", "type": "grammar", "correction": "Okosház, állítsd", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v33", "span": "Az okosház, világíts", "type": "grammar", "correction": "Okosház, világíts", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v33", "span": "Az okosház, nyiss", "type": "grammar", "correction": "Okosház, nyiss", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v33", "span": "Az okosház, melegíts", "type": "grammar", "correction": "Okosház, melegíts", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v34", "span": "Dehogy adtam nekem", "type": "grammar", "correction": "Dehogy adtam neked", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v34", "span": "dolgokat. — rámutatott", "type": "punctuation", "correction": "dolgokat — mutatott rá", "by": "claude", "decision": "pending", "note": "a párbeszéd írásjelei"}
+{"model": "eurollm-9b", "id": "v35", "span": "a hegyek mögül készen áll a felhők megjelenése", "type": "grammar", "correction": "a hegyek mögül előbukkannak a felhők", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v36", "span": "próbálj ne stresszelni", "type": "grammar", "correction": "próbálj meg nem stresszelni", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v37", "span": "amit mindig megtanulnál", "type": "word-choice", "correction": "amit mindig is meg akartál tanulni", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v38", "span": "megtesztem", "type": "nonword", "correction": "megteszek", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v39", "span": "Írni szeretnék, hogy időpontot kérek", "type": "grammar", "correction": "Azért írok, mert időpontot szeretnék kérni", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v40", "span": "ami miatt kellemetlenséget okozott", "type": "grammar", "correction": "ami kellemetlenséget okozott", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v40", "span": "szíveskedjenek figyelmeztetni", "type": "word-choice", "correction": "szíveskedjenek értesíteni", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v40", "span": "a szállítás problémák", "type": "grammar", "correction": "a szállítás során problémák", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v41", "span": "Sok szeretettel és boldogságot", "type": "grammar", "correction": "Sok szeretettel boldogságot", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v42", "span": "Szabad kérdésed van?", "type": "word-choice", "correction": "Van még kérdésed?", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v45", "span": "15 része", "type": "word-choice", "correction": "15 századrésze", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v48", "span": "a paprikás krumpli a személyes kedvenceim között", "type": "grammar", "correction": "a paprikás krumpli a legkedvesebb", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v01", "span": "😊", "type": "emoji", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v03", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v03", "span": "**250 gramm × 1,5 = 375 gramm**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v03", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v03", "span": "**3 tojás × 1,5 = 4,5 tojás**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v03", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v03", "span": "+", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v03", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v03", "span": "**375 gramm lisztre**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v03", "span": "**4 egész tojásra plusz 1 fél tojásra**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v04", "span": "**18-22 fok**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v04", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v04", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v04", "span": "**Tipp:**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v04", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v04", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v04", "span": "😊", "type": "emoji", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v06", "span": "###", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v06", "span": "**1. Fix költségek (30–35%)**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v06", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v06", "span": "/", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v06", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v06", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v06", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v06", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v06", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v06", "span": "/", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v06", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v06", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 3}
+{"model": "eurollm-9b", "id": "v06", "span": "%", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v06", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 3}
+{"model": "eurollm-9b", "id": "v06", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 3}
+{"model": "eurollm-9b", "id": "v06", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 4}
+{"model": "eurollm-9b", "id": "v06", "span": "**Összesen:**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v06", "span": "~", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v06", "span": "###", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v06", "span": "**2. Spórolás (20–25%)**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v06", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 5}
+{"model": "eurollm-9b", "id": "v06", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 5}
+{"model": "eurollm-9b", "id": "v06", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 5}
+{"model": "eurollm-9b", "id": "v06", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 6}
+{"model": "eurollm-9b", "id": "v06", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 6}
+{"model": "eurollm-9b", "id": "v06", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 6}
+{"model": "eurollm-9b", "id": "v06", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 7}
+{"model": "eurollm-9b", "id": "v06", "span": "**Összesen:**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v06", "span": "~", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v06", "span": "###", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v06", "span": "**3. Közvetlen kiadások (20–25%)**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v06", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 8}
+{"model": "eurollm-9b", "id": "v06", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 8}
+{"model": "eurollm-9b", "id": "v06", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 8}
+{"model": "eurollm-9b", "id": "v06", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 9}
+{"model": "eurollm-9b", "id": "v06", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 9}
+{"model": "eurollm-9b", "id": "v06", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 9}
+{"model": "eurollm-9b", "id": "v06", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 10}
+{"model": "eurollm-9b", "id": "v06", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 10}
+{"model": "eurollm-9b", "id": "v08", "span": "1.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v08", "span": "**Lágyra főzve**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v08", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v08", "span": "2.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v08", "span": "**Keményre főzve**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v08", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v08", "span": "3.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v08", "span": "**Buggyantva (soft-boiled)**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v08", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 5}
+{"model": "eurollm-9b", "id": "v09", "span": "1.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v09", "span": "**Tower of London**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v09", "span": "2.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v09", "span": "**Westminster Abbey**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v09", "span": "3.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v09", "span": "**Buckingham Palace**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v09", "span": "4.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v09", "span": "**Tower Bridge**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v09", "span": "5.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v09", "span": "**British Library**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v09", "span": "6.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v09", "span": "**Camden Market**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v09", "span": "7.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v09", "span": "**Primrose Hill**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v09", "span": "8.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v09", "span": "**Covent Garden**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v09", "span": "9.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v09", "span": "**Hampstead Heath**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v09", "span": "10.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v09", "span": "**Victoria and Albert Museum**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v10", "span": "1.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v10", "span": "**\"Mementó\" (2000)**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v10", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v10", "span": "2.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v10", "span": "**\"A tökéletes trükk\" (2006)**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v10", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v10", "span": "3.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v10", "span": "**\"A sötét lovag\" (2008)**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v10", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v10", "span": "🎥", "type": "emoji", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v11", "span": "1.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v11", "span": "**Felhasználói élmény**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v11", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v11", "span": "**Spotify**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v11", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v11", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v11", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v11", "span": "**Apple Music**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v11", "span": "2.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v11", "span": "**Hozzáférhetőség**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v11", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v11", "span": "**Spotify**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v11", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 3}
+{"model": "eurollm-9b", "id": "v11", "span": "**Apple Music**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v11", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v11", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v11", "span": "3.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v11", "span": "**Árak**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v11", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 4}
+{"model": "eurollm-9b", "id": "v11", "span": "**Spotify**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v11", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v11", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v11", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 3}
+{"model": "eurollm-9b", "id": "v11", "span": "/", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v11", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 3}
+{"model": "eurollm-9b", "id": "v11", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 4}
+{"model": "eurollm-9b", "id": "v11", "span": "/", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v11", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 4}
+{"model": "eurollm-9b", "id": "v11", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 5}
+{"model": "eurollm-9b", "id": "v11", "span": "**Apple Music**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v11", "span": "/", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v11", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 5}
+{"model": "eurollm-9b", "id": "v11", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 5}
+{"model": "eurollm-9b", "id": "v11", "span": "/", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 3}
+{"model": "eurollm-9b", "id": "v11", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 6}
+{"model": "eurollm-9b", "id": "v11", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 6}
+{"model": "eurollm-9b", "id": "v11", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 7}
+{"model": "eurollm-9b", "id": "v11", "span": "/", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 4}
+{"model": "eurollm-9b", "id": "v11", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 7}
+{"model": "eurollm-9b", "id": "v11", "span": "4.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v11", "span": "**Műsorszolgáltatás**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v11", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 6}
+{"model": "eurollm-9b", "id": "v11", "span": "**Spotify**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 3}
+{"model": "eurollm-9b", "id": "v11", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 8}
+{"model": "eurollm-9b", "id": "v11", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 8}
+{"model": "eurollm-9b", "id": "v11", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 7}
+{"model": "eurollm-9b", "id": "v11", "span": "**Apple Music**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 3}
+{"model": "eurollm-9b", "id": "v11", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 9}
+{"model": "eurollm-9b", "id": "v11", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 9}
+{"model": "eurollm-9b", "id": "v11", "span": "5.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v11", "span": "**Különleges funkciók**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v11", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 8}
+{"model": "eurollm-9b", "id": "v11", "span": "**Spotify**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 4}
+{"model": "eurollm-9b", "id": "v12", "span": "*Apple*", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v12", "span": "*Microsoft*", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v13", "span": "**Python**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v13", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v13", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v13", "span": "/", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v13", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v13", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v13", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v13", "span": "**JavaScript**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v13", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 3}
+{"model": "eurollm-9b", "id": "v13", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 4}
+{"model": "eurollm-9b", "id": "v13", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 6}
+{"model": "eurollm-9b", "id": "v13", "span": "###", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v13", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 7}
+{"model": "eurollm-9b", "id": "v13", "span": "**számítógépes gondolkodást**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v13", "span": "**Python**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v13", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 8}
+{"model": "eurollm-9b", "id": "v13", "span": "**weboldalakat**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v13", "span": "**játékokat**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v13", "span": "**JavaScript**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v13", "span": "😊", "type": "emoji", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v14", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v14", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v14", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v14", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v14", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v14", "span": "*„Lenni vagy nem lenni”*", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v14", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v14", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v14", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v14", "span": "*„A világ egy színház”*", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v14", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 3}
+{"model": "eurollm-9b", "id": "v14", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 3}
+{"model": "eurollm-9b", "id": "v14", "span": "😊", "type": "emoji", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v17", "span": "1.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v17", "span": "**Kompresszor**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v17", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v17", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v17", "span": "2.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v17", "span": "**Vezetékcső (kondenzátor)**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v17", "span": "3.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v17", "span": "**Expanzión keresztyű (szűkítő)**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v17", "span": "4.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v17", "span": "**Fali hőcserélő (elevenítő cső)**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v17", "span": "5.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v17", "span": "**Felvétel**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v17", "span": "**hőszivattyús elv**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v17", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 4}
+{"model": "eurollm-9b", "id": "v17", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 4}
+{"model": "eurollm-9b", "id": "v17", "span": "😊", "type": "emoji", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v19", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v19", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v19", "span": "+", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v19", "span": "+", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v19", "span": "=", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v19", "span": "+", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v20", "span": "*", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v20", "span": "*", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v20", "span": "*", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v21", "span": "1.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v21", "span": "**GPS-műholdak**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v21", "span": "2.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v21", "span": "**Helyfüggő szolgáltatások**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v21", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v21", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v21", "span": "3.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v21", "span": "**Pontosítás**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v21", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v21", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v21", "span": "**Google Maps**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v21", "span": "**Apple Maps**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v21", "span": "🌍", "type": "emoji", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v21", "span": "📱", "type": "emoji", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v23", "span": "1.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v23", "span": "**Betolakodók**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v23", "span": "2.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v23", "span": "**Immunválasz**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v23", "span": "3.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v23", "span": "**Tünetek**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v23", "span": "4.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v23", "span": "**Helyreállás**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v24", "span": "1.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v24", "span": "**Búza termesztése**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v24", "span": "2.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v24", "span": "**Málázás**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v24", "span": "3.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v24", "span": "**Tészta készítése**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v24", "span": "4.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v24", "span": "**Sütés**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v24", "span": "5.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v24", "span": "**Hűtés és tárolás**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v25", "span": "1.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v25", "span": "**Rendszeres alvási idő:**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v25", "span": "2.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v25", "span": "**Estére lazítás:**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v25", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v25", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v25", "span": "3.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v25", "span": "**Háztartás:**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v25", "span": "4.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v25", "span": "**Éjszakai ébredés:**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v25", "span": "5.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v25", "span": "**Napközbeni aktivitás:**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v25", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v25", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v25", "span": "6.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v25", "span": "**Étkezés:**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v25", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v25", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v25", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 3}
+{"model": "eurollm-9b", "id": "v25", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 3}
+{"model": "eurollm-9b", "id": "v25", "span": "😊", "type": "emoji", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v26", "span": "**Felszerelés:**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v26", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v26", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v26", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v26", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v26", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v26", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v26", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v26", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 3}
+{"model": "eurollm-9b", "id": "v26", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 4}
+{"model": "eurollm-9b", "id": "v26", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v26", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v26", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 5}
+{"model": "eurollm-9b", "id": "v26", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 6}
+{"model": "eurollm-9b", "id": "v26", "span": "+", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v26", "span": "**Bevásárlás:**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v26", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 7}
+{"model": "eurollm-9b", "id": "v26", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 3}
+{"model": "eurollm-9b", "id": "v26", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 3}
+{"model": "eurollm-9b", "id": "v26", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 8}
+{"model": "eurollm-9b", "id": "v26", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 4}
+{"model": "eurollm-9b", "id": "v26", "span": "+", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v26", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 4}
+{"model": "eurollm-9b", "id": "v26", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 9}
+{"model": "eurollm-9b", "id": "v26", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 5}
+{"model": "eurollm-9b", "id": "v26", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 5}
+{"model": "eurollm-9b", "id": "v26", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 10}
+{"model": "eurollm-9b", "id": "v26", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 6}
+{"model": "eurollm-9b", "id": "v26", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 6}
+{"model": "eurollm-9b", "id": "v26", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 11}
+{"model": "eurollm-9b", "id": "v26", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 7}
+{"model": "eurollm-9b", "id": "v26", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 7}
+{"model": "eurollm-9b", "id": "v26", "span": "**További:**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v26", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 12}
+{"model": "eurollm-9b", "id": "v26", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 8}
+{"model": "eurollm-9b", "id": "v26", "span": "+", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v26", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 8}
+{"model": "eurollm-9b", "id": "v26", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 13}
+{"model": "eurollm-9b", "id": "v26", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 9}
+{"model": "eurollm-9b", "id": "v26", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 9}
+{"model": "eurollm-9b", "id": "v26", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 14}
+{"model": "eurollm-9b", "id": "v26", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 10}
+{"model": "eurollm-9b", "id": "v26", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 10}
+{"model": "eurollm-9b", "id": "v26", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 15}
+{"model": "eurollm-9b", "id": "v26", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 11}
+{"model": "eurollm-9b", "id": "v26", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 11}
+{"model": "eurollm-9b", "id": "v26", "span": "😊", "type": "emoji", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v27", "span": "**Hozzávalók:**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v27", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v27", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v27", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v27", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v27", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v27", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 4}
+{"model": "eurollm-9b", "id": "v27", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v27", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v27", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 6}
+{"model": "eurollm-9b", "id": "v27", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v27", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v27", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 8}
+{"model": "eurollm-9b", "id": "v27", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 9}
+{"model": "eurollm-9b", "id": "v27", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 3}
+{"model": "eurollm-9b", "id": "v27", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 3}
+{"model": "eurollm-9b", "id": "v27", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 10}
+{"model": "eurollm-9b", "id": "v27", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 11}
+{"model": "eurollm-9b", "id": "v27", "span": "**Elkészítés:**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v27", "span": "1.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v27", "span": "**A hús és a zöldségek előkészítése:**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v27", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 12}
+{"model": "eurollm-9b", "id": "v27", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 4}
+{"model": "eurollm-9b", "id": "v27", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 4}
+{"model": "eurollm-9b", "id": "v27", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 13}
+{"model": "eurollm-9b", "id": "v27", "span": "2.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v27", "span": "**Főzés:**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v27", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 14}
+{"model": "eurollm-9b", "id": "v27", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 15}
+{"model": "eurollm-9b", "id": "v27", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 16}
+{"model": "eurollm-9b", "id": "v27", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 5}
+{"model": "eurollm-9b", "id": "v27", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 5}
+{"model": "eurollm-9b", "id": "v27", "span": "3.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v27", "span": "*", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 16}
+{"model": "eurollm-9b", "id": "v27", "span": "*", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 17}
+{"model": "eurollm-9b", "id": "v28", "span": "1.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v28", "span": "**Naponta gyakorolj**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v28", "span": "2.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v28", "span": "**Folyamatosan használd a nyelvet**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v28", "span": "3.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v28", "span": "**Hallgass és ismételd**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v28", "span": "4.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v28", "span": "**Tanulj kontextusban**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v28", "span": "5.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v28", "span": "**Használj alkalmazásokat**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v28", "span": "6.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v28", "span": "**Találj társat**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v28", "span": "7.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v28", "span": "**Merj hibázni**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v28", "span": "8.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v28", "span": "**Kösd a nyelvet valós helyzetekhez**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v28", "span": "9.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v28", "span": "**Legyél kitartó**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v28", "span": "😊", "type": "emoji", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v29", "span": "1.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v29", "span": "**Történet és karbantartás**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v29", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v29", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v29", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v29", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v29", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v29", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v29", "span": "2.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v29", "span": "**Jármű-nyilvántartás**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v29", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 4}
+{"model": "eurollm-9b", "id": "v29", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v29", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v29", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 6}
+{"model": "eurollm-9b", "id": "v29", "span": "**vezetői engedélyt**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v29", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 3}
+{"model": "eurollm-9b", "id": "v29", "span": "**játékos kártyát**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v29", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 3}
+{"model": "eurollm-9b", "id": "v29", "span": "3.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v29", "span": "**Állapot ellenőrzése**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v29", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 8}
+{"model": "eurollm-9b", "id": "v29", "span": "**Belsőleg**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v29", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 4}
+{"model": "eurollm-9b", "id": "v29", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 4}
+{"model": "eurollm-9b", "id": "v29", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 5}
+{"model": "eurollm-9b", "id": "v29", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 5}
+{"model": "eurollm-9b", "id": "v29", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 9}
+{"model": "eurollm-9b", "id": "v29", "span": "**Külsőleg**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v29", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 10}
+{"model": "eurollm-9b", "id": "v29", "span": "**Kerékcsapágyak**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v29", "span": "4.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v29", "span": "**Motor és futómű**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v29", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 11}
+{"model": "eurollm-9b", "id": "v29", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 6}
+{"model": "eurollm-9b", "id": "v29", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 6}
+{"model": "eurollm-9b", "id": "v29", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 12}
+{"model": "eurollm-9b", "id": "v29", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 7}
+{"model": "eurollm-9b", "id": "v29", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 7}
+{"model": "eurollm-9b", "id": "v29", "span": "5.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v29", "span": "**Elektronika**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v29", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 13}
+{"model": "eurollm-9b", "id": "v30", "span": "1.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v30", "span": "**Időnként megszoktatni a hangot**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v30", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v30", "span": "2.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v30", "span": "**Fokozatos szoktatás**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v30", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v30", "span": "3.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v30", "span": "**Elterelés és figyelemelterelés**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v30", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v30", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v30", "span": "*\"Csend!\"*", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v30", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v30", "span": "4.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v30", "span": "**Positiv reinforcement (jutalmazás)**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v30", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 3}
+{"model": "eurollm-9b", "id": "v30", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v30", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v30", "span": "5.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v30", "span": "**Türelem és következetesség**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v30", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 4}
+{"model": "eurollm-9b", "id": "v30", "span": "6.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v30", "span": "**Ha szükséges, szakértő segítség**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v33", "span": "**– Az okosház, kapcsold le a lámpát!**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v33", "span": "**– Az okosház, csukd be az ablakot!**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v33", "span": "**– Az okosház, állítsd a klímát 25 fokra!**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v33", "span": "1.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v33", "span": "→", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v33", "span": "→", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v33", "span": "**– Az okosház, világíts!**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v33", "span": "2.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v33", "span": "→", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v33", "span": "→", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 3}
+{"model": "eurollm-9b", "id": "v33", "span": "**– Az okosház, nyiss ablakot!**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v33", "span": "3.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v33", "span": "→", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 4}
+{"model": "eurollm-9b", "id": "v33", "span": "→", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 5}
+{"model": "eurollm-9b", "id": "v33", "span": "**– Az okosház, melegíts!**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v33", "span": "**– Miért nem hallgat rád?!**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v33", "span": "**– Sajnálom… újra kellene tanulnom a magyarázatot.**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v33", "span": "😄", "type": "emoji", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v33", "span": "🏠", "type": "emoji", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v34", "span": "**A vonat találkozása**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v34", "span": "*te*", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v34", "span": "*mindig*", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v37", "span": "1.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v37", "span": "**Milyen hobbi vagy érdeklődési terület köt le a legjobban?**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v37", "span": "2.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v37", "span": "**Van-e valami, amit mindig megtanulnál, de még nem sikerült?**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v37", "span": "3.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v37", "span": "**Milyen stílusban szeretsz leginkább kommunikálni – lazán, formálisan vagy kreatívan?**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v38", "span": "🌟", "type": "emoji", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v39", "span": "[", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v39", "span": "]", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v39", "span": "[", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v39", "span": "]", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v39", "span": "[", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v39", "span": "]", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v40", "span": "[", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v40", "span": "]", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v41", "span": "**Én**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v42", "span": "**276**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v42", "span": "1.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v42", "span": "**23 × 12 = 276**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v42", "span": "(", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v42", "span": "+", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v42", "span": "=", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v42", "span": ")", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v42", "span": "2.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v42", "span": "**20 × 12 = 240**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v42", "span": "**3 × 12 = 36**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v42", "span": "**240 + 36 = 276**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v42", "span": "😊", "type": "emoji", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v45", "span": "1.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v45", "span": "**15% kiszámítása a 300 Ft-ból**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v45", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v45", "span": "%", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v45", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v45", "span": "%", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v45", "span": "=", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v45", "span": "×", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v45", "span": "=", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 1}
+{"model": "eurollm-9b", "id": "v45", "span": "**45 Ft**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v45", "span": "2.", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v45", "span": "**Összeg hozzáadása**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v45", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 3}
+{"model": "eurollm-9b", "id": "v45", "span": "-", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 5}
+{"model": "eurollm-9b", "id": "v45", "span": "+", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v45", "span": "=", "type": "symbol", "correction": "", "by": "claude, from checker", "decision": "pending", "occurrence": 2}
+{"model": "eurollm-9b", "id": "v45", "span": "**345 Ft**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v45", "span": "**Válasz**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v45", "span": "**345 forint**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v48", "span": "**paprikás krumpli**", "type": "markdown", "correction": "", "by": "claude, from checker", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v14", "span": "feldolgozásra került", "type": "calque", "correction": "feldolgozták", "by": "claude", "decision": "pending", "note": "hivatali szerkezet"}
+{"model": "eurollm-9b", "id": "v23", "span": "rhinovírusok", "type": "spelling", "correction": "rinovírusok", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v24", "span": "megkelett", "type": "nonword", "correction": "megkelt", "by": "claude", "decision": "pending"}
+{"model": "eurollm-9b", "id": "v25", "span": "apnoe", "type": "spelling", "correction": "apnoé", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v02", "span": "Negyven éves lesz", "type": "address", "correction": "Negyven éves leszel", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v02", "span": "kétezertrzencekbenről", "type": "nonword", "correction": "kétezer-harmincból", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v02", "span": "eznyolcszázkilencvenet", "type": "nonword", "correction": "ezerkilencszázkilencvenet", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v04", "span": "huszonegyes fok", "type": "word-choice", "correction": "huszonegy fok", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v04", "span": "ellátkozni", "type": "nonword", "correction": "elaludni", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v04", "span": "melegebbben", "type": "nonword", "correction": "melegebben", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v04", "span": "könnyebb lefagyni", "type": "word-choice", "correction": "könnyebb felébredni", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v06", "span": "Költsd 200 ezer forintot", "type": "agreement", "correction": "Költs 200 ezer forintot", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v06", "span": "hobbiakra", "type": "nonword", "correction": "hobbikra", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v08", "span": "lágytojás", "type": "spelling", "correction": "lágy tojás", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v08", "span": "főzik a forrásban", "type": "grammar", "correction": "főzik forrásban lévő vízben", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v09", "span": "Tower of Londonját", "type": "case", "correction": "Tower of Londont", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v09", "span": "szemléletvágó", "type": "nonword", "correction": "óriáskerék", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v09", "span": "buildinghez", "type": "foreign", "correction": "épületéhez", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v10", "span": "űrtidőben", "type": "nonword", "correction": "téridőben", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v11", "span": "a ajánló", "type": "article", "correction": "az ajánló", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v12", "span": "közhelyessé", "type": "word-choice", "correction": "általánossá", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v13", "span": "intelligenciával érdeklődsz", "type": "case", "correction": "intelligencia érdekel", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v14", "span": "világliteratúra", "type": "nonword", "correction": "világirodalom", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v14", "span": "তোরjá", "type": "nonword", "correction": "", "by": "claude", "decision": "pending", "note": "bengáli írás"}
+{"model": "gemma-4-31b-8bit", "id": "v14", "span": "monodróma", "type": "nonword", "correction": "monológ", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v14", "span": "csaladás", "type": "nonword", "correction": "csalás", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v16", "span": "horror sorozat", "type": "spelling", "correction": "horrorsorozat", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v16", "span": "parallel világ", "type": "foreign", "correction": "párhuzamos világ", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v17", "span": "nem tulajdonképp hűti", "type": "grammar", "correction": "tulajdonképpen nem hűti", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v17", "span": "ledől", "type": "word-choice", "correction": "lehűl", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v17", "span": "coils-okon", "type": "foreign", "correction": "csöveken", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v18", "span": "gravitáció miatt", "type": "article", "correction": "a gravitáció miatt", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v19", "span": "átalakítani a víznél és a gáznál", "type": "case", "correction": "átalakítani a vizet és a gázt", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v20", "span": "kevesebbet vegyél", "type": "grammar", "correction": "kevesebbet veszel", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v20", "span": "megnak", "type": "nonword", "correction": "mennek", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v20", "span": "pénzrevető", "type": "nonword", "correction": "vásárló", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v21", "span": "mobilhálókkal", "type": "nonword", "correction": "mobilhálózatokkal", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v21", "span": "Wi-Fi jelekkel", "type": "spelling", "correction": "Wi-Fi-jelekkel", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v22", "span": "a Föld forgat", "type": "grammar", "correction": "a Föld forog", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v23", "span": "kifagyasztani", "type": "word-choice", "correction": "elpusztítani", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v23", "span": "szívás", "type": "word-choice", "correction": "tüsszögés", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v24", "span": "vízszel", "type": "nonword", "correction": "vízzel", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v24", "span": "kelkeljen", "type": "nonword", "correction": "megkeljen", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v24", "span": "megnövekedjen", "type": "word-choice", "correction": "megnőjön", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v24", "span": "kihagyják hűlni", "type": "word-choice", "correction": "hagyják kihűlni", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v25", "span": "koffint", "type": "nonword", "correction": "koffeint", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v25", "span": "Esten", "type": "nonword", "correction": "Este", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v25", "span": "ést", "type": "nonword", "correction": "és", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v25", "span": "a órát", "type": "article", "correction": "az órát", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v25", "span": "alsz", "type": "nonword", "correction": "alszol", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v26", "span": "Vegyél magaddal", "type": "word-choice", "correction": "Vigyél magaddal", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v26", "span": "térmes", "type": "nonword", "correction": "termo", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v26", "span": "vízrepellens", "type": "foreign", "correction": "vízlepergető", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v26", "span": "szárítót", "type": "word-choice", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v26", "span": "Vigyél magadra", "type": "case", "correction": "Vigyél magaddal", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v26", "span": "kiszáradt gyufa", "type": "word-choice", "correction": "száraz gyufa", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v27", "span": "díjlj", "type": "nonword", "correction": "dinszteld", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v27", "span": "kocsonyát", "type": "word-choice", "correction": "köményt", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v27", "span": "vízt", "type": "nonword", "correction": "vizet", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v27", "span": "Főzd kész", "type": "grammar", "correction": "Főzd készre", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v27", "span": "csipetcsöpttel", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v28", "span": "applikációkat", "type": "word-choice", "correction": "alkalmazásokat", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v29", "span": "lehetnek csapda", "type": "agreement", "correction": "csapda lehet", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v30", "span": "figyelmet adsz neki", "type": "calque", "correction": "figyelsz rá", "by": "claude", "decision": "pending", "note": "„give attention”"}
+{"model": "gemma-4-31b-8bit", "id": "v30", "span": "figyelmed kívül hagyod", "type": "grammar", "correction": "figyelmen kívül hagyod", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v30", "span": "távoztok", "type": "agreement", "correction": "távozol", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v30", "span": "Taníts neki egy konkrét helyet", "type": "grammar", "correction": "Tanítsd meg neki, hol a helye", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v30", "span": "konzisztens", "type": "word-choice", "correction": "következetes", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v31", "span": "sötétektől", "type": "grammar", "correction": "sötéttől", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v31", "span": "lemegyett", "type": "nonword", "correction": "lement", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v31", "span": "szalángyával", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v31", "span": "tűzrövarok", "type": "nonword", "correction": "szentjánosbogarak", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v32", "span": "hópirosra", "type": "nonword", "correction": "fehérre", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v32", "span": "hócsöppek", "type": "nonword", "correction": "hópelyhek", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v33", "span": "dalszót", "type": "nonword", "correction": "dalt", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v33", "span": "kukoruza", "type": "nonword", "correction": "kukorica", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v34", "span": "ismeros", "type": "nonword", "correction": "ismerős", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v34", "span": "Meglepődötten", "type": "nonword", "correction": "Meglepetten", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v34", "span": "elkezdték beszélgetni", "type": "agreement", "correction": "elkezdtek beszélgetni", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v34", "span": "partingak", "type": "nonword", "correction": "találkoztak", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v34", "span": "nem szakítják többé a kapcsolatot", "type": "word-choice", "correction": "nem szakítják meg többé a kapcsolatot", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v35", "span": "nyugodtággá", "type": "nonword", "correction": "nyugodttá", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v35", "span": "nyomó csend", "type": "word-choice", "correction": "nyomasztó csend", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v35", "span": "elcsendeszednek", "type": "nonword", "correction": "elcsendesednek", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v36", "span": "ne vedd személyesnek", "type": "calque", "correction": "ne vedd magadra", "by": "claude", "decision": "pending", "note": "„take it personally”"}
+{"model": "gemma-4-31b-8bit", "id": "v36", "span": "tudsz majd átgondolni", "type": "agreement", "correction": "tudod majd átgondolni", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v38", "span": "vészek", "type": "nonword", "correction": "vészelni", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v38", "span": "Sikerülteni", "type": "nonword", "correction": "Sikerülni", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v39", "span": "mikor lenne szabadon", "type": "grammar", "correction": "mikor érne rá", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v41", "span": "Köszönöm minden törődést", "type": "agreement", "correction": "Köszönök minden törődést", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v42", "span": "tíze", "type": "nonword", "correction": "tízszer", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v42", "span": "kétszázt", "type": "nonword", "correction": "kétszázharminc", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v42", "span": "thirty", "type": "foreign", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v44", "span": "egyenlegesen", "type": "nonword", "correction": "egyenlően", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v45", "span": "a egy százalékot", "type": "article", "correction": "az egy százalékot", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v45", "span": "tizenöttegyel", "type": "nonword", "correction": "tizenöttel", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v46", "span": "csarnya", "type": "nonword", "correction": "varázsa", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-31b-8bit", "id": "v46", "span": "moodszerkezetekre", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v01", "span": "a 5", "type": "article", "correction": "az 5", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v01", "span": "kezdési pont", "type": "word-choice", "correction": "kiindulópont", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v02", "span": "minus", "type": "foreign", "correction": "mínusz", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v02", "span": "equals", "type": "foreign", "correction": "egyenlő", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v03", "span": "A 6 főre", "type": "article", "correction": "6 főre", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v04", "span": "mélyebb és gyorsabb alvásba segíti", "type": "grammar", "correction": "segít mélyebben és gyorsabban elaludni", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v04", "span": "hűlesedni", "type": "nonword", "correction": "lehűlni", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v04", "span": "hűsőbb", "type": "nonword", "correction": "hűvösebb", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v06", "span": "lakásbérre", "type": "word-choice", "correction": "lakbérre", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v06", "span": "félretesseg", "type": "nonword", "correction": "tedd félre", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v06", "span": "hajtózkodásra", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v07", "span": "a 1848-as", "type": "article", "correction": "az 1848-as", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v07", "span": "a szabadság és az alkotmányosságért", "type": "grammar", "correction": "a szabadságért és az alkotmányosságért", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v08", "span": "khoảng", "type": "foreign", "correction": "körülbelül", "by": "claude", "decision": "pending", "note": "vietnámi"}
+{"model": "gemma-4-12b", "id": "v08", "span": "đến", "type": "foreign", "correction": "", "by": "claude", "decision": "pending", "note": "vietnámi"}
+{"model": "gemma-4-12b", "id": "v08", "span": "egy és fél percet", "type": "word-choice", "correction": "másfél percet", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v09", "span": "a Tower of London, ahol", "type": "case", "correction": "a Tower of Londont, ahol", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v09", "span": "Westminsteri Tért", "type": "word-choice", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v09", "span": "azi", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v09", "span": "csukj ki", "type": "word-choice", "correction": "nézd meg", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v09", "span": "történetet", "type": "word-choice", "correction": "történelmet", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v09", "span": "Apsákba", "type": "nonword", "correction": "apátságba", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v09", "span": "Ha inkább a természet kedvelőd", "type": "grammar", "correction": "Ha inkább a természetet kedveled", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v09", "span": "keress fel a Hyde Parkot", "type": "agreement", "correction": "keresd fel a Hyde Parkot", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v09", "span": "Changing of the Guard", "type": "foreign", "correction": "őrségváltás", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v10", "span": "Végezz le", "type": "word-choice", "correction": "Zárd", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v10", "span": "Intersztelláriszal", "type": "nonword", "correction": "Csillagok között", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v11", "span": "A Spotify híres algoritmusairól", "type": "grammar", "correction": "A Spotify az algoritmusairól híres", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v11", "span": "hangminőségt", "type": "nonword", "correction": "hangminőséget", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v11", "span": "egyeztetett könyvtárakra", "type": "word-choice", "correction": "szinkronizált könyvtárakra", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v12", "span": "designjét", "type": "foreign", "correction": "formatervezését", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v12", "span": "váltott világszerű", "type": "grammar", "correction": "vált világhírűvé", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v14", "span": "az ember törtéke", "type": "nonword", "correction": "az emberiség történetében", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v14", "span": "viládlitératurekben", "type": "nonword", "correction": "világirodalomban", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v14", "span": "alapvető alapkövek", "type": "word-choice", "correction": "alapművek", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v14", "span": "denciától", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v14", "span": "aki meg kell vágni apját megölt öccsét", "type": "grammar", "correction": "akinek meg kell bosszulnia az apja halálát", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v14", "span": "megőrökítti", "type": "nonword", "correction": "megörökíti", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v14", "span": "a szinteket", "type": "word-choice", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v14", "span": "A mű megalkotott karakterek", "type": "grammar", "correction": "A mű szereplői", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v15", "span": "közösen közlekedő", "type": "word-choice", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v15", "span": "utazzód", "type": "nonword", "correction": "utazz", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v15", "span": "használhatsz taxi", "type": "case", "correction": "használhatsz taxit", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v16", "span": "horror sorozat", "type": "spelling", "correction": "horrorsorozat", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v16", "span": "az 80-as", "type": "article", "correction": "a 80-as", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v16", "span": "megfedeznek", "type": "nonword", "correction": "felfedeznek", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v16", "span": "sok különféle szörnyet és különös erejű gyerek szerepel", "type": "grammar", "correction": "sok különféle szörny és különös erejű gyerek szerepel", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v17", "span": "hősszeadásgal", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v17", "span": "hőelításgal", "type": "nonword", "correction": "hőelvonással", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v17", "span": "hűtőkörtes", "type": "nonword", "correction": "hűtőközeg", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v17", "span": "hűtőkörtes", "type": "nonword", "correction": "hűtőközeg", "by": "claude", "decision": "pending", "occurrence": 1}
+{"model": "gemma-4-12b", "id": "v17", "span": "folyamatban változik", "type": "word-choice", "correction": "folyamatosan változik", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v17", "span": "részekén", "type": "nonword", "correction": "részein", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v17", "span": "mehságot", "type": "nonword", "correction": "meleget", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v17", "span": "hőtetékkel", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v17", "span": "megőrinti", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v18", "span": "vízmegyületek", "type": "nonword", "correction": "vízcseppek", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v18", "span": "nagyodnak", "type": "nonword", "correction": "nagyobbodnak", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v18", "span": "nehezekek", "type": "nonword", "correction": "nehezek", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v18", "span": "megvinná", "type": "nonword", "correction": "lehúzza", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v19", "span": "a víz és", "type": "case", "correction": "a vizet és", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v19", "span": "a növénynek szén-dioxidot és vizet kell", "type": "grammar", "correction": "a növénynek szén-dioxidra és vízre van szüksége", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v19", "span": "mellékterméntként", "type": "nonword", "correction": "melléktermékként", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v19", "span": "amit mi létezhetünk", "type": "grammar", "correction": "amire nekünk szükségünk van", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v19", "span": "szóillant", "type": "nonword", "correction": "szólva", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v20", "span": "felfordítja", "type": "word-choice", "correction": "felhajtja", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v20", "span": "pénzmenetiség", "type": "nonword", "correction": "pénzmennyiség", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v20", "span": "vàoa", "type": "nonword", "correction": "a", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v21", "span": "recepet", "type": "nonword", "correction": "jeleket", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v21", "span": "megálljon a helyszíned", "type": "word-choice", "correction": "meghatározza a helyzetedet", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v22", "span": "Ezek két test húzása", "type": "grammar", "correction": "E két test vonzása", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v22", "span": "közelebbi van", "type": "grammar", "correction": "közelebb van", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v22", "span": "a víz felé húzódik felé", "type": "grammar", "correction": "a vizet maga felé húzza", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v22", "span": "okozza meg", "type": "word-choice", "correction": "okozza", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v23", "span": "összehúlnak", "type": "nonword", "correction": "összehúzódnak", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v23", "span": "barnak", "type": "nonword", "correction": "sápadtnak", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v23", "span": "érési", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v23", "span": "körkörűséget", "type": "nonword", "correction": "keringést", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v23", "span": "öntőzési", "type": "nonword", "correction": "takarékos", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v24", "span": "őszetakarítják", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v24", "span": "őszétől", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v24", "span": "őszemben", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v24", "span": "őszemű", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v24", "span": "megverik és megmasszírozzák", "type": "word-choice", "correction": "meggyúrják", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v24", "span": "glutenláncok", "type": "spelling", "correction": "gluténláncok", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v24", "span": "A tésztát egy kis ideig pihentetnek", "type": "agreement", "correction": "A tésztát egy kis ideig pihentetik", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v24", "span": "kisülötte", "type": "nonword", "correction": "kisült", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v25", "span": "egyenletes alvási rutint", "type": "word-choice", "correction": "rendszeres alvási rutint", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v25", "span": "napközdöni", "type": "nonword", "correction": "napközbeni", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v25", "span": "Egy fél sötét", "type": "word-choice", "correction": "Egy sötét", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v25", "span": "ne nézz telefonodba", "type": "article", "correction": "ne nézz a telefonodba", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v25", "span": "légyszereket", "type": "nonword", "correction": "légzőgyakorlatokat", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v25", "span": "visszasomogni", "type": "nonword", "correction": "visszaaludni", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v25", "span": "nyugalmas", "type": "word-choice", "correction": "nyugodt", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v26", "span": "Vigyél magadra", "type": "case", "correction": "Vigyél magaddal", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v26", "span": "kabottót", "type": "nonword", "correction": "kabátot", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v26", "span": "túrabakpakset", "type": "nonword", "correction": "túrahátizsákot", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v26", "span": "saput", "type": "nonword", "correction": "sapkát", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v26", "span": "fejütő", "type": "nonword", "correction": "fej-", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v26", "span": "Utózoraként", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v26", "span": "powerbank", "type": "foreign", "correction": "külső akkumulátor", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v27", "span": "marhadörzsát", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v27", "span": "csípőhúsat", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v27", "span": "párolítsd", "type": "nonword", "correction": "párold", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v27", "span": "Fűzz el", "type": "word-choice", "correction": "Tegyél bele", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v27", "span": "szempeti", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v27", "span": "süllyedni", "type": "word-choice", "correction": "rotyogni", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v27", "span": "Végezzen", "type": "address", "correction": "Végül szórj meg", "by": "claude", "decision": "pending", "note": "magáz"}
+{"model": "gemma-4-12b", "id": "v27", "span": "kakukkával", "type": "nonword", "correction": "kakukkfűvel", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v28", "span": "gyakoribb podcasteket", "type": "word-choice", "correction": "gyakran podcasteket", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v28", "span": "az adott nyelvből", "type": "case", "correction": "az adott nyelven", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v28", "span": "öt száz", "type": "spelling", "correction": "ötszáz", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v28", "span": "érdeklenínek", "type": "nonword", "correction": "érdekelnek", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v28", "span": "téten", "type": "nonword", "correction": "téged", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v28", "span": "használjuk őket", "type": "agreement", "correction": "használd őket", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v28", "span": "eltévedni", "type": "word-choice", "correction": "hibázni", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v28", "span": "hibáztatástól", "type": "word-choice", "correction": "a hibáktól", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v29", "span": "korró", "type": "nonword", "correction": "rozsda", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v29", "span": "szervelkertet", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v29", "span": "szervjegyeket", "type": "nonword", "correction": "szervizszámlákat", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v29", "span": "a szélek működésére", "type": "word-choice", "correction": "az ablaktörlők működésére", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v29", "span": "frenzeket", "type": "nonword", "correction": "fékeket", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v29", "span": "az irányítót", "type": "word-choice", "correction": "a kormányt", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v29", "span": "szaluzás", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v29", "span": "próbaútot", "type": "nonword", "correction": "próbautat", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v29", "span": "szélsebességmérőt", "type": "word-choice", "correction": "sebességmérőt", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v29", "span": "Mindvégre", "type": "nonword", "correction": "Végül", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v29", "span": "állapójelentést", "type": "nonword", "correction": "állapotfelmérést", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v30", "span": "hallatod", "type": "word-choice", "correction": "hallja", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v30", "span": "csengőztetést", "type": "nonword", "correction": "csengetést", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v30", "span": "csengőztetést", "type": "nonword", "correction": "csengetést", "by": "claude", "decision": "pending", "occurrence": 1}
+{"model": "gemma-4-12b", "id": "v30", "span": "erősítöd a figyelmét", "type": "word-choice", "correction": "megerősíted a viselkedését", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v30", "span": "Tanítsd meg neki egy", "type": "agreement", "correction": "Taníts meg neki egy", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v30", "span": "hallatja a csengőt", "type": "word-choice", "correction": "hallja a csengőt", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v30", "span": "igényez", "type": "nonword", "correction": "igényel", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v31", "span": "akinek nevét Csipke nézték", "type": "grammar", "correction": "akit Csipkének hívtak", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v31", "span": "a nap elnyúlt", "type": "word-choice", "correction": "a nap lement", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v31", "span": "kiszállni a házából", "type": "word-choice", "correction": "kijönni a házából", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v31", "span": "megpillantott, hogy", "type": "word-choice", "correction": "észrevette, hogy", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v31", "span": "bátnyú", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v32", "span": "még mindenhol megtartott", "type": "grammar", "correction": "még mindenhol érződik", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v32", "span": "A fehér hó tükröz vissza", "type": "agreement", "correction": "A fehér hó visszatükrözi", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v32", "span": "kirőlkodik", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v32", "span": "a utcákon", "type": "article", "correction": "az utcákon", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v32", "span": "kéményeiéből", "type": "nonword", "correction": "kéményeiből", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v32", "span": "levegibe", "type": "nonword", "correction": "levegőbe", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v32", "span": "mint ha", "type": "spelling", "correction": "mintha", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v32", "span": "megfagyásznának", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v32", "span": "Tőled pedig", "type": "word-choice", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v32", "span": "madárkanták", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v32", "span": "kisban", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v32", "span": "csípő", "type": "word-choice", "correction": "csípős", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v33", "span": "elszállott", "type": "word-choice", "correction": "megbolondult", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v33", "span": "robotkockáló", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v33", "span": "elkezdi énekelni", "type": "grammar", "correction": "elkezdte énekelni", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v33", "span": "születési napját", "type": "word-choice", "correction": "a Boldog születésnapot", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v33", "span": "hangszóróok", "type": "nonword", "correction": "hangszórók", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v33", "span": "smart-ajtó", "type": "foreign", "correction": "okosajtó", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v33", "span": "megijtott", "type": "nonword", "correction": "megijedt", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v33", "span": "meggyászálni", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v33", "span": "medvecsepetűt", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v34", "span": "Megszálltak", "type": "word-choice", "correction": "Leültek", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v34", "span": "kocsirongatást", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v34", "span": "Ahelyett hogy", "type": "punctuation", "correction": "Ahelyett, hogy", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v34", "span": "elhúzottak", "type": "nonword", "correction": "elteltek", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v34", "span": "különültek", "type": "nonword", "correction": "váltak", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v34", "span": "elválászítani", "type": "nonword", "correction": "elválni", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v34", "span": "Megosztották egymás telefonszámukat", "type": "grammar", "correction": "Megadták egymásnak a telefonszámukat", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v35", "span": "felületi levele", "type": "word-choice", "correction": "felszíne", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v35", "span": "megállapodik", "type": "word-choice", "correction": "telepszik", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v35", "span": "megkezd egy lassú, forró fújást", "type": "word-choice", "correction": "lassan, forrón fújni kezd", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v35", "span": "megtűnnek", "type": "nonword", "correction": "eltűnnek", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v35", "span": "felhajtani a vízről", "type": "word-choice", "correction": "kijönni a vízből", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v35", "span": "várható feszültséget", "type": "word-choice", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v36", "span": "kiogni", "type": "nonword", "correction": "kifújni", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v36", "span": "Válaszd ki egy", "type": "agreement", "correction": "Válassz ki egy", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v36", "span": "egy pohár teát inni vagy egy rövid séta", "type": "grammar", "correction": "egy pohár tea vagy egy rövid séta", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v36", "span": "eseményi", "type": "nonword", "correction": "esemény", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v37", "span": "hobbiid", "type": "nonword", "correction": "hobbid", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v38", "span": "Bízok", "type": "grammar", "correction": "Bízom", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v38", "span": "Vedd mélyet", "type": "grammar", "correction": "Vegyél mély levegőt", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v38", "span": "képes vagy rajta", "type": "case", "correction": "képes vagy rá", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v38", "span": "minden megmutatódik holnap", "type": "word-choice", "correction": "holnap minden kiderül", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v38", "span": "Sikeret", "type": "nonword", "correction": "Sikert", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v39", "span": "Doktorn", "type": "nonword", "correction": "Doktornő", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v39", "span": "időpontot kérni Önnel", "type": "case", "correction": "időpontot kérni Öntől", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v39", "span": "[Az Ön neve]", "type": "symbol", "correction": "", "by": "claude", "decision": "pending", "note": "helykitöltő"}
+{"model": "gemma-4-12b", "id": "v40", "span": "rendeltemmel", "type": "nonword", "correction": "rendelésemmel", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v40", "span": "több napot is túlmutatott a megígért szállítási idő", "type": "grammar", "correction": "már több nappal túlléptük a megígért szállítási időt", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v41", "span": "Nagyról", "type": "word-choice", "correction": "Nagyon", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v41", "span": "köszölni", "type": "nonword", "correction": "köszönteni", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v41", "span": "a 80. születésnapodról", "type": "case", "correction": "a 80. születésnapodon", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v41", "span": "Köszönöm minden kedvességet", "type": "agreement", "correction": "Köszönök minden kedvességet", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v41", "span": "szeretnekek", "type": "nonword", "correction": "szeretnek", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v42", "span": "kettyszázhatvan", "type": "nonword", "correction": "kétszázhetven", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v42", "span": "harmincot", "type": "nonword", "correction": "harminchatot", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v44", "span": "háromrészen", "type": "nonword", "correction": "három részre", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v45", "span": "a háromszázot", "type": "nonword", "correction": "a háromszázat", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v45", "span": "megszorozzuk tizenöthöz", "type": "case", "correction": "megszorozzuk tizenöttel", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v45", "span": "Ez eredménye", "type": "grammar", "correction": "Ennek az eredménye", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v45", "span": "négyetekszázötven.", "type": "nonword", "correction": "négyezer-ötszáz", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v45", "span": "négyetekszázötvent", "type": "nonword", "correction": "négyezer-ötszázat", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v45", "span": "százalttal", "type": "nonword", "correction": "százzal", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v46", "span": "másasban", "type": "nonword", "correction": "másképp", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v46", "span": "szabadlétre", "type": "nonword", "correction": "szabadidőre", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v47", "span": "etikusen", "type": "nonword", "correction": "etikusan", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v48", "span": "Mesterséges intelligenciának nincs", "type": "grammar", "correction": "Mesterséges intelligenciaként nincs", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v48", "span": "étalajtás", "type": "nonword", "correction": "", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v48", "span": "ötvözzi össze", "type": "word-choice", "correction": "ötvözi", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v15", "span": "200-es", "type": "number-suffix", "correction": "200-as", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v23", "span": "megfázsz", "type": "nonword", "correction": "megfázol", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v25", "span": "alkoholot", "type": "nonword", "correction": "alkoholt", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v26", "span": "termosban", "type": "nonword", "correction": "termoszban", "by": "claude", "decision": "pending"}
+{"model": "gemma-4-12b", "id": "v28", "span": "segítnek", "type": "nonword", "correction": "segítenek", "by": "claude", "decision": "pending"}
