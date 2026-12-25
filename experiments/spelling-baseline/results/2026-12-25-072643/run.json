@@ -1,0 +1,34 @@
+{
+  "runs": [
+    "2026-12-24-231401-qwen3.5-4b",
+    "2026-12-24-231412-qwen3.5-9b",
+    "2026-12-24-231425-eurollm-9b",
+    "2026-12-24-231449-gemma-4-12b",
+    "2026-12-24-231519-gemma-4-31b-8bit",
+    "2026-12-24-231704-ollama-gemma4-31b-mxfp8"
+  ],
+  "texts": 30,
+  "hunspell": "Hunspell 1.7.6",
+  "dictionary": {
+    "name": "Magyar Ispell 1.9",
+    "commit": "74b6ae2a2df22fd9d6e253f0391ac3a67cb7b3f8",
+    "files": {
+      "hu_HU.aff": {
+        "gitBlob": "b808cb467449684a642b631a205ecbddc9dc8e1c",
+        "sha256": "f3a2748dd535cfde2142ab17d0f7f8e4787b03fb25a60829c69ac8d493db4802",
+        "size": 2316267
+      },
+      "hu_HU.dic": {
+        "gitBlob": "a39532ed2967a62ee6218c8e363fb97642a3a472",
+        "sha256": "97293d670ad4a3b8e7eebef7e25c6e8e939b914c64b6b4672b2bf416b768f990",
+        "size": 1786144
+      },
+      "README_hu_HU.txt": {
+        "gitBlob": "77c452a1cc46f0882b54fea34e7554e18d3a475b",
+        "sha256": "52b17fc3d53b6935eab747a71894507d702f7f0fde379c819c16cc803005fc84",
+        "size": 1190
+      }
+    }
+  },
+  "node": "v26.15.0"
+}

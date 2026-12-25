@@ -1,0 +1,26 @@
+{
+  "source": "https://github.com/LibreOffice/dictionaries",
+  "commit": "74b6ae2a2df22fd9d6e253f0391ac3a67cb7b3f8",
+  "dictionaries": [
+    {
+      "id": "hu_HU",
+      "name": "Magyar Ispell 1.9",
+      "license": "MPL-2.0 OR LGPL-3.0-or-later",
+      "files": [
+        { "path": "hu_HU/hu_HU.aff", "gitBlob": "b808cb467449684a642b631a205ecbddc9dc8e1c", "size": 2316267 },
+        { "path": "hu_HU/hu_HU.dic", "gitBlob": "a39532ed2967a62ee6218c8e363fb97642a3a472", "size": 1786144 },
+        { "path": "hu_HU/README_hu_HU.txt", "gitBlob": "77c452a1cc46f0882b54fea34e7554e18d3a475b", "size": 1190 }
+      ]
+    },
+    {
+      "id": "en_US",
+      "name": "SCOWL-based English (US)",
+      "license": "see README_en_US.txt (SCOWL, permissive)",
+      "files": [
+        { "path": "en/en_US.aff", "gitBlob": "290acfe87caf0f7ef44cf04dba4cd3b3cf2dbc58", "size": 3205 },
+        { "path": "en/en_US.dic", "gitBlob": "b41fd203e6daf76934db99dec6572a230516368a", "size": 551762 },
+        { "path": "en/README_en_US.txt", "gitBlob": "4585c30cedd1d06508b0a0b488ddbf27c3094cdd", "size": 15732 }
+      ]
+    }
+  ]
+}

@@ -165,7 +165,8 @@ fejlesztő írja, a második alig kér GPU-t.
   eszközformátuma (saját sablon kell, 4. fázis), a bemagoló próba-adapter pedig a Gemma 12B-n és
   gondolkodás nélkül a két Qwenen elrontotta vagy nem hozta az eszközhívást. Ez a próba-adapter
   hibája, nem az úté: a Gemma 31B-n és gondolkodással a Qweneken az adapteres modell is hív.
-  Hátravan a 6. lépés (a MacBook Pro) és a futtatási út kiválasztása.
+  A futtatási út eldőlt: fejlesztés közben az `mlx_lm.server`, a kész modell az Ollamában fut
+  (DECISIONS.md). Hátravan a 6. lépés, a MacBook Pro.
 
 ### 1. Mérőeszközök
 
@@ -197,6 +198,13 @@ fejlesztő írja, a második alig kér GPU-t.
     írtak. A Gemmánál a szöveg elé kézzel kell tenni a `<bos>`-t, mert a tokenizálója nem teszi oda
     (`experiments/adapter-path/`).
 - **Vak olvasás:** keverés, kulcs külön fájlban, pontozólap.
+- **Lépések:** 1.1 TypeScript-környezet és helyesírás-ellenőrzés; 1.2 a többi szabály; 1.3 az
+  ellenőrző hitelesítése; 1.4 a mérőfuttató az `mlx_lm.server` ellen, az átfedésvizsgálattal;
+  1.5 a mérőkészletek (a karakter- és az eszköztesztnek most csak a formátuma, az elemei Nemere
+  karakterleírása és a 2. fázis eszközsémái után); 1.6 bit/karakter; 1.7 vak olvasás.
+- **Állapot, 2026. december 25.:** az 1.1 kész (`src/checker/`, `experiments/spelling-baseline/`):
+  a betöltési próba kimenetén a Hunspell 16 szót jelzett, és mind a 16 valódi hiba volt; a gyengéje a
+  kihagyás.
 - **Kész, ha:** az ellenőrző a jelölt hibák legalább 80%-át megtalálja, a tiszta szövegen alig jelez,
   és a mérőkészletek egy modellen végigfutnak, eredménnyel.
 
@@ -309,8 +317,8 @@ fejlesztő írja, a második alig kér GPU-t.
 ### 9. Futtatás
 
 - **Cél:** a tanított modellekkel lehessen beszélgetni, és hívjanak eszközt.
-- **Hogyan:** a 0. fázisban választott úton (Ollama vagy `mlx_lm.server`), a mért dekódolási
-  beállításokkal. A parancssori ágens egy beállítással vált modellt és kapcsolja a gondolkodást. A 4B
+- **Hogyan:** fejlesztés és mérés közben az `mlx_lm.server` adapterrel; a kész modell
+  összeolvasztva, `int8`-ra kvantálva az Ollamába kerül. Mindkettő a mért dekódolási beállításokkal. A parancssori ágens egy beállítással vált modellt és kapcsolja a gondolkodást. A 4B
   az M1-es MacBook Prón is fut.
 - **Kész, ha:** mind az öt modell fut, az eszközök működnek, és a karakterteszt ott is átmegy.
 

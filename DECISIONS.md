@@ -122,3 +122,13 @@ kísérletek `RESULTS.md`-jében vannak.
   (például a Google Naptár API írási joggal) is beköthető. *Indok:* így bárki egyetlen URL-lel
   bekötheti a saját naptárát, Google Cloud-projekt, szolgáltatásfiók és kulcsfájl nélkül, és a csak
   olvasó eszközhöz ennyi elég. A Google iCal-címének frissülési késését megmérjük.
+
+- **2026-12-25 – Fejlesztés közben az `mlx_lm.server` fut, a kész modell megy az Ollamába.** A
+  tanítás és a mérés idején a modellt az `mlx_lm.server` szolgálja ki, az adaptert összeolvasztás
+  nélkül, a `--adapter-path` kapcsolóval kapja meg. A győztes, kész modellt összeolvasztjuk, és
+  `int8`-ra kvantálva importáljuk az Ollamába a mindennapi használathoz. *Indok:* a 0. fázisban
+  (`experiments/adapter-path/`) mindkét út működött mind az öt modellen, és a strukturált
+  eszközhívás mindkettőn átjött. A szerver viszont ugyanazzal a súllyal futtatja az alapmodellt és
+  bármelyik adaptert, így egy mérés nem vár 2–200 másodperces összeolvasztásra, egy 8–60 GB-os
+  másolatra és egy Ollama-importra. Az ágens mindkettőt ugyanazon az OpenAI-kompatibilis felületen
+  éri el, ezért a váltás csak beállítás.

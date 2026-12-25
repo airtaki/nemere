@@ -1,0 +1,21 @@
+{
+  "name": "nemere",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Text-side tooling for Nemere: the Hungarian checker, the benchmark runner and later the agent.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"src/**/*.test.ts\"",
+    "dictionaries": "node src/checker/dictionaries.ts",
+    "check": "node src/checker/cli.ts"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "typescript": "7.1.2"
+  }
+}

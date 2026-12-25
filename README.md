@@ -61,8 +61,18 @@ indoklással: [DECISIONS.md](DECISIONS.md).
 A terv kész, és a 0. fázis nagy része is: mind az öt versenyző letöltve, betöltve és megmérve, a
 LoRA-tanítás mindegyiken elfér, és egy tanított adapter két úton is eljut egy OpenAI-kompatibilis
 végpontig (`mlx_lm.server`, illetve összeolvasztás után az Ollama). Az eredmények az
-`experiments/` alatt vannak. Hátravan a Qwen3.5 4B kipróbálása a 16 GB-os MacBook Prón és a
-futtatási út kiválasztása; utána jönnek a mérőeszközök (1. fázis).
+`experiments/` alatt vannak. Fejlesztés közben az `mlx_lm.server` fut, a kész modell az
+Ollamába kerül. A Qwen3.5 4B kipróbálása a 16 GB-os MacBook Prón későbbre maradt.
+
+Az 1. fázis, a mérőeszközök, elindult: a nyelvi ellenőrző helyesírási része kész (`src/checker/`).
+A telepítése (a szótárak a `~/data/nemere/tools/hunspell/` alá kerülnek):
+
+```bash
+brew install hunspell
+npm install
+npm run dictionaries
+npm test
+```
 
 A modellek letöltése (kb. 133 GB a `~/data/nemere/models/` alá; az EuroLLM-hez Hugging Face-fiók és
 a feltételeinek elfogadása kell):
@@ -83,12 +93,14 @@ hangos használatnál kikapcsolva, szöveges csevegésben bekapcsolható.
 |---|---|---|
 | `character/` | Nemere karakterleírása és rendszerpromptja | magyar szöveg |
 | `dialogues/` | a kézzel írt párbeszédek | magyar szöveg |
-| `agent/` | az ágens: csevegés, eszközök, memória, parancssor | TypeScript |
-| `checker/` | a magyar nyelvi ellenőrző | TypeScript |
-| `data/` | átalakítás tanítóadattá, bővítés, szűrés, korpuszépítés, manifestek | TypeScript |
+| `src/agent/` | az ágens: csevegés, eszközök, memória, parancssor | TypeScript |
+| `src/checker/` | a magyar nyelvi ellenőrző | TypeScript |
+| `src/data/` | átalakítás tanítóadattá, bővítés, szűrés, korpuszépítés, manifestek | TypeScript |
 | `train/` | LoRA-tanítás, preferencia-tanítás, továbbtanítás, összeolvasztás, mérés logitokkal | Python (MLX) |
-| `eval/` | mérőkészletek és futtatók az OpenAI-kompatibilis végpont ellen | TypeScript |
+| `src/bench/` | a mérőkészletek futtatói az OpenAI-kompatibilis végpont ellen | TypeScript |
 | `experiments/` | kísérletenként egy `RESULTS.md` és a futások eredményei | magyar szöveg |
+
+A TypeScript-kód egyetlen csomag a repó gyökerében (`package.json`, `src/`).
 
 A nagy és a személyes fájlok (modellsúlyok, adapterek, generált adatok, korpusz, beszélgetésnapló) a
 repón kívül, a `~/data/nemere/` alatt vannak; a repó a manifestjüket tartalmazza. Az API-kulcsok a
@@ -111,6 +123,8 @@ repón kívül, a `~/data/nemere/` alatt vannak; a repó a manifestjüket tartal
 
 - **Versenyzők:** a Gemma 4 Apache 2.0 licencű; a többiét a letöltéskor ellenőrizzük és rögzítjük.
 - **Generátor:** Qwen3.8 27B és Gemma 4 31B, Apache 2.0, a kimenetük szabadon felhasználható.
+- **Szótárak:** a Magyar Ispell 1.9 (MPL 2.0 vagy LGPL 3+) és az angol SCOWL-szótár a LibreOffice
+  szótártárából; a repóba nem kerülnek, a `npm run dictionaries` tölti le őket.
 - **Tanítóadat:** kézzel írt párbeszédek, helyi Apache 2.0 licencű modellek szűrt kimenete és
   szabályalapú javítások. Felhős modell kimenete nem kerül bele.
 - **A repó licence:** [MIT](LICENSE).
